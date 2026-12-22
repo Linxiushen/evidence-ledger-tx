@@ -1,0 +1,938 @@
+{
+  "id": "AITX-40002",
+  "patient": {
+    "genotype": [
+      {
+        "gene": "ITPR1",
+        "transcript": "NM_001378452.1",
+        "variant_cdna": "c.100G>A",
+        "variant_protein": "p.Asp34Asn",
+        "zygosity": "heterozygous"
+      }
+    ],
+    "clinical_context": "7-year-old male with history of hypotonia, mild motor delay, nystagmus, spasticity, and episodes of tremors. These episodes began during childhood. Family reports that tremor episodes seem to be happening more frequently and with greater intensity as he is getting older. Trio genetic testing was performed, which revealed a de novo variant in ITPR1."
+  },
+  "retrieved_at_utc": "2026-12-22T12:58:20Z",
+  "ncbi_gene": {
+    "gene_id": "3708",
+    "url": "https://www.ncbi.nlm.nih.gov/gene/3708",
+    "symbol": "ITPR1",
+    "description": "inositol 1,4,5-trisphosphate receptor type 1",
+    "aliases": "ACV, CLA4, INSP3R1, IP3R, IP3R1, PPP1R94, SCA15, SCA16, SCA29",
+    "chromosome": "3",
+    "maplocation": "3p26.1",
+    "summary": "This gene encodes an intracellular receptor for inositol 1,4,5-trisphosphate. Upon stimulation by inositol 1,4,5-trisphosphate, this receptor mediates calcium release from the endoplasmic reticulum. Mutations in this gene cause spinocerebellar ataxia type 15, a disease associated with an heterogeneous group of cerebellar disorders. Multiple transcript variants have been identified for this gene. [provided by RefSeq, Nov 2009]"
+  },
+  "clinvar": [
+    {
+      "variation_id": "2662739",
+      "accession": "VCV002662739",
+      "url": "https://www.ncbi.nlm.nih.gov/clinvar/variation/2662739/",
+      "title": "NM_001378452.1(ITPR1):c.101A>G (p.Asp34Gly)",
+      "clinical_significance": "Uncertain significance",
+      "review_status": "criteria provided, multiple submitters, no conflicts",
+      "conditions": [
+        "not provided",
+        "Inborn genetic diseases"
+      ],
+      "match_type": "exact_query"
+    },
+    {
+      "variation_id": "809404",
+      "accession": "VCV000809404",
+      "url": "https://www.ncbi.nlm.nih.gov/clinvar/variation/809404/",
+      "title": "NM_001378452.1(ITPR1):c.100G>A (p.Asp34Asn)",
+      "clinical_significance": "Likely pathogenic",
+      "review_status": "criteria provided, single submitter",
+      "conditions": [
+        "not provided"
+      ],
+      "match_type": "exact_query"
+    },
+    {
+      "variation_id": "5038309",
+      "accession": "VCV005038309",
+      "url": "https://www.ncbi.nlm.nih.gov/clinvar/variation/5038309/",
+      "title": "GRCh38/hg38 3p26.3-24.1(chr3:19817-27635687)x3",
+      "clinical_significance": "Pathogenic",
+      "review_status": "criteria provided, single submitter",
+      "conditions": [
+        "See cases"
+      ],
+      "match_type": "gene_pathogenic"
+    },
+    {
+      "variation_id": "5037572",
+      "accession": "VCV005037572",
+      "url": "https://www.ncbi.nlm.nih.gov/clinvar/variation/5037572/",
+      "title": "NM_001378452.1(ITPR1):c.1771G>C (p.Ala591Pro)",
+      "clinical_significance": "Uncertain significance",
+      "review_status": "criteria provided, single submitter",
+      "conditions": [
+        "not provided"
+      ],
+      "match_type": "gene_pathogenic"
+    },
+    {
+      "variation_id": "5037374",
+      "accession": "VCV005037374",
+      "url": "https://www.ncbi.nlm.nih.gov/clinvar/variation/5037374/",
+      "title": "NM_001378452.1(ITPR1):c.1135G>A (p.Asp379Asn)",
+      "clinical_significance": "Uncertain significance",
+      "review_status": "criteria provided, single submitter",
+      "conditions": [
+        "not provided"
+      ],
+      "match_type": "gene_pathogenic"
+    },
+    {
+      "variation_id": "5037250",
+      "accession": "VCV005037250",
+      "url": "https://www.ncbi.nlm.nih.gov/clinvar/variation/5037250/",
+      "title": "NM_001378452.1(ITPR1):c.6291+5G>A",
+      "clinical_significance": "Uncertain significance",
+      "review_status": "criteria provided, single submitter",
+      "conditions": [
+        "not provided"
+      ],
+      "match_type": "gene_pathogenic"
+    }
+  ],
+  "myvariant": [
+    {
+      "_id": "chr3:g.4562715G>A",
+      "url": "https://myvariant.info/v1/variant/chr3%3Ag.4562715G%3EA",
+      "clinvar": {
+        "_license": "http://bit.ly/2SQdcI0",
+        "allele_id": 795433,
+        "alt": "A",
+        "chrom": "3",
+        "cytogenic": "3p26.1",
+        "gene": {
+          "id": "3708",
+          "symbol": "ITPR1"
+        },
+        "hg19": {
+          "end": 4562715,
+          "start": 4562715
+        },
+        "hg38": {
+          "end": 4521031,
+          "start": 4521031
+        },
+        "hgvs": {
+          "coding": [
+            "NM_001099952.4:c.100G>A",
+            "NM_001168272.2:c.100G>A",
+            "NM_001378452.1:c.100G>A",
+            "NM_002222.7:c.100G>A"
+          ],
+          "genomic": [
+            "NC_000003.11:g.4562715G>A",
+            "NC_000003.12:g.4521031G>A",
+            "NG_016144.1:g.32684G>A"
+          ],
+          "protein": [
+            "NP_001093422.2:p.Asp34Asn",
+            "NP_001161744.1:p.Asp34Asn",
+            "NP_001365381.1:p.Asp34Asn",
+            "NP_002213.5:p.Asp34Asn"
+          ]
+        },
+        "rcv": {
+          "accession": "RCV000997967",
+          "clinical_significance": "Likely pathogenic",
+          "conditions": {
+            "identifiers": {
+              "medgen": "C3661900"
+            },
+            "name": "not provided",
+            "synonyms": "none provided"
+          },
+          "last_evaluated": "2019-04-01",
+          "number_submitters": 1,
+          "origin": "germline",
+          "preferred_name": "NM_001378452.1(ITPR1):c.100G>A (p.Asp34Asn)",
+          "review_status": "criteria provided, single submitter"
+        },
+        "ref": "G",
+        "rsid": "rs1575397455",
+        "type": "single nucleotide variant",
+        "variant_id": 809404
+      },
+      "cadd_phred": 34,
+      "gnomad_exome_af": null,
+      "snpeff": {
+        "_license": "http://bit.ly/2suyRKt",
+        "ann": [
+          {
+            "cdna": {
+              "length": "10197",
+              "position": "450"
+            },
+            "cds": {
+              "length": "8232",
+              "position": "100"
+            },
+            "effect": "missense_variant",
+            "feature_id": "NM_001168272.1",
+            "feature_type": "transcript",
+            "gene_id": "ITPR1",
+            "genename": "ITPR1",
+            "hgvs_c": "c.100G>A",
+            "hgvs_p": "p.Asp34Asn",
+            "protein": {
+              "length": "2743",
+              "position": "34"
+            },
+            "putative_impact": "MODERATE",
+            "rank": "4",
+            "total": "61",
+            "transcript_biotype": "protein_coding"
+          },
+          {
+            "cdna": {
+              "length": "10098",
+              "position": "450"
+            },
+            "cds": {
+              "length": "8133",
+              "position": "100"
+            },
+            "effect": "missense_variant",
+            "feature_id": "NM_001099952.2",
+            "feature_type": "transcript",
+            "gene_id": "ITPR1",
+            "genename": "ITPR1",
+            "hgvs_c": "c.100G>A",
+            "hgvs_p": "p.Asp34Asn",
+            "protein": {
+              "length": "2710",
+              "position": "34"
+            },
+            "putative_impact": "MODERATE",
+            "rank": "4",
+            "total": "59",
+            "transcript_biotype": "protein_coding"
+          },
+          {
+            "cdna": {
+              "length": "10053",
+              "position": "450"
+            },
+            "cds": {
+              "length": "8088",
+              "position": "100"
+            },
+            "effect": "missense_variant",
+            "feature_id": "NM_002222.5",
+            "feature_type": "transcript",
+            "gene_id": "ITPR1",
+            "genename": "ITPR1",
+            "hgvs_c": "c.100G>A",
+            "hgvs_p": "p.Asp34Asn",
+            "protein": {
+              "length": "2695",
+              "position": "34"
+            },
+            "putative_impact": "MODERATE",
+            "rank": "4",
+            "total": "58",
+            "transcript_biotype": "protein_coding"
+          }
+        ]
+      }
+    }
+  ],
+  "pubmed": [
+    {
+      "pmid": "34589396",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34589396/",
+      "year": "2021",
+      "journal": "Acta pharmaceutica Sinica. B",
+      "title": "Gasdermin D in pyroptosis.",
+      "abstract": "Pyroptosis is the process of inflammatory cell death. The primary function of pyroptosis is to induce strong inflammatory responses that defend the host against microbe infection. Excessive pyroptosis, however, leads to several inflammatory diseases, including sepsis and autoimmune disorders. Pyroptosis can be canonical or noncanonical. Upon microbe infection, the canonical pathway responds to pathogen-associated molecular patterns (PAMPs) and damage-associated molecular patterns (DAMPs), while the noncanonical pathway responds to intracellular lipopolysaccharides (LPS) of Gram-negative bacteria. The last step of pyroptosis requires the cleavage of gasdermin D (GsdmD) at D275 (numbering after human GSDMD) into N- and C-termini by caspase 1 in the canonical pathway and caspase 4/5/11 (caspase 4/5 in humans, caspase 11 in mice) in the noncanonical pathway. Upon cleavage, the N-terminus of GsdmD (GsdmD-N) forms a transmembrane pore that releases cytokines such as IL-1β and IL-18 and disturbs the regulation of ions and water, eventually resulting in strong inflammation and cell death. Since GsdmD is the effector of pyroptosis, promising inhibitors of GsdmD have been developed for inflammatory diseases. This review will focus on the roles of GsdmD during pyroptosis and in diseases.",
+      "query_tags": [
+        "therapy_and_aso"
+      ]
+    },
+    {
+      "pmid": "39708293",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39708293/",
+      "year": "2025",
+      "journal": "Annals of clinical and translational neurology",
+      "title": "Autoimmune brainstem encephalitis: Clinical associations, outcomes, and proposed diagnostic criteria.",
+      "abstract": "OBJECTIVE: We describe neurologic phenotype, clinical associations, and outcomes in autoimmune brainstem encephalitis. METHODS: Medical records of neural-IgG positive autoimmune brainstem encephalitis patients diagnosed at Mayo Clinic (January 1, 2006-December 31, 2022) were reviewed. RESULTS: Ninety-eight patients (57 male) were included. Median age of symptom onset was 51 years (range, 8 months-85 years). Frequent presenting features were ≥1: diplopia (80%), ataxia (78%), dysarthria (68%), vestibulocochlear symptoms (67%), dysphagia (61%), nausea/vomiting (42%), and facial weakness (32%). Altered mental status (11%) was uncommon. Neural antibodies detected were as follows: KLHL-11 (26 patients), GAD65 (high titer, 12), ANNA-1 (anti-Hu, 8), ANNA-2 (anti-Ri, 8), Ma2 (7), IgLON-5 (6), AQP4 (6), MOG (4), glycine receptor (4), GQ1B (4), PCA-1 (anti-Yo, 4), DPPX (2), neurochondrin (2), neurofilament (2), NMDA-R (2), AGNA-1 (SOX-1, 1), ANNA-3 (DACH1, 1), amphiphysin (1), CRMP-5 (1), ITPR-1 (1), PCA-Tr (DNER, 1), and PDE10A (1). Cancer was identified in 55 patients: germ cell (23 patients; 3 extra-testicular), ductal breast adenocarcinoma (8), small cell carcinoma (6, lung 4), adenocarcinomas (6), neuroendocrine carcinoma (3), hematologic (2), squamous cell (2), and other (7). Median modified Ranking score (mRS) at last follow-up was 3 (range, 0-6). Factors associated with poor outcome included abnormal brain MRI, bulbar symptoms, and elevated CSF IgG index. Kaplan-Meier analysis revealed faster progression to wheelchair in patients who were immunotherapy refractory and with elevated CSF IgG index. Diagnostic criteria for autoimmune brainstem encephalitis (definite and probable) are proposed. INTERPRETATION: Autoimmune brainstem encephalitis is a distinct clinical subphenotyp",
+      "query_tags": [
+        "therapy_and_aso"
+      ]
+    },
+    {
+      "pmid": "40052263",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40052263/",
+      "year": "2025",
+      "journal": "Stroke",
+      "title": "Spatial Transcriptomics and Proteomics Profiling After Ischemic Stroke Reperfusion: Insights Into Vascular Alterations.",
+      "abstract": "BACKGROUND: More than half of patients with ischemic stroke experience futile reperfusion, increasing the risk of death and disabilities despite a successful recanalization. The reason behind this is debated, and we aim to investigate cerebrovascular changes toward a broader understanding of these conditions. We hypothesize that ischemic stroke reperfusion modifies the expression profile in the microvasculature in a spatial manner toward peri-infarct brain edema and circulatory failure. METHODS: We investigated the early (24-hour) changes in spatial gene expression in the brain parenchymal endothelial cells and mural cells following ischemia stroke reperfusion in 13- to 14-week-old C57BL/6JRj male mice (n=5). Ischemia was induced by occlusion of the middle cerebral artery for 60 minutes, and Nissl staining was used to validate infarct size. Spatial transcriptomics complemented by bulk proteomics was conducted in the peri-infarct cortex region and validated with immunohistochemical semiquantification of proteins of interest. To avoid individual biological variations, changes in the peri-infarct cortex region were expressed relatively to the matching contralateral hemisphere region. RESULTS: Ischemic stroke reperfusion impaired the blood-brain barrier integrity through junctional Cldn5 (claudin-5) downregulation, changes of the actin cytoskeleton adhesion, and high expression of the proinflammatory Il-6 (interleukin-6). Molecules important for extracellular Ca2+ influx and intracellular Ca2+ release, Cacna1e (R-type Ca2+ channels), Orai2, Ryr3, Itpr1, and Itpka (inositol-trisphosphate 3-kinase A), were markedly reduced. Furthermore, reduced Grm5 (glutamate receptor 5) associated with upregulated Nfatc3 and Stat3 implicates suppression of the contractile phenotype, suggest",
+      "query_tags": [
+        "therapy_and_aso"
+      ]
+    },
+    {
+      "pmid": "30761659",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30761659/",
+      "year": "2019",
+      "journal": "Cell biology international",
+      "title": "The use of apocynin inhibits osteoclastogenesis.",
+      "abstract": "Reactive oxygen species (ROS) are produced by NADPH oxidase (NOX), an enzyme that reduces oxygen by using NADPH as a substrate. Apocynin (APO) is a catechol that is used as a NOX inhibitor, and N-acetyl-cysteine ​​(NAC) can reduce intracellular ROS levels. In this work, the effect of APO and NAC on osteoclast formation were evaluated. APO and NAC significantly decreased the number of tartrate-resistant acid phosphatase (TRAP)-positive cells and the osteoclast area. We analyzed bone-marrow derived monocyte-macrophages (BMMs) that differentiated into osteoclasts after RANKL stimulation. Stimulation was associated with either APO or NAC treatment and osteoclastogenesis marker expression, including NFATc1, MMP-9, and DC-STAMP, was evaluated. APO decreased the intracellular calcium concentration by calcium channels other than ITPR1 and TPC2. On the other hand, APO reduced Tnfrsf11a (RANK) expression and did not alter Fam102a (EEIG1) expression. Therefore, our results demonstrate that APO inhibits osteoclastogenesis by the RANK-RANKL-related signaling pathways, decreases osteoclast markers, and reduces intracellular calcium concentration.",
+      "query_tags": [
+        "therapy_and_aso"
+      ]
+    },
+    {
+      "pmid": "31130358",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31130358/",
+      "year": "2019",
+      "journal": "Stem cell reports",
+      "title": "MiR-135a-5p Is Critical for Exercise-Induced Adult Neurogenesis.",
+      "abstract": "Physical exercise stimulates adult hippocampal neurogenesis and is considered a relevant strategy for preventing age-related cognitive decline in humans. The underlying mechanisms remains controversial. Here, we show that exercise increases proliferation of neural precursor cells (NPCs) of the mouse dentate gyrus (DG) via downregulation of microRNA 135a-5p (miR-135a). MiR-135a inhibition stimulates NPC proliferation leading to increased neurogenesis, but not astrogliogenesis, in DG of resting mice, and intriguingly it re-activates NPC proliferation in aged mice. We identify 17 proteins (11 putative targets) modulated by miR-135 in NPCs. Of note, inositol 1,4,5-trisphosphate (IP3) receptor 1 and inositol polyphosphate-4-phosphatase type I are among the modulated proteins, suggesting that IP3 signaling may act downstream miR-135. miR-135 is the first noncoding RNA essential modulator of the brain's response to physical exercise. Prospectively, the miR-135-IP3 axis might represent a novel target of therapeutic intervention to prevent pathological brain aging.",
+      "query_tags": [
+        "therapy_and_aso",
+        "clinical_management"
+      ]
+    },
+    {
+      "pmid": "19426747",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19426747/",
+      "year": "2010",
+      "journal": "Physiology & behavior",
+      "title": "Estrogen regulation of apoptosis in osteoblasts.",
+      "abstract": "Dysregulated apoptosis is a critical failure associated with prominent degenerative diseases including osteoporosis. In bone, estrogen deficiency has been associated with accelerated osteoblast apoptosis and susceptibility to osteoporotic fractures. Hormone therapy continues to be an effective option for preventing osteoporosis and bone fractures. Induction of apoptosis in G-292 human osteoblastic cells by exposure to etoposide or the inflammatory cytokine TNF-alpha promoted acute caspase-3/7 activity and this increased activity was inhibited by pretreatment with estradiol. Etoposide also increased the expression of a battery of apoptosis-promoting genes and this expression was also inhibited by estradiol. Among the apoptotic genes whose expression was inhibited by estradiol was ITPR1, which encodes the type 1 InsP3R. InsP3Rs are intracellular calcium channels and key proapoptotic mediators. Estradiol via estrogen receptor beta1 suppresses ITPR1 gene transcription in G-292 cells. These analyses suggest that an underlying basis of the beneficial activity of estrogens in combating osteoporosis may involve the prevention of apoptosis in osteoblasts and that a key event in this process is the repression of apoptotic gene expression and inhibition of caspase-3/7.",
+      "query_tags": [
+        "therapy_and_aso"
+      ]
+    },
+    {
+      "pmid": "38482414",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38482414/",
+      "year": "2024",
+      "journal": "Translational cancer research",
+      "title": "HES1 induces ITPR1-mediated autophagy to exert anti-metastatic effects in pituitary adenomas.",
+      "abstract": "BACKGROUND: Pituitary adenomas (PAs) are prevalent intracranial tumors necessitating a comprehensive exploration of their molecular intricacies. This study delved into the molecular interactions among HES1 (hairy and enhancer of split 1), ITPR1 (inositol 1,4,5-trisphosphate receptor, type 1), and autophagy to elucidate their contributions to PA progression. METHODS: Our in-depth bioinformatics analysis identified ITPR1 as a central hub gene in the PA-associated dataset. It exhibited reduced expression in PA and held significant clinical diagnostic relevance. Motivated by this discovery, we investigated the consequences of ITPR1 overexpression, as well as the use of autophagy inhibitors 3-Methyladenine (3-MA) and Baf A1, while considering the transcriptional influence of HES1. RESULTS: In vitro experiments utilizing PA cell lines revealed that ITPR1 overexpression significantly hindered tumorigenic activities. In contrast, both 3-MA and Baf A1 exacerbated these tumorigenic properties, confirmed by a decreased LC3 II/LC3 I ratio, indicative of autophagy inhibition. Intriguingly, the concurrent introduction of ITPR1 and these inhibitors mitigated these intensified effects, implying a tumor-suppressive role for ITPR1. Further investigations pinpoint HES1 as a potential upstream regulator of ITPR1 transcription. Silencing HES1 lead to reduced ITPR1 promoter activity, weakening the impact of ITPR1 overexpression on autophagy. This neutralized the ITPR1-mediated suppressions on PA cell activities, including proliferation, invasion, and migration. CONCLUSIONS: In summary, our research uncovered a complex regulatory interplay among HES1, ITPR1, and autophagy in the context of PA progression. These findings opened up promising avenues for novel therapeutic interventions targeting",
+      "query_tags": [
+        "therapy_and_aso"
+      ]
+    },
+    {
+      "pmid": "32132708",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32132708/",
+      "year": "2020",
+      "journal": "Nature",
+      "title": "Glucagon stimulates gluconeogenesis by INSP3R1-mediated hepatic lipolysis.",
+      "abstract": "Although it is well-established that reductions in the ratio of insulin to glucagon in the portal vein have a major role in the dysregulation of hepatic glucose metabolism in type-2 diabetes1-3, the mechanisms by which glucagon affects hepatic glucose production and mitochondrial oxidation are poorly understood. Here we show that glucagon stimulates hepatic gluconeogenesis by increasing the activity of hepatic adipose triglyceride lipase, intrahepatic lipolysis, hepatic acetyl-CoA content and pyruvate carboxylase flux, while also increasing mitochondrial fat oxidation-all of which are mediated by stimulation of the inositol triphosphate receptor 1 (INSP3R1). In rats and mice, chronic physiological increases in plasma glucagon concentrations increased mitochondrial oxidation of fat in the liver and reversed diet-induced hepatic steatosis and insulin resistance. However, these effects of chronic glucagon treatment-reversing hepatic steatosis and glucose intolerance-were abrogated in Insp3r1 (also known as Itpr1)-knockout mice. These results provide insights into glucagon biology and suggest that INSP3R1 may represent a target for therapies that aim to reverse nonalcoholic fatty liver disease and type-2 diabetes.",
+      "query_tags": [
+        "therapy_and_aso"
+      ]
+    },
+    {
+      "pmid": "34021502",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34021502/",
+      "year": "2021",
+      "journal": "Andrologia",
+      "title": "Identification of docetaxel-related biomarkers for prostate cancer.",
+      "abstract": "Prostate cancer (PCa) which was the second commonly diagnosed malignancy, contributed to the top fifth carcinoma death in men. Nevertheless, the main chemotherapeutic agent docetaxel came to failure due to chemoresistance. Recently, increasing evidence suggested the importance of tumour microenvironment (TME) in PCa. The present study aimed to explore the specific TME in PCa and find biomarkers related to both immune infiltration and docetaxel. The docetaxel-specific genes and differential expression genes comparing PCa with normal control samples were derived using DESeq2 and zinbwave with GSE140440, TCGA and GTEx datasets. Immune-infiltration-related genes were identified using CIBERSORT and co-expression network analysis. Key genes related to both docetaxel and immune infiltrating in PCa, including nine genes, namely ZNF486, IFI6, TMOD2, HSPA4L, ITPR1, LRRC37A7P, APOC1, APOBEC3G, and ITGA2, were determined by overlapping above three gene sets. ITGA2 was then defined as the hub gene for its significant prognostic implications. Further validations conducted on Oncomine, GEO, TISIDB, MSigDB, and The Human Protein Atlas confirmed the docetaxel-specific and immune infiltrating characteristics of ITGA2. To sum up, our findings could provide a better understanding of immune infiltrating and docetaxel-resistance in PCa, mostly, ITGA2 could serve as potential prognosis biomarkers and targets for the combination of docetaxel.",
+      "query_tags": [
+        "therapy_and_aso"
+      ]
+    },
+    {
+      "pmid": "38873928",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38873928/",
+      "year": "2024",
+      "journal": "Autophagy",
+      "title": "Activation of BK channels prevents diabetes-induced osteopenia by regulating mitochondrial Ca2+ and SLC25A5/ANT2-PINK1-PRKN-mediated mitophagy.",
+      "abstract": "Osteopenia and osteoporosis are among the most common metabolic bone diseases and represent major public health problems, with sufferers having an increased fracture risk. Diabetes is one of the most common diseases contributing to osteopenia and osteoporosis. However, the mechanisms underlying diabetes-induced osteopenia and osteoporosis remain unclear. Bone reconstruction, including bone formation and absorption, is a dynamic process. Large-conductance Ca2+-activated K+ channels (BK channels) regulate the function of bone marrow-derived mesenchymal stem cells, osteoblasts, and osteoclasts. Our previous studies revealed the relationship between BK channels and the function of osteoblasts via various pathways under physiological conditions. In this study, we reported a decrease in the expression of BK channels in mice with diabetes-induced osteopenia. BK deficiency enhanced mitochondrial Ca2+ and activated classical PINK1 (PTEN induced putative kinase 1)-PRKN/Parkin (parkin RBR E3 ubiquitin protein ligase)-dependent mitophagy, whereas the upregulation of BK channels inhibited mitophagy in osteoblasts. Moreover, SLC25A5/ANT2 (solute carrier family 25 (mitochondrial carrier, adenine nucleotide translocator), member 5), a critical inner mitochondrial membrane protein participating in PINK1-PRKN-dependent mitophagy, was also regulated by BK channels. Overall, these data identified a novel role of BK channels in regulating mitophagy in osteoblasts, which might be a potential target for diabetes-induced bone diseases.Abbreviations: AGE, advanced glycation end products; Baf A1, bafilomycin A1; BK channels, big-conductance Ca2+-activated K+ channels; BMSCs, bone marrow-derived mesenchymal stem cells; BSA, bovine serum albumin; FBG, fasting blood glucose; IMM, inner mitochondria",
+      "query_tags": [
+        "clinical_management"
+      ]
+    },
+    {
+      "pmid": "31790953",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31790953/",
+      "year": "2020",
+      "journal": "Cell calcium",
+      "title": "Type 3 inositol 1,4,5-trisphosphate receptor: A calcium channel for all seasons.",
+      "abstract": "Inositol 1,4,5 trisphosphate receptors (ITPRs) are a family of endoplasmic reticulum Ca2+ channels essential for the control of intracellular Ca2+ levels in virtually every mammalian cell type. The three isoforms (ITPR1, ITPR2 and ITPR3) are highly homologous in amino acid sequence, but they differ considerably in terms of biophysical properties, subcellular localization, and tissue distribution. Such differences underscore the variety of cellular responses triggered by each isoform and suggest that the expression/activity of specific isoforms might be linked to particular pathophysiological states. Indeed, recent findings demonstrate that changes in expression of ITPR isoforms are associated with a number of human diseases ranging from fatty liver disease to cancer. ITPR3 is emerging as the isoform that is particularly important in the pathogenesis of various human diseases. Here we review the physiological and pathophysiological roles of ITPR3 in various tissues and the mechanisms by which the expression of this isoform is modulated in health and disease.",
+      "query_tags": [
+        "clinical_management"
+      ]
+    },
+    {
+      "pmid": "32142632",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32142632/",
+      "year": "2020",
+      "journal": "Cell host & microbe",
+      "title": "TMEM173 Drives Lethal Coagulation in Sepsis.",
+      "abstract": "The discovery of TMEM173/STING-dependent innate immunity has recently provided guidance for the prevention and management of inflammatory disorders. Here, we show that myeloid TMEM173 occupies an essential role in regulating coagulation in bacterial infections through a mechanism independent of type I interferon response. Mechanistically, TMEM173 binding to ITPR1 controls calcium release from the endoplasmic reticulum in macrophages and monocytes. The TMEM173-dependent increase in cytosolic calcium drives Gasdermin D (GSDMD) cleavage and activation, which triggers the release of F3, the key initiator of blood coagulation. Genetic or pharmacological inhibition of the TMEM173-GSDMD-F3 pathway blocks systemic coagulation and improves animal survival in three models of sepsis (cecal ligation and puncture or bacteremia with Escherichia coli or Streptococcus pneumoniae infection). The upregulation of the TMEM173 pathway correlates with the severity of disseminated intravascular coagulation and mortality in patients with sepsis. Thus, TMEM173 is a key regulator of blood clotting during lethal bacterial infections.",
+      "query_tags": [
+        "clinical_management"
+      ]
+    },
+    {
+      "pmid": "39270020",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39270020/",
+      "year": "2024",
+      "journal": "Science advances",
+      "title": "A pleiotropic recurrent dominant ITPR3 variant causes a complex multisystemic disease.",
+      "abstract": "Inositol 1,4,5-trisphosphate (IP3) receptor type 1 (ITPR1), 2 (ITPR2), and 3 (ITPR3) encode the IP3 receptor (IP3R), a key player in intracellular calcium release. In four unrelated patients, we report that an identical ITPR3 de novo variant-NM_002224.3:c.7570C>T, p.Arg2524Cys-causes, through a dominant-negative effect, a complex multisystemic disorder with immunodeficiency. This leads to defective calcium homeostasis, mitochondrial malfunction, CD4+ lymphopenia, a quasi-absence of naïve CD4+ and CD8+ cells, an increase in memory cells, and a distinct TCR repertoire. The calcium defect was recapitulated in Jurkat knock-in. Site-directed mutagenesis displayed the exquisite sensitivity of Arg2524 to any amino acid change. Despite the fact that all patients had severe immunodeficiency, they also displayed variable multisystemic involvements, including ectodermal dysplasia, Charcot-Marie-Tooth disease, short stature, and bone marrow failure. In conclusion, unlike previously reported ITPR1-3 deficiencies leading to narrow, mainly neurological phenotypes, a recurrent dominant ITPR3 variant leads to a multisystemic disease, defining a unique role for IP3R3 in the tetrameric IP3R complex.",
+      "query_tags": [
+        "clinical_management"
+      ]
+    },
+    {
+      "pmid": "34069992",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34069992/",
+      "year": "2021",
+      "journal": "Genes",
+      "title": "Meta-Analysis of Heifer Traits Identified Reproductive Pathways in Bos indicus Cattle.",
+      "abstract": "Fertility traits measured early in life define the reproductive potential of heifers. Knowledge of genetics and biology can help devise genomic selection methods to improve heifer fertility. In this study, we used ~2400 Brahman cattle to perform GWAS and multi-trait meta-analysis to determine genomic regions associated with heifer fertility. Heifer traits measured were pregnancy at first mating opportunity (PREG1, a binary trait), first conception score (FCS, score 1 to 3) and rebreeding score (REB, score 1 to 3.5). The heritability estimates were 0.17 (0.03) for PREG1, 0.11 (0.05) for FCS and 0.28 (0.05) for REB. The three traits were highly genetically correlated (0.75-0.83) as expected. Meta-analysis was performed using SNP effects estimated for each of the three traits, adjusted for standard error. We identified 1359 significant SNPs (p-value < 9.9 × 10-6 at FDR < 0.0001) in the multi-trait meta-analysis. Genomic regions of 0.5 Mb around each significant SNP from the meta-analysis were annotated to create a list of 2560 positional candidate genes. The most significant SNP was in the vicinity of a genomic region on chromosome 8, encompassing the genes SLC44A1, FSD1L, FKTN, TAL2 and TMEM38B. The genomic region in humans that contains homologs of these genes is associated with age at puberty in girls. Top significant SNPs pointed to additional fertility-related genes, again within a 0.5 Mb region, including ESR2, ITPR1, GNG2, RGS9BP, ANKRD27, TDRD12, GRM1, MTHFD1, PTGDR and NTNG1. Functional pathway enrichment analysis resulted in many positional candidate genes relating to known fertility pathways, including GnRH signaling, estrogen signaling, progesterone mediated oocyte maturation, cAMP signaling, calcium signaling, glutamatergic signaling, focal adhesion, PI3K-AKT ",
+      "query_tags": [
+        "clinical_management"
+      ]
+    },
+    {
+      "pmid": "33168985",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33168985/",
+      "year": "2021",
+      "journal": "European journal of human genetics : EJHG",
+      "title": "Pontocerebellar hypoplasia due to bi-allelic variants in MINPP1.",
+      "abstract": "Pontocerebellar hypoplasia (PCH) describes a group of rare heterogeneous neurodegenerative diseases with prenatal onset. Here we describe eight children with PCH from four unrelated families harboring the homozygous MINPP1 (NM_004897.4) variants; c.75_94del, p.(Leu27Argfs*39), c.851 C > A, p.(Ala284Asp), c.1210 C > T, p.(Arg404*), and c.992 T > G, p.(Ile331Ser). The homozygous p.(Leu27Argfs*39) change is predicted to result in a complete absence of MINPP1. The p.(Arg404*) would likely lead to a nonsense mediated decay, or alternatively, a loss of several secondary structure elements impairing protein folding. The missense p.(Ala284Asp) affects a buried, hydrophobic residue within the globular domain. The introduction of aspartic acid is energetically highly unfavorable and therefore predicted to cause a significant reduction in protein stability. The missense p.(Ile331Ser) affects the tight hydrophobic interactions of the isoleucine by the disruption of the polar side chain of serine, destabilizing the structure of MINPP1. The overlap of the above-mentioned genotypes and phenotypes is highly improbable by chance. MINPP1 is the only enzyme that hydrolyses inositol phosphates in the endoplasmic reticulum lumen and several studies support its role in stress induced apoptosis. The pathomechanism explaining the disease mechanism remains unknown, however several others genes of the inositol phosphatase metabolism (e.g., INPP5K, FIG4, INPP5E, ITPR1) are correlated with phenotypes of neurodevelopmental disorders. Taken together, we present MINPP1 as a novel autosomal recessive pontocerebellar hypoplasia gene.",
+      "query_tags": [
+        "clinical_management"
+      ]
+    }
+  ],
+  "clinical_trials": [
+    {
+      "nct_id": "NCT01793168",
+      "url": "https://clinicaltrials.gov/study/NCT01793168",
+      "title": "Rare Disease Patient Registry & Natural History Study - Coordination of Rare Diseases at Sanford",
+      "status": "RECRUITING",
+      "study_type": "OBSERVATIONAL",
+      "phases": [],
+      "conditions": [
+        "Rare Disorders",
+        "Undiagnosed Disorders",
+        "Disorders of Unknown Prevalence",
+        "Cornelia De Lange Syndrome",
+        "Prenatal Benign Hypophosphatasia",
+        "Perinatal Lethal Hypophosphatasia",
+        "Odontohypophosphatasia",
+        "Adult Hypophosphatasia",
+        "Childhood-onset Hypophosphatasia",
+        "Infantile Hypophosphatasia",
+        "Hypophosphatasia",
+        "Kabuki Syndrome",
+        "Bohring-Opitz Syndrome",
+        "Narcolepsy Without Cataplexy",
+        "Narcolepsy-cataplexy",
+        "Hypersomnolence Disorder",
+        "Idiopathic Hypersomnia Without Long Sleep Time",
+        "Idiopathic Hypersomnia With Long Sleep Time",
+        "Idiopathic Hypersomnia",
+        "Kleine-Levin Syndrome",
+        "Kawasaki Disease",
+        "Leiomyosarcoma",
+        "Leiomyosarcoma of the Corpus Uteri",
+        "Leiomyosarcoma of the Cervix Uteri",
+        "Leiomyosarcoma of Small Intestine",
+        "Acquired Myasthenia Gravis",
+        "Addison Disease",
+        "Hyperacusis (Hyperacousis)",
+        "Juvenile Myasthenia Gravis",
+        "Transient Neonatal Myasthenia Gravis",
+        "Williams Syndrome",
+        "Lyme Disease",
+        "Myasthenia Gravis",
+        "Marinesco Sjogren Syndrome(Marinesco-Sjogren Syndrome)",
+        "Isolated Klippel-Feil Syndrome",
+        "Frasier Syndrome",
+        "Denys-Drash Syndrome",
+        "Beckwith-Wiedemann Syndrome",
+        "Emanuel Syndrome",
+        "Isolated Aniridia",
+        "Axenfeld-Rieger Syndrome",
+        "Aniridia-intellectual Disability Syndrome",
+        "Aniridia - Renal Agenesis - Psychomotor Retardation",
+        "Aniridia - Ptosis - Intellectual Disability - Familial Obesity",
+        "Aniridia - Cerebellar Ataxia - Intellectual Disability",
+        "Aniridia - Absent Patella",
+        "Aniridia",
+        "Peters Anomaly - Cataract",
+        "Peters Anomaly",
+        "Potocki-Shaffer Syndrome",
+        "Silver-Russell Syndrome Due to Maternal Uniparental Disomy of Chromosome 11",
+        "Silver-Russell Syndrome Due to Imprinting Defect of 11p15",
+        "Silver-Russell Syndrome Due to 11p15 Microduplication",
+        "Syndromic Aniridia",
+        "WAGR Syndrome",
+        "Wolf-Hirschhorn Syndrome",
+        "4p16.3 Microduplication Syndrome",
+        "4p Deletion Syndrome, Non-Wolf-Hirschhorn Syndrome",
+        "Autosomal Recessive Stickler Syndrome",
+        "Stickler Syndrome Type 2",
+        "Stickler Syndrome Type 1",
+        "Stickler Syndrome",
+        "Mucolipidosis Type 4",
+        "X-linked Spinocerebellar Ataxia Type 4",
+        "X-linked Spinocerebellar Ataxia Type 3",
+        "X-linked Intellectual Disability - Ataxia - Apraxia",
+        "X-linked Progressive Cerebellar Ataxia",
+        "X-linked Non Progressive Cerebellar Ataxia",
+        "X-linked Cerebellar Ataxia",
+        "Vitamin B12 Deficiency Ataxia",
+        "Toxic Exposure Ataxia",
+        "Unclassified Autosomal Dominant Spinocerebellar Ataxia",
+        "Thyroid Antibody Ataxia",
+        "Sporadic Adult-onset Ataxia of Unknown Etiology",
+        "Spinocerebellar Ataxia With Oculomotor Anomaly",
+        "Spinocerebellar Ataxia With Epilepsy",
+        "Spinocerebellar Ataxia With Axonal Neuropathy Type 2",
+        "Spinocerebellar Ataxia Type 8",
+        "Spinocerebellar Ataxia Type 7",
+        "Spinocerebellar Ataxia Type 6",
+        "Spinocerebellar Ataxia Type 5",
+        "Spinocerebellar Ataxia Type 4",
+        "Spinocerebellar Ataxia Type 37",
+        "Spinocerebellar Ataxia Type 36",
+        "Spinocerebellar Ataxia Type 35",
+        "Spinocerebellar Ataxia Type 34",
+        "Spinocerebellar Ataxia Type 32",
+        "Spinocerebellar Ataxia Type 31",
+        "Spinocerebellar Ataxia Type 30",
+        "Spinocerebellar Ataxia Type 3",
+        "Spinocerebellar Ataxia Type 29",
+        "Spinocerebellar Ataxia Type 28",
+        "Spinocerebellar Ataxia Type 27",
+        "Spinocerebellar Ataxia Type 26",
+        "Spinocerebellar Ataxia Type 25",
+        "Spinocerebellar Ataxia Type 23",
+        "Spinocerebellar Ataxia Type 22",
+        "Spinocerebellar Ataxia Type 21",
+        "Spinocerebellar Ataxia Type 20",
+        "Spinocerebellar Ataxia Type 2",
+        "Spinocerebellar Ataxia Type 19/22",
+        "Spinocerebellar Ataxia Type 18",
+        "Spinocerebellar Ataxia Type 17",
+        "Spinocerebellar Ataxia Type 16",
+        "Spinocerebellar Ataxia Type 15/16",
+        "Spinocerebellar Ataxia Type 14",
+        "Spinocerebellar Ataxia Type 13",
+        "Spinocerebellar Ataxia Type 12",
+        "Spinocerebellar Ataxia Type 11",
+        "Spinocerebellar Ataxia Type 10",
+        "Spinocerebellar Ataxia Type 1 With Axonal Neuropathy",
+        "Spinocerebellar Ataxia Type 1",
+        "Spinocerebellar Ataxia - Unknown",
+        "Spinocerebellar Ataxia - Dysmorphism",
+        "Non Progressive Epilepsy and/or Ataxia With Myoclonus as a Major Feature",
+        "Spasticity-ataxia-gait Anomalies Syndrome",
+        "Spastic Ataxia With Congenital Miosis",
+        "Spastic Ataxia - Corneal Dystrophy",
+        "Spastic Ataxia",
+        "Rare Hereditary Ataxia",
+        "Rare Ataxia",
+        "Recessive Mitochondrial Ataxia Syndrome",
+        "Progressive Epilepsy and/or Ataxia With Myoclonus as a Major Feature",
+        "Posterior Column Ataxia - Retinitis Pigmentosa",
+        "Post-Stroke Ataxia",
+        "Post-Head Injury Ataxia",
+        "Post Vaccination Ataxia",
+        "Polyneuropathy - Hearing Loss - Ataxia - Retinitis Pigmentosa - Cataract",
+        "Muscular Atrophy - Ataxia - Retinitis Pigmentosa - Diabetes Mellitus",
+        "Non-hereditary Degenerative Ataxia",
+        "Paroxysmal Dystonic Choreathetosis With Episodic Ataxia and Spasticity",
+        "Olivopontocerebellar Atrophy - Deafness",
+        "NARP Syndrome",
+        "Myoclonus - Cerebellar Ataxia - Deafness",
+        "Multiple System Atrophy, Parkinsonian Type",
+        "Multiple System Atrophy, Cerebellar Type",
+        "Multiple System Atrophy",
+        "Maternally-inherited Leigh Syndrome",
+        "Machado-Joseph Disease Type 3",
+        "Machado-Joseph Disease Type 2",
+        "Machado-Joseph Disease Type 1",
+        "Leigh Syndrome",
+        "Late-onset Ataxia With Dementia",
+        "Infection or Post Infection Ataxia",
+        "GAD Ataxia",
+        "Hereditary Episodic Ataxia",
+        "Gliadin/Gluten Ataxia",
+        "Friedreich Ataxia",
+        "Fragile X-associated Tremor/Ataxia Syndrome",
+        "Familial Paroxysmal Ataxia",
+        "Exposure to Medications Ataxia",
+        "Episodic Ataxia With Slurred Speech",
+        "Episodic Ataxia Unknown Type",
+        "Episodic Ataxia Type 7",
+        "Episodic Ataxia Type 6",
+        "Episodic Ataxia Type 5",
+        "Episodic Ataxia Type 4",
+        "Episodic Ataxia Type 3",
+        "Episodic Ataxia Type 1",
+        "Epilepsy and/or Ataxia With Myoclonus as Major Feature",
+        "Early-onset Spastic Ataxia-neuropathy Syndrome",
+        "Early-onset Progressive Neurodegeneration - Blindness - Ataxia - Spasticity",
+        "Early-onset Cerebellar Ataxia With Retained Tendon Reflexes",
+        "Early-onset Ataxia With Dementia",
+        "Childhood-onset Autosomal Recessive Slowly Progressive Spinocerebellar Ataxia",
+        "Dilated Cardiomyopathy With Ataxia",
+        "Cataract - Ataxia - Deafness",
+        "Cerebellar Ataxia, Cayman Type",
+        "Cerebellar Ataxia With Peripheral Neuropathy",
+        "Cerebellar Ataxia - Hypogonadism",
+        "Cerebellar Ataxia - Ectodermal Dysplasia",
+        "Cerebellar Ataxia - Areflexia - Pes Cavus - Optic Atrophy - Sensorineural Hearing Loss",
+        "Brain Tumor Ataxia",
+        "Brachydactyly - Nystagmus - Cerebellar Ataxia",
+        "Benign Paroxysmal Tonic Upgaze of Childhood With Ataxia",
+        "Autosomal Recessive Syndromic Cerebellar Ataxia",
+        "Autosomal Recessive Spastic Ataxia With Leukoencephalopathy",
+        "Autosomal Recessive Spastic Ataxia of Charlevoix-Saguenay",
+        "Autosomal Recessive Spastic Ataxia - Optic Atrophy - Dysarthria",
+        "Autosomal Recessive Spastic Ataxia",
+        "Autosomal Recessive Metabolic Cerebellar Ataxia",
+        "Autosomal Dominant Spinocerebellar Ataxia Due to Repeat Expansions That do Not Encode Polyglutamine",
+        "Autosomal Recessive Ataxia, Beauce Type",
+        "Autosomal Recessive Ataxia Due to Ubiquinone Deficiency",
+        "Autosomal Recessive Ataxia Due to PEX10 Deficiency",
+        "Autosomal Recessive Degenerative and Progressive Cerebellar Ataxia",
+        "Autosomal Recessive Congenital Cerebellar Ataxia Due to MGLUR1 Deficiency",
+        "Autosomal Recessive Congenital Cerebellar Ataxia Due to GRID2 Deficiency",
+        "Autosomal Recessive Congenital Cerebellar Ataxia",
+        "Autosomal Recessive Cerebellar Ataxia-pyramidal Signs-nystagmus-oculomotor Apraxia Syndrome",
+        "Autosomal Recessive Cerebellar Ataxia-epilepsy-intellectual Disability Syndrome Due to WWOX Deficiency",
+        "Autosomal Recessive Cerebellar Ataxia-epilepsy-intellectual Disability Syndrome Due to TUD Deficiency",
+        "Autosomal Recessive Cerebellar Ataxia-epilepsy-intellectual Disability Syndrome Due to KIAA0226 Deficiency",
+        "Autosomal Recessive Cerebellar Ataxia-epilepsy-intellectual Disability Syndrome",
+        "Autosomal Recessive Cerebellar Ataxia With Late-onset Spasticity",
+        "Autosomal Recessive Cerebellar Ataxia Due to STUB1 Deficiency",
+        "Autosomal Recessive Cerebellar Ataxia Due to a DNA Repair Defect",
+        "Autosomal Recessive Cerebellar Ataxia - Saccadic Intrusion",
+        "Autosomal Recessive Cerebellar Ataxia - Psychomotor Retardation",
+        "Autosomal Recessive Cerebellar Ataxia - Blindness - Deafness",
+        "Autosomal Recessive Cerebellar Ataxia",
+        "Autosomal Dominant Spinocerebellar Ataxia Due to a Polyglutamine Anomaly",
+        "Autosomal Dominant Spinocerebellar Ataxia Due to a Point Mutation",
+        "Autosomal Dominant Spinocerebellar Ataxia Due to a Channelopathy",
+        "Autosomal Dominant Spastic Ataxia Type 1",
+        "Autosomal Dominant Spastic Ataxia",
+        "Autosomal Dominant Optic Atrophy",
+        "Ataxia-telangiectasia Variant",
+        "Ataxia-telangiectasia",
+        "Autosomal Dominant Cerebellar Ataxia, Deafness and Narcolepsy",
+        "Autosomal Dominant Cerebellar Ataxia Type 4",
+        "Autosomal Dominant Cerebellar Ataxia Type 3",
+        "Autosomal Dominant Cerebellar Ataxia Type 2",
+        "Autosomal Dominant Cerebellar Ataxia Type 1",
+        "Autosomal Dominant Cerebellar Ataxia",
+        "Ataxia-telangiectasia-like Disorder",
+        "Ataxia With Vitamin E Deficiency",
+        "Ataxia With Dementia",
+        "Ataxia - Oculomotor Apraxia Type 1",
+        "Ataxia - Other",
+        "Ataxia - Genetic Diagnosis - Unknown",
+        "Acquired Ataxia",
+        "Adult-onset Autosomal Recessive Cerebellar Ataxia",
+        "Alcohol Related Ataxia",
+        "Multiple Endocrine Neoplasia",
+        "Multiple Endocrine Neoplasia Type II",
+        "Multiple Endocrine Neoplasia Type 1",
+        "Multiple Endocrine Neoplasia Type 2",
+        "Multiple Endocrine Neoplasia, Type IV",
+        "Multiple Endocrine Neoplasia, Type 3",
+        "Multiple Endocrine Neoplasia (MEN) Syndrome",
+        "Multiple Endocrine Neoplasia Type 2B",
+        "Multiple Endocrine Neoplasia Type 2A",
+        "Atypical Hemolytic Uremic Syndrome",
+        "Atypical HUS",
+        "Wiedemann-Steiner Syndrome",
+        "Breast Implant-Associated Anaplastic Large Cell Lymphoma",
+        "Autoimmune/Inflammatory Syndrome Induced by Adjuvants (ASIA)",
+        "Hemophagocytic Lymphohistiocytosis",
+        "Behcet&#39;s Disease",
+        "Alagille Syndrome",
+        "Inclusion Body Myopathy With Early-onset Paget Disease and Frontotemporal Dementia (IBMPFD)",
+        "Lowe Syndrome",
+        "Pitt Hopkins Syndrome",
+        "1p36 Deletion Syndrome",
+        "Jansen Type Metaphyseal Chondrodysplasia",
+        "Cockayne Syndrome",
+        "Chronic Recurrent Multifocal Osteomyelitis",
+        "CRMO",
+        "Malan Syndrome",
+        "Hereditary Sensory and Autonomic Neuropathy Type Ie",
+        "VCP Disease",
+        "Hypnic Jerking",
+        "Sleep Myoclonus",
+        "Mollaret Meningitis",
+        "Recurrent Viral Meningitis",
+        "CRB1",
+        "Leber Congenital Amaurosis",
+        "Retinitis Pigmentosa",
+        "Rare Retinal Disorder",
+        "KCNMA1-Channelopathy",
+        "Primary Biliary Cirrhosis",
+        "ZMYND11",
+        "Transient Global Amnesia",
+        "Glycogen Storage Disease",
+        "Alstrom Syndrome",
+        "White Sutton Syndrome",
+        "DNM1",
+        "EIEE31",
+        "Myhre Syndrome",
+        "Recurrent Respiratory Papillomatosis",
+        "Laryngeal Papillomatosis",
+        "Tracheal Papillomatosis",
+        "Refsum Disease",
+        "Nicolaides Baraitser Syndrome",
+        "Leukodystrophy",
+        "Tango2",
+        "Cauda Equina Syndrome",
+        "Rare Gastrointestinal Disorders",
+        "Achalasia-Addisonian Syndrome",
+        "Achalasia Cardia",
+        "Achalasia Icrocephaly Syndrome",
+        "Anal Fistula",
+        "Congenital Sucrase-Isomaltase Deficiency",
+        "Eosinophilic Gastroenteritis",
+        "Idiopathic Gastroparesis",
+        "Hirschsprung Disease",
+        "Rare Inflammatory Bowel Disease",
+        "Intestinal Pseudo-Obstruction",
+        "Scleroderma",
+        "Short Bowel Syndrome",
+        "Sacral Agenesis",
+        "Sacral Agenesis Syndrome",
+        "Caudal Regression",
+        "Scheuermann Disease",
+        "SMC1A Truncated Mutations (Causing Loss of Gene Function)",
+        "Cystinosis",
+        "Juvenile Nephropathic Cystinosis",
+        "Nephropathic Cystinosis",
+        "Kennedy Disease",
+        "Spinal Bulbar Muscular Atrophy",
+        "Warburg Micro Syndrome",
+        "Mucolipidoses",
+        "Mitochondrial Diseases",
+        "Mitochondrial Aminoacyl-tRNA Synthetases",
+        "Mt-aaRS Disorders",
+        "Hypertrophic Olivary Degeneration",
+        "Non-Ketotic Hyperglycinemia",
+        "Fish Odor Syndrome",
+        "Halitosis",
+        "Isolated Congenital Asplenia",
+        "Lambert Eaton (LEMS)",
+        "Biliary Atresia",
+        "STAG1 Gene Mutation",
+        "Coffin Lowry Syndrome",
+        "Borjeson-Forssman-Lehman Syndrome",
+        "Blau Syndrome",
+        "Arginase 1 Deficiency",
+        "HSPB8 Myopathy",
+        "Beta-Mannosidosis",
+        "TBX4 Syndrome",
+        "DHDDS Gene Mutations",
+        "MAND-MBD5-Associated Neurodevelopmental Disorder",
+        "Constitutional Mismatch Repair Deficiency (CMMRD)",
+        "SPATA5 Disorder",
+        "SPATA5L1 Related Disorder",
+        "Acrodysostosis",
+        "Multi-systematic Smooth Muscle Dysfunction Syndrome",
+        "CRELD1 (Cysteine Rich With EGF Like Domains 1)",
+        "GNB1 Syndrome",
+        "Pyruvate Dehydrogenase Complex Deficiency Disease",
+        "Beta Mannosidosis",
+        "Kbg Syndrome",
+        "Labrune Syndrome",
+        "Metachromatic Leukodystrophy (MLD)",
+        "Moyamoya Disease",
+        "OPHN1 Syndrome",
+        "Oculopharyngeal Muscular Dystrophy (OPMD)",
+        "TUBB3 Mutation",
+        "WOREE (WWOX-related Epileptic Encephalopathy",
+        "SCAR12",
+        "Skraban-Deardorff Syndrome",
+        "Hereditary Myopathy With Early Respiratory Failure",
+        "Parry Romberg Syndrome",
+        "Lesch-Nyhan Disease",
+        "GNB1 Gene Mutation",
+        "Pierpont Syndrome",
+        "TBL1XR1 Gene Variant",
+        "Activated PI3K Delta Syndrome (APDS)",
+        "Adult Onset Leukoencephalopathy With Axonal Spheroids and Pigmented Glia (ALSP)",
+        "Brain Abnormalities, Neurodegeneration, and Dysosteosclerosis",
+        "CSF1R Related Disease (CSF1R-RD)",
+        "Hereditary Diffuse Leukoencephalopathy With Axonal Spheroids and Pigmented Glia",
+        "Nasu-Hakola Disease"
+      ],
+      "interventions": [],
+      "min_age": "",
+      "max_age": "",
+      "sex": "ALL",
+      "eligibility_criteria": "Inclusion Criteria:\n\n* Diagnosis of a rare disease, a disease of unknown prevalence, undiagnosed or an unaffected carrier of a rare/uncommon disease\n\nExclusion Criteria:\n\n* Diagnosis of a disease which is not rare",
+      "matched_term": "ITPR1"
+    },
+    {
+      "nct_id": "NCT05822908",
+      "url": "https://clinicaltrials.gov/study/NCT05822908",
+      "title": "A Safety and Pharmacokinetics Trial of VO659 in SCA1, SCA3 and HD",
+      "status": "RECRUITING",
+      "study_type": "INTERVENTIONAL",
+      "phases": [
+        "PHASE1",
+        "PHASE2"
+      ],
+      "conditions": [
+        "Spinocerebellar Ataxia Type 1",
+        "Spinocerebellar Ataxia Type 3",
+        "Huntington Disease"
+      ],
+      "interventions": [
+        "DRUG: VO659"
+      ],
+      "min_age": "25 Years",
+      "max_age": "60 Years",
+      "sex": "ALL",
+      "eligibility_criteria": "Main Inclusion Criteria:\n\n* Provide written informed consent (signed and dated). Patients should be assessed for their ability to give informed consent using the Evaluation to Sign Consent tool.\n* Is ≥25 and ≤60 years of age inclusive, of any gender, at the time of signing the informed consent.\n* Have SCA1, SCA3 or HD meeting one of the following criteria:\n\n  1. SCA1 and SCA3: mild to moderate disease with a Scale for Assessment and Rating of Ataxia (SARA) score of ≥3 and ≤18\n  2. HD: early manifest, Stage I disease with a Total Functional Capacity (TFC) Score of ≥11 and ≤13 and a Unified Huntington's Disease Rating Scale (UHDRS) Diagnostic Confidence Level (DCL) of 4.\n* Have genetically confirmed disease, defined by increased cytosine, adenine, and guanine (CAG) repeat length in the disease-causing allele by direct DNA testing. For each indication the requirements are:\n\n  1. SCA1: ≥41 contiguous, uninterrupted CAG repeats in the ATXN1 gene\n  2. SCA3: ≥61 repeats in the ATXN3 gene\n  3. HD: ≥40 CAG repeats in the HTT gene.\n* Please note there will be additional inclusion criteria\n\nMain Exclusion Criteria:\n\n* Have any condition that would prevent participation in trial assessments.\n*",
+      "matched_term": "spinocerebellar ataxia 29"
+    },
+    {
+      "nct_id": "NCT03408080",
+      "url": "https://clinicaltrials.gov/study/NCT03408080",
+      "title": "Open Pilot Trial of BHV-4157",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "study_type": "INTERVENTIONAL",
+      "phases": [
+        "PHASE3"
+      ],
+      "conditions": [
+        "Spinocerebellar Ataxias",
+        "Spinocerebellar Ataxia Type 1",
+        "Spinocerebellar Ataxia Type 2",
+        "Spinocerebellar Ataxia 3",
+        "Spinocerebellar Ataxia Type 6",
+        "MSA-C"
+      ],
+      "interventions": [
+        "DRUG: BHV-4157"
+      ],
+      "min_age": "18 Years",
+      "max_age": "75 Years",
+      "sex": "ALL",
+      "eligibility_criteria": "Inclusion Criteria:\n\n1. Informed Consent a. Subjects (or legally acceptable representative as required by the IRB/IEC) must provide a written signed informed consent form/forms (IRB/EC specific) prior to the initiation of any protocol required procedures.\n2. Age and Sex a. Male and female outpatient subjects between the ages of 18 - 75, inclusive\n3. Target Populations\n\n   a. Subjects with (1) a known or suspected diagnosis of a specific hereditary ataxia: SCA3/dizziness-predominant or SCA1, SCA2, SCA3, SCA6, already taking Riluzole for more than 8 weeks; (2) non-genetic pure cerebellar ataxia; (3) MSA-C: i. SCA subjects should have confirmed genotypic diagnosis from a CLIA-certified lab or a family member that has had such testing.\n\n   ii. Alternatively, subjects must be willing to undergo genetic testing from a CLIA-certified lab if testing has not been previously done on the study subject and a copy of results is not available for verification.\n\n   b. Ability to ambulate 8 meters without assistance (canes and other devices allowed); c. Determined by the investigator to be medically stable at Baseline as assessed by medical history, physical examination, laboratory test results av",
+      "matched_term": "spinocerebellar ataxia 29"
+    },
+    {
+      "nct_id": "NCT06277661",
+      "url": "https://clinicaltrials.gov/study/NCT06277661",
+      "title": "The Mom and Infant Outcomes (MOMI) Study",
+      "status": "RECRUITING",
+      "study_type": "INTERVENTIONAL",
+      "phases": [
+        "NA"
+      ],
+      "conditions": [
+        "Postpartum Depression",
+        "Postpartum Anxiety",
+        "Cardiometabolic Syndrome"
+      ],
+      "interventions": [
+        "BEHAVIORAL: MOMI PODS",
+        "BEHAVIORAL: Enhanced Usual Care (EUC)"
+      ],
+      "min_age": "",
+      "max_age": "",
+      "sex": "FEMALE",
+      "eligibility_criteria": "Inclusion Criteria:\n\nTo be eligible for the MOMI PODS RCT, individuals will be required to be pregnant, with a current diagnosis or history of one or more of the following reflected in the medical record or by self-report - chronic hypertension (with or without super-imposed preeclampsia); gestational hypertension; preeclampsia; eclampsia; hemolysis, elevated liver enzymes and low platelets (HELLP) syndrome; type 1 diabetes mellitus; type 2 diabetes mellitus; gestational diabetes mellitus (GDM); a depressive disorder (e.g., major depressive disorder, persistent depressive disorder) or anxiety disorder (e.g., generalized anxiety disorder, panic disorder).43-48 Inclusion criteria will also include a singleton pregnancy and medical record documentation or self-report of private or government-sponsored health insurance at the time of enrollment.\n\nExclusion Criteria:\n\nExclusion criteria will include the presence of a pre-existing, community driven MOMI PODS referral and enrollment into the program, maternal history of a seizure disorder, medical record documentation or self-report of a major complication of the infant that would be expected to preclude them from receiving or significant",
+      "matched_term": "Gillespie syndrome"
+    },
+    {
+      "nct_id": "NCT05674656",
+      "url": "https://clinicaltrials.gov/study/NCT05674656",
+      "title": "Pharmacokinetics, Safety, Tolerability of Dolutegravir/Rilpivirine in Pediatrics",
+      "status": "RECRUITING",
+      "study_type": "INTERVENTIONAL",
+      "phases": [
+        "PHASE1",
+        "PHASE2"
+      ],
+      "conditions": [
+        "HIV Infections"
+      ],
+      "interventions": [
+        "DRUG: Dolutegravir/Rilpivirine FDC"
+      ],
+      "min_age": "6 Years",
+      "max_age": "12 Years",
+      "sex": "ALL",
+      "eligibility_criteria": "Inclusion Criteria:\n\n* Human immuno virus Type-1 (HIV-1) infected child 6 years to less than 12 years of age at the time of signing the informed consent form .\n* Body weight greater than or equal to 25 kilogram (kg) at entry.\n* Confirmed HIV-1-infection\n* Participant has taken the same Antiretroviral therapy (ART) regimen in the 6 months (180 days) prior to Screening, as determined by the site investigator based on participant/parent/guardian report and available medical records.\n* Has a plasma HIV-1 Ribonucleic Acid (RNA) result less than 50 copies/mL at Screening\n* Has at least one documented plasma HIV-1 RNA result less than the lower limit of detection of the assay from a specimen collected in the 6-12 months (180-365 days) prior to Screening OR Has at least one documented plasma HIV-1 RNA result less than the lower limit of detection of the assay from a specimen collected less than 6 months (within 179 days) prior to entry and at least one documented plasma HIV-1 RNA result less than the lower limit of detection of the assay from a specimen collected in the 12-18 months (365-545 days) prior to Screening\n* For participants of reproductive potential (defined as having reached me",
+      "matched_term": "Gillespie syndrome"
+    },
+    {
+      "nct_id": "NCT06960759",
+      "url": "https://clinicaltrials.gov/study/NCT06960759",
+      "title": "Mechanisms of Change in Behavioral Cough Suppression Therapy for Refractory Chronic Cough",
+      "status": "RECRUITING",
+      "study_type": "INTERVENTIONAL",
+      "phases": [
+        "PHASE2"
+      ],
+      "conditions": [
+        "Chronic Cough (CC)",
+        "Refractory Chronic Cough",
+        "Unexplained Chronic Cough"
+      ],
+      "interventions": [
+        "BEHAVIORAL: BCS+inactive",
+        "COMBINATION_PRODUCT: BCS+active"
+      ],
+      "min_age": "18 Years",
+      "max_age": "99 Years",
+      "sex": "ALL",
+      "eligibility_criteria": "INCLUSION CRITERIA\n\nTo be eligible to participate, participants must meet the following criteria:\n\n* 18 - 99 years of age\n* Diagnosis of refractory or unexplained chronic cough\n* Normal chest imaging (x-ray or CT scan) within past 2 years, without change in cough symptoms\n* If you a potential participant has asthma, the following criteria must be met:\n\n  * Asthma diagnosed by a pulmonary provider\n  * Documentation from a pulmonary provider that asthma is well-controlled\n  * Agree to carry prescribed rescue inhaler to each study visit\n  * Can tolerate, and agree to, avoid rescue inhaler use for 4 hours prior to each study visit. If rescue inhaler use is unavoidable within 4 hours of a study visit, agree to inform researchers in advance so that the session can be rescheduled.\n* Normal pulmonary function testing with spirometry (FEV1/FVC of at least 70% if diagnosed with asthma) within 2 years (6 months for those with a diagnosis of asthma), without change in symptoms since (NOTE: spirometry is included as part of cough threshold testing and can serve as this criteria if the participant has not had spirometry within the designated time.)\n* Laryngoscopy or stroboscopy within 2 years wi",
+      "matched_term": "Gillespie syndrome"
+    }
+  ],
+  "verified_urls": [
+    "https://clinicaltrials.gov/study/NCT01793168",
+    "https://clinicaltrials.gov/study/NCT03408080",
+    "https://clinicaltrials.gov/study/NCT05674656",
+    "https://clinicaltrials.gov/study/NCT05822908",
+    "https://clinicaltrials.gov/study/NCT06277661",
+    "https://clinicaltrials.gov/study/NCT06960759",
+    "https://myvariant.info/v1/variant/chr3%3Ag.4562715G%3EA",
+    "https://pubmed.ncbi.nlm.nih.gov/19426747/",
+    "https://pubmed.ncbi.nlm.nih.gov/30761659/",
+    "https://pubmed.ncbi.nlm.nih.gov/31130358/",
+    "https://pubmed.ncbi.nlm.nih.gov/31790953/",
+    "https://pubmed.ncbi.nlm.nih.gov/32132708/",
+    "https://pubmed.ncbi.nlm.nih.gov/32142632/",
+    "https://pubmed.ncbi.nlm.nih.gov/33168985/",
+    "https://pubmed.ncbi.nlm.nih.gov/34021502/",
+    "https://pubmed.ncbi.nlm.nih.gov/34069992/",
+    "https://pubmed.ncbi.nlm.nih.gov/34589396/",
+    "https://pubmed.ncbi.nlm.nih.gov/38482414/",
+    "https://pubmed.ncbi.nlm.nih.gov/38873928/",
+    "https://pubmed.ncbi.nlm.nih.gov/39270020/",
+    "https://pubmed.ncbi.nlm.nih.gov/39708293/",
+    "https://pubmed.ncbi.nlm.nih.gov/40052263/",
+    "https://www.ncbi.nlm.nih.gov/clinvar/variation/2662739/",
+    "https://www.ncbi.nlm.nih.gov/clinvar/variation/5037250/",
+    "https://www.ncbi.nlm.nih.gov/clinvar/variation/5037374/",
+    "https://www.ncbi.nlm.nih.gov/clinvar/variation/5037572/",
+    "https://www.ncbi.nlm.nih.gov/clinvar/variation/5038309/",
+    "https://www.ncbi.nlm.nih.gov/clinvar/variation/809404/",
+    "https://www.ncbi.nlm.nih.gov/gene/3708"
+  ]
+}

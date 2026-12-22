@@ -1,0 +1,689 @@
+{
+  "id": "AITX-40003",
+  "patient": {
+    "genotype": [
+      {
+        "gene": "SPTLC1",
+        "transcript": "NM_006415.4",
+        "variant_cdna": "c.116T>A",
+        "variant_protein": "p.Leu39His",
+        "zygosity": "heterozygous"
+      }
+    ],
+    "clinical_context": "The individual is a 14 year old male with slowly progressive loss of sensation in their lower extremities. They initially had good growth but around 10 years of age began losing weight and now appear very thin. Their caloric intake is poor. They have a positive Gower sign."
+  },
+  "retrieved_at_utc": "2026-12-22T12:58:37Z",
+  "ncbi_gene": {
+    "gene_id": "10558",
+    "url": "https://www.ncbi.nlm.nih.gov/gene/10558",
+    "symbol": "SPTLC1",
+    "description": "serine palmitoyltransferase long chain base subunit 1",
+    "aliases": "ALS27, HLP, HSAN1, HSN1, LBC1, LCB1, SPT1, SPTI",
+    "chromosome": "9",
+    "maplocation": "9q22.31",
+    "summary": "This gene encodes a member of the class-II pyridoxal-phosphate-dependent aminotransferase family. The encoded protein is the long chain base subunit 1 of serine palmitoyltransferase. Serine palmitoyltransferase converts L-serine and palmitoyl-CoA to 3-oxosphinganine with pyridoxal 5'-phosphate and is the key enzyme in sphingolipid biosynthesis. Mutations in this gene were identified in patients with hereditary sensory neuropathy type 1. Alternatively spliced variants encoding different isoforms have been identified. Pseudogenes of this gene have been defined on chromosomes 1, 6, 10, and 13. [provided by RefSeq, Jul 2013]"
+  },
+  "clinvar": [
+    {
+      "variation_id": "5044057",
+      "accession": "VCV005044057",
+      "url": "https://www.ncbi.nlm.nih.gov/clinvar/variation/5044057/",
+      "title": "SPTLC1, IVS5, G-T, -1",
+      "clinical_significance": "Pathogenic",
+      "review_status": "no assertion criteria provided",
+      "conditions": [
+        "Hyperkeratosis lenticularis perstans"
+      ],
+      "match_type": "gene_pathogenic"
+    },
+    {
+      "variation_id": "5044056",
+      "accession": "VCV005044056",
+      "url": "https://www.ncbi.nlm.nih.gov/clinvar/variation/5044056/",
+      "title": "NM_006415.4(SPTLC1):c.620_624del (p.Lys207fs)",
+      "clinical_significance": "Pathogenic",
+      "review_status": "no assertion criteria provided",
+      "conditions": [
+        "Hyperkeratosis lenticularis perstans"
+      ],
+      "match_type": "gene_pathogenic"
+    },
+    {
+      "variation_id": "5044055",
+      "accession": "VCV005044055",
+      "url": "https://www.ncbi.nlm.nih.gov/clinvar/variation/5044055/",
+      "title": "NM_006415.4(SPTLC1):c.299_300del (p.Cys100fs)",
+      "clinical_significance": "Pathogenic",
+      "review_status": "no assertion criteria provided",
+      "conditions": [
+        "Hyperkeratosis lenticularis perstans"
+      ],
+      "match_type": "gene_pathogenic"
+    },
+    {
+      "variation_id": "5044054",
+      "accession": "VCV005044054",
+      "url": "https://www.ncbi.nlm.nih.gov/clinvar/variation/5044054/",
+      "title": "NM_006415.4(SPTLC1):c.1254+5G>T",
+      "clinical_significance": "Pathogenic",
+      "review_status": "no assertion criteria provided",
+      "conditions": [
+        "Hyperkeratosis lenticularis perstans"
+      ],
+      "match_type": "gene_pathogenic"
+    }
+  ],
+  "myvariant": [
+    {
+      "_id": "chr9:g.94843156A>T",
+      "url": "https://myvariant.info/v1/variant/chr9%3Ag.94843156A%3ET",
+      "clinvar": {
+        "_license": "http://bit.ly/2SQdcI0",
+        "allele_id": 2893667,
+        "alt": "T",
+        "chrom": "9",
+        "cytogenic": "9q22.31",
+        "gene": {
+          "id": "10558",
+          "symbol": "SPTLC1"
+        },
+        "hg19": {
+          "end": 94843156,
+          "start": 94843156
+        },
+        "hg38": {
+          "end": 92080874,
+          "start": 92080874
+        },
+        "hgvs": {
+          "coding": [
+            "LRG_272t1:c.350T>A",
+            "NM_001281303.2:c.350T>A",
+            "NM_001368272.1:c.-150T>A",
+            "NM_001368273.1:c.-116T>A",
+            "NM_006415.4:c.350T>A",
+            "NM_178324.3:c.350T>A"
+          ],
+          "genomic": [
+            "LRG_272:g.39535T>A",
+            "NC_000009.11:g.94843156A>T",
+            "NC_000009.12:g.92080874A>T",
+            "NG_007950.1:g.39535T>A"
+          ],
+          "protein": [
+            "LRG_272p1:p.Val117Asp",
+            "NP_001268232.1:p.Val117Asp",
+            "NP_006406.1:p.Val117Asp",
+            "NP_006406.1:p.Val117Asp",
+            "NP_847894.1:p.Val117Asp"
+          ]
+        },
+        "rcv": {
+          "accession": "RCV003506433",
+          "clinical_significance": "Uncertain significance",
+          "conditions": {
+            "identifiers": {
+              "medgen": "C0020071",
+              "mondo": "MONDO:0018213",
+              "orphanet": "36386"
+            },
+            "name": "Hereditary sensory and autonomic neuropathy type 1 (HSAN1)",
+            "synonyms": [
+              "HSAN 1",
+              "HSN Type I",
+              "Hereditary Sensory Neuropathy Type I"
+            ]
+          },
+          "last_evaluated": "2022-11-04",
+          "number_submitters": 1,
+          "origin": "germline",
+          "preferred_name": "NM_006415.4(SPTLC1):c.350T>A (p.Val117Asp)",
+          "review_status": "criteria provided, single submitter"
+        },
+        "ref": "A",
+        "rsid": "rs1834856605",
+        "type": "single nucleotide variant",
+        "variant_id": 2731046
+      },
+      "cadd_phred": 29.3,
+      "gnomad_exome_af": null,
+      "snpeff": {
+        "_license": "http://bit.ly/2suyRKt",
+        "ann": [
+          {
+            "cdna": {
+              "length": "2825",
+              "position": "454"
+            },
+            "cds": {
+              "length": "1542",
+              "position": "350"
+            },
+            "effect": "missense_variant",
+            "feature_id": "NM_001281303.1",
+            "feature_type": "transcript",
+            "gene_id": "SPTLC1",
+            "genename": "SPTLC1",
+            "hgvs_c": "c.350T>A",
+            "hgvs_p": "p.Val117Asp",
+            "protein": {
+              "length": "513",
+              "position": "117"
+            },
+            "putative_impact": "MODERATE",
+            "rank": "4",
+            "total": "15",
+            "transcript_biotype": "protein_coding"
+          },
+          {
+            "cdna": {
+              "length": "2857",
+              "position": "454"
+            },
+            "cds": {
+              "length": "1422",
+              "position": "350"
+            },
+            "effect": "missense_variant",
+            "feature_id": "NM_006415.3",
+            "feature_type": "transcript",
+            "gene_id": "SPTLC1",
+            "genename": "SPTLC1",
+            "hgvs_c": "c.350T>A",
+            "hgvs_p": "p.Val117Asp",
+            "protein": {
+              "length": "473",
+              "position": "117"
+            },
+            "putative_impact": "MODERATE",
+            "rank": "4",
+            "total": "15",
+            "transcript_biotype": "protein_coding"
+          },
+          {
+            "cdna": {
+              "length": "1037",
+              "position": "454"
+            },
+            "cds": {
+              "length": "432",
+              "position": "350"
+            },
+            "effect": "missense_variant",
+            "feature_id": "NM_178324.2",
+            "feature_type": "transcript",
+            "gene_id": "SPTLC1",
+            "genename": "SPTLC1",
+            "hgvs_c": "c.350T>A",
+            "hgvs_p": "p.Val117Asp",
+            "protein": {
+              "length": "143",
+              "position": "117"
+            },
+            "putative_impact": "MODERATE",
+            "rank": "4",
+            "total": "6",
+            "transcript_biotype": "protein_coding"
+          }
+        ]
+      }
+    }
+  ],
+  "pubmed": [
+    {
+      "pmid": "15319794",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15319794/",
+      "year": "2004",
+      "journal": "Drugs of today (Barcelona, Spain : 1998)",
+      "title": "Hereditary sensory neuropathies.",
+      "abstract": "Hereditary sensory neuropathies (HSNs) are a group of genetically determined peripheral neuropathies with prominent disturbance of the peripheral sensory neurons. They are characterized by sensory loss, insensitivity to pain, a variable degree of muscle weakness and wasting, as well as autonomic features. Frequent complications are foot ulcerations and infections that may lead to osteomyelitis, followed by necrosis and amputations. Consequently, the hereditary sensory neuropathies have also been termed ulceromutilating neuropathies. On the other hand, in the presence of additional motor weakness, they have been subclassified among the group of Charcot-Marie-Tooth (CMT) disorders. Sporadic and familial cases with different modes of inheritance are known to affect both children and adults. The most prevalent forms of the autosomal dominantly inherited hereditary sensory neuropathies are HSN I and CMT 2b. HSN I is associated with mutations in the SPTLC1 gene, whereas mutations in the RAB7 gene have been identified in CMT 2b. However, at least one more hitherto unknown gene responsible for autosomal-dominant hereditary sensory neuropathies must exist. Autosomal-recessive hereditary sensory neuropathies types III and IV, and probably also type V, result from mutations in the IKBKAP and NTRK1 genes. Very recently, the gene in HSN II (HSN2) has been identified. A spontaneous autosomal-recessive mutation in the Cct4 gene has been reported in the Sprague-Dawley rat strain with early onset sensory neuropathy. Although no curative treatment is available so far, and current therapy is limited to symptom relief, these molecular genetic advances in knowledge about the hereditary sensory neuropathies can be translated into clinical practice by improving diagnosis and genetic counselin",
+      "query_tags": [
+        "therapy_and_aso"
+      ]
+    },
+    {
+      "pmid": "31512789",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31512789/",
+      "year": "2020",
+      "journal": "Journal of cellular biochemistry",
+      "title": "Decreased SPTLC1 expression predicts worse outcomes in ccRCC patients.",
+      "abstract": "OBJECTIVE: Serine palmitoyltransferase, long chain base subunit 1 (SPTLC1) catalyzes the first step in sphingolipid synthesis and has been implicated in the progression of various cancers. However, its role in clear cell renal cell carcinoma (ccRCC) remains unclear. Here, we investigated the expression and prognostic value of SPTLC1 in ccRCC. METHODS: Three ccRCC patient cohorts were studied. ccRCC and adjacent normal kidney tissue samples were obtained from 183 patients at the Fudan University Shanghai Cancer Center (FUSCC) and subjected to immunohistochemical staining and quantitative reverse-transcription polymerase chain reaction to evaluate SPTLC1 protein and messenger RNA (mRNA) expression. Two validation cohorts consisting of mRNA and clinicopathological data sets from patients with ccRCC were obtained from the Cancer Genome Atlas (TCGA, n = 429) and Oncomine (n = 178) databases. Associations between low and high SPTLC1 mRNA and protein expression and survival were evaluated using the Kaplan-Meier method and log-rank test. Independent prognostic factors were identified using univariate and multivariate Cox regression analysis. RESULTS: SPTLC1 mRNA or protein were expressed at significantly lower levels in ccRCC tissues compared with normal kidney tissues in all three patient cohorts (P < .001). Low SPTLC1 expression was significantly associated with shorter overall survival in the FUSCC (P = .041) and Oncomine (P < .001) cohorts, and was significantly associated with shorter overall survival (P < .0001) and progression-free survival (P < .001) in the TCGA cohort. Bioinformatics analysis identified 10 genes significantly coregulated with SPTLC1 in ccRCC, most of which contributed to sphingomyelin metabolism (SPTLC2, SPTLC3, SPTSSA, SPTSSB, ORMDL1, ORMDL2, ORMDL3, ",
+      "query_tags": [
+        "therapy_and_aso"
+      ]
+    },
+    {
+      "pmid": "39666121",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39666121/",
+      "year": "2024",
+      "journal": "Journal of neurology",
+      "title": "Genetic and functional analyses of SPTLC1 in juvenile amyotrophic lateral sclerosis.",
+      "abstract": "INTRODUCTION: Amyotrophic lateral sclerosis (ALS) is a progressive neurodegenerative disorder of the motor system. Pathogenic variants in SPTLC1, encoding a subunit of serine palmitoyltransferase, cause hereditary sensory and autonomic neuropathy type 1 (HSAN1), and have recently been associated with juvenile ALS. SPTLC1 variants associated with ALS cause elevated levels of sphinganines and ceramides. Reports on ALS associated with SPTLC1 remain limited. This study aimed to investigate the frequency of SPTLC1 variants in ALS and relevant clinical characteristics. METHODS: We analyzed whole-exome and whole-genome sequence data from 40 probands with familial ALS and 413 patients with sporadic ALS without previously identified causative variants. Reverse transcription polymerase chain reaction (RT-PCR) analysis and droplet digital PCR (ddPCR) were used to assess splicing and mosaicism, respectively. Plasma sphingolipid levels were quantified to analyze biochemical consequences. RESULTS: The heterozygous c.58G>A, p.Ala20Thr variant was identified in a 21-year-old Japanese female patient presenting with symmetric weakness which slowly progressed over 15 years. RT-PCR analysis showed no splice defects. Plasma sphingolipid levels in the patient were significantly increased compared to her asymptomatic parents. ddPCR revealed that the asymptomatic father harbored a mosaic variant with 17% relative mutant allele abundance in peripheral blood leukocytes. CONCLUSIONS: We identified a pathogenic c.58G>A, p.Ala20Thr SPTLC1 variant in a patient with juvenile ALS, likely inherited from an asymptomatic parent with mosaicism. Lipid analysis results are consistent with previous findings on SPTLC1-associated ALS. Further studies are necessary to determine the clinical effect of mosaic var",
+      "query_tags": [
+        "therapy_and_aso"
+      ]
+    },
+    {
+      "pmid": "38660786",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38660786/",
+      "year": "2024",
+      "journal": "Circulation",
+      "title": "SPTLC3 Is Essential for Complex I Activity and Contributes to Ischemic Cardiomyopathy.",
+      "abstract": "BACKGROUND: Dysregulated metabolism of bioactive sphingolipids, including ceramides and sphingosine-1-phosphate, has been implicated in cardiovascular disease, although the specific species, disease contexts, and cellular roles are not completely understood. Sphingolipids are produced by the serine palmitoyltransferase enzyme, canonically composed of 2 subunits, SPTLC1 (serine palmitoyltransferase long chain base subunit 1) and SPTLC2 (serine palmitoyltransferase long chain base subunit 2). Noncanonical sphingolipids are produced by a more recently described subunit, SPTLC3 (serine palmitoyltransferase long chain base subunit 3). METHODS: The noncanonical (d16) and canonical (d18) sphingolipidome profiles in cardiac tissues of patients with end-stage ischemic cardiomyopathy and in mice with ischemic cardiomyopathy were analyzed by targeted lipidomics. Regulation of SPTLC3 by HIF1α under ischemic conditions was determined with chromatin immunoprecipitation. Transcriptomics, lipidomics, metabolomics, echocardiography, mitochondrial electron transport chain, mitochondrial membrane fluidity, and mitochondrial membrane potential were assessed in the cSPTLC3KO transgenic mice we generated. Furthermore, morphological and functional studies were performed on cSPTLC3KO mice subjected to permanent nonreperfused myocardial infarction. RESULTS: Herein, we report that SPTLC3 is induced in both human and mouse models of ischemic cardiomyopathy and leads to production of atypical sphingolipids bearing 16-carbon sphingoid bases, resulting in broad changes in cell sphingolipid composition. This induction is in part attributable to transcriptional regulation by HIF1α under ischemic conditions. Furthermore, cardiomyocyte-specific depletion of SPTLC3 in mice attenuates oxidative stress, fi",
+      "query_tags": [
+        "therapy_and_aso"
+      ]
+    },
+    {
+      "pmid": "31554600",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31554600/",
+      "year": "2019",
+      "journal": "Biochemical and biophysical research communications",
+      "title": "SPTLC1 inhibits cell growth via modulating Akt/FOXO1 pathway in renal cell carcinoma cells.",
+      "abstract": "Serine palmitoyltransferase long chain-1 (SPTLC1), which is the rate-limiting enzyme for sphingolipid biosynthesis, has been indicated to be essential for carcinoma cell survival and proliferation in recent, but its role in the regulation of renal cell carcinoma (RCC) remains unknown. In the present study, we found that SPTLC1 expression was significantly decreased in RCC tissues compared to non-tumor tissues, and low SPTLC1 expression was associated with poor overall survival of RCC patients. In addition, our results revealed that forced expression of SPTLC1 could significantly inhibit cell growth in vitro and in vivo via, at least in part, modulating Akt/FOXO1 signaling pathway, thus representing a novel role of SPTLC1 in the regulation of tumor growth in RCC for the first time.",
+      "query_tags": [
+        "therapy_and_aso"
+      ]
+    },
+    {
+      "pmid": "34459874",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34459874/",
+      "year": "2021",
+      "journal": "JAMA neurology",
+      "title": "Association of Variants in the SPTLC1 Gene With Juvenile Amyotrophic Lateral Sclerosis.",
+      "abstract": "IMPORTANCE: Juvenile amyotrophic lateral sclerosis (ALS) is a rare form of ALS characterized by age of symptom onset less than 25 years and a variable presentation. OBJECTIVE: To identify the genetic variants associated with juvenile ALS. DESIGN, SETTING, AND PARTICIPANTS: In this multicenter family-based genetic study, trio whole-exome sequencing was performed to identify the disease-associated gene in a case series of unrelated patients diagnosed with juvenile ALS and severe growth retardation. The patients and their family members were enrolled at academic hospitals and a government research facility between March 1, 2016, and March 13, 2020, and were observed until October 1, 2020. Whole-exome sequencing was also performed in a series of patients with juvenile ALS. A total of 66 patients with juvenile ALS and 6258 adult patients with ALS participated in the study. Patients were selected for the study based on their diagnosis, and all eligible participants were enrolled in the study. None of the participants had a family history of neurological disorders, suggesting de novo variants as the underlying genetic mechanism. MAIN OUTCOMES AND MEASURES: De novo variants present only in the index case and not in unaffected family members. RESULTS: Trio whole-exome sequencing was performed in 3 patients diagnosed with juvenile ALS and their parents. An additional 63 patients with juvenile ALS and 6258 adult patients with ALS were subsequently screened for variants in the SPTLC1 gene. De novo variants in SPTLC1 (p.Ala20Ser in 2 patients and p.Ser331Tyr in 1 patient) were identified in 3 unrelated patients diagnosed with juvenile ALS and failure to thrive. A fourth variant (p.Leu39del) was identified in a patient with juvenile ALS where parental DNA was unavailable. Variants in",
+      "query_tags": [
+        "therapy_and_aso",
+        "clinical_management"
+      ]
+    },
+    {
+      "pmid": "37118545",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37118545/",
+      "year": "2022",
+      "journal": "Nature aging",
+      "title": "Sphingolipids accumulate in aged muscle, and their reduction counteracts sarcopenia.",
+      "abstract": "Age-related muscle dysfunction and sarcopenia are major causes of physical incapacitation in older adults and currently lack viable treatment strategies. Here we find that sphingolipids accumulate in mouse skeletal muscle upon aging and that both genetic and pharmacological inhibition of sphingolipid synthesis prevent age-related decline in muscle mass while enhancing strength and exercise capacity. Inhibition of sphingolipid synthesis confers increased myogenic potential and promotes protein synthesis. Within the sphingolipid pathway, we show that accumulation of dihydroceramides is the culprit disturbing myofibrillar homeostasis. The relevance of sphingolipid pathways in human aging is demonstrated in two cohorts, the UK Biobank and Helsinki Birth Cohort Study in which gene expression-reducing variants of SPTLC1 and DEGS1 are associated with improved and reduced fitness of older individuals, respectively. These findings identify sphingolipid synthesis inhibition as an attractive therapeutic strategy for age-related sarcopenia and co-occurring pathologies.",
+      "query_tags": [
+        "therapy_and_aso"
+      ]
+    },
+    {
+      "pmid": "37348646",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37348646/",
+      "year": "2023",
+      "journal": "Biochimica et biophysica acta. Molecular and cell biology of lipids",
+      "title": "SPTLC1 p.Leu38Arg, a novel mutation associated with childhood ALS.",
+      "abstract": "Amyotrophic lateral sclerosis (ALS) is a progressive and fatal neuromuscular disease. Recently, several gain-of-function mutations in SPTLC1 were associated with juvenile ALS. SPTLC1 encodes for a subunit of the serine-palmitoyltransferase (SPT) - the rate-limiting enzyme in the de novo synthesis of sphingolipids (SL). SPT activity, and thus SL de novo synthesis, is tightly controlled by a homeostatic feedback mechanism mediated by ORMDL proteins. Here we report a novel SPTLC1p.L38R mutation in a young Chinese girl with a signature of juvenile ALS. The patient presented with muscular weakness and atrophy, tongue tremor and fasciculation, breathing problems and positive pyramidal signs. All SPTLC1-ALS mutations including the SPTLC1 p.L38R are located within a single membrane-spanning domain of the protein and impede the interaction with the regulatory ORMDL subunit of SPT. Pertinent to the altered homeostatic control, lipid analysis showed overall increased SL levels in the patient plasma. An increased SPT activity and SL de novo synthesis was confirmed in p.L38R expressing HEK293 cells. Particularily dihydro-sphingolipids (dhSL) were signficantly increased in patient plasma and p.L38R mutant expressing cells. Increased dhSL formation has been previously linked to neurotoxicity and may be involved in the pathomechanism of SPTLC1-ALS mutations.",
+      "query_tags": [
+        "therapy_and_aso",
+        "clinical_management"
+      ]
+    },
+    {
+      "pmid": "18348718",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18348718/",
+      "year": "2008",
+      "journal": "Orphanet journal of rare diseases",
+      "title": "Hereditary sensory neuropathy type I.",
+      "abstract": "Hereditary sensory neuropathy type I (HSN I) is a slowly progressive neurological disorder characterised by prominent predominantly distal sensory loss, autonomic disturbances, autosomal dominant inheritance, and juvenile or adulthood disease onset. The exact prevalence is unknown, but is estimated as very low. Disease onset varies between the 2nd and 5th decade of life. The main clinical feature of HSN I is the reduction of sensation sense mainly distributed to the distal parts of the upper and lower limbs. Variable distal muscle weakness and wasting, and chronic skin ulcers are characteristic. Autonomic features (usually sweating disturbances) are invariably observed. Serious and common complications are spontaneous fractures, osteomyelitis and necrosis, as well as neuropathic arthropathy which may even necessitate amputations. Some patients suffer from severe pain attacks. Hypacusis or deafness, or cough and gastrooesophageal reflux have been observed in rare cases. HSN I is a genetically heterogenous condition with three loci and mutations in two genes (SPTLC1 and RAB7) identified so far. Diagnosis is based on the clinical observation and is supported by a family history. Nerve conduction studies confirm a sensory and motor neuropathy predominantly affecting the lower limbs. Radiological studies, including magnetic resonance imaging, are useful when bone infections or necrosis are suspected. Definitive diagnosis is based on the detection of mutations by direct sequencing of the SPTLC1 and RAB7 genes. Correct clinical assessment and genetic confirmation of the diagnosis are important for appropriate genetic counselling and prognosis. Differential diagnosis includes the other hereditary sensory and autonomic neuropathies (HSAN), especially HSAN II, as well as diabetic",
+      "query_tags": [
+        "therapy_and_aso",
+        "clinical_management"
+      ]
+    },
+    {
+      "pmid": "34255403",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34255403/",
+      "year": "2021",
+      "journal": "European journal of neurology",
+      "title": "Genotype and phenotype distribution of 435 patients with Charcot-Marie-Tooth disease from central south China.",
+      "abstract": "BACKGROUND AND PURPOSE: The purpose was to provide an overview of genotype and phenotype distribution in a cohort of patients with Charcot-Marie-Tooth disease (CMT) and related disorders from central south China. METHODS: In all, 435 patients were enrolled and detailed clinical data were collected. Multiplex ligation-dependent probe amplification for PMP22 duplication/deletion and CMT multi-gene panel sequencing were performed. Whole exome sequencing was further applied in the remaining patients who failed to achieve molecular diagnosis. RESULTS: Among the 435 patients, 216 had CMT1, 14 had hereditary neuropathy with pressure palsies (HNPP), 178 had CMT2, 24 had distal hereditary motor neuropathy (dHMN) and three had hereditary sensory and autonomic neuropathy (HSAN). The overall molecular diagnosis rate was 70%: 75.7% in CMT1, 100% in HNPP, 64.6% in CMT2, 41.7% in dHMN and 33.3% in HSAN. The most common four genotypes accounted for 68.9% of molecular diagnosed patients. Relatively frequent causes were missense changes in PMP22 (4.6%) and SH3TC2 (2.3%) in CMT1; and GDAP1 (5.1%), IGHMBP2 (4.5%) and MORC2 (3.9%) in CMT2. Twenty of 160 detected pathogenic variants and the associated phenotypes have not been previously reported. Broad phenotype spectra were observed in six genes, amongst which the pathogenic variants in BAG3 and SPTLC1 were detected in two sporadic patients presenting with the CMT2 phenotype. CONCLUSIONS: Our results provided a unique genotypic and phenotypic landscape of patients with CMT and related disorders from central south China, including a relatively high proportion of CMT2 and lower occurrence of PMP22 duplication. The broad phenotype spectra in certain genes have advanced our understanding of CMT.",
+      "query_tags": [
+        "clinical_management"
+      ]
+    },
+    {
+      "pmid": "31509666",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31509666/",
+      "year": "2019",
+      "journal": "The New England journal of medicine",
+      "title": "Serine and Lipid Metabolism in Macular Disease and Peripheral Neuropathy.",
+      "abstract": "BACKGROUND: Identifying mechanisms of diseases with complex inheritance patterns, such as macular telangiectasia type 2, is challenging. A link between macular telangiectasia type 2 and altered serine metabolism has been established previously. METHODS: Through exome sequence analysis of a patient with macular telangiectasia type 2 and his family members, we identified a variant in SPTLC1 encoding a subunit of serine palmitoyltransferase (SPT). Because mutations affecting SPT are known to cause hereditary sensory and autonomic neuropathy type 1 (HSAN1), we examined 10 additional persons with HSAN1 for ophthalmologic disease. We assayed serum amino acid and sphingoid base levels, including levels of deoxysphingolipids, in patients who had macular telangiectasia type 2 but did not have HSAN1 or pathogenic variants affecting SPT. We characterized mice with low serine levels and tested the effects of deoxysphingolipids on human retinal organoids. RESULTS: Two variants known to cause HSAN1 were identified as causal for macular telangiectasia type 2: of 11 patients with HSAN1, 9 also had macular telangiectasia type 2. Circulating deoxysphingolipid levels were 84.2% higher among 125 patients with macular telangiectasia type 2 who did not have pathogenic variants affecting SPT than among 94 unaffected controls. Deoxysphingolipid levels were negatively correlated with serine levels, which were 20.6% lower than among controls. Reduction of serine levels in mice led to increases in levels of retinal deoxysphingolipids and compromised visual function. Deoxysphingolipids caused photoreceptor-cell death in retinal organoids, but not in the presence of regulators of lipid metabolism. CONCLUSIONS: Elevated levels of atypical deoxysphingolipids, caused by variant SPTLC1 or SPTLC2 or by ",
+      "query_tags": [
+        "clinical_management"
+      ]
+    },
+    {
+      "pmid": "35942673",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35942673/",
+      "year": "2022",
+      "journal": "Current opinion in neurology",
+      "title": "Update on genetics of amyotrophic lateral sclerosis.",
+      "abstract": "PURPOSE OF REVIEW: ALS genetics are highly dynamic and of great interest for the ALS research community. Each year, by using ever-growing datasets and cutting-edge methodology, an array of novel ALS-associated genes and downstream pathomechanisms are discovered. The increasing plenty and complexity of insights warrants regular summary by-reviews. RECENT FINDINGS: Most recent disease gene discoveries constitute the candidate and risk genes SPTLC1 , KANK1 , CAV1 , HTT , and WDR7 , as well as seven novel risk loci. Cell type and functional enrichment analyses enlighten the genetic basis of selective motor neuron vulnerability in ALS demonstrating high expression of ALS-associated genes in cortical motor neurons and highlight the pathogenic significance of cell-autonomous processes. Major pathomechanistic insights have been gained regarding known ALS genes/proteins, specifically C9orf72 , TDP43, ANXA11 , and KIF5A . The first ASO-based gene-specific therapy trials in familial forms of ALS have yielded equivocal results stressing the re-evaluation of pathomechanisms linked to SOD1 and C9orf72 mutations. SUMMARY: The genetic and molecular basis of ALS is increasingly examined on single-cell resolution. In the past 2 years, the understanding of the downstream mechanisms of several ALS genes and TDP-43 proteinopathy has been considerably extended. These insights will result in novel gene specific therapy approaches for sporadic ALS and genetic subtypes.",
+      "query_tags": [
+        "clinical_management"
+      ]
+    },
+    {
+      "pmid": "33080217",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33080217/",
+      "year": "2020",
+      "journal": "Cell metabolism",
+      "title": "Central Ceramide Signaling Mediates Obesity-Induced Precocious Puberty.",
+      "abstract": "Childhood obesity, especially in girls, is frequently bound to earlier puberty, which is linked to higher disease burden later in life. The mechanisms underlying this association remain elusive. Here we show that brain ceramides participate in the control of female puberty and contribute to its alteration in early-onset obesity in rats. Postnatal overweight caused earlier puberty and increased hypothalamic ceramide content, while pharmacological activation of ceramide synthesis mimicked the pubertal advancement caused by obesity, specifically in females. Conversely, central blockade of de novo ceramide synthesis delayed puberty and prevented the effects of the puberty-activating signal, kisspeptin. This phenomenon seemingly involves a circuit encompassing the paraventricular nucleus (PVN) and ovarian sympathetic innervation. Early-onset obesity enhanced PVN expression of SPTLC1, a key enzyme for ceramide synthesis, and advanced the maturation of the ovarian noradrenergic system. In turn, obesity-induced pubertal precocity was reversed by virogenetic suppression of SPTLC1 in the PVN. Our data unveil a pathway, linking kisspeptin, PVN ceramides, and sympathetic ovarian innervation, as key for obesity-induced pubertal precocity.",
+      "query_tags": [
+        "clinical_management"
+      ]
+    }
+  ],
+  "clinical_trials": [
+    {
+      "nct_id": "NCT07660614",
+      "url": "https://clinicaltrials.gov/study/NCT07660614",
+      "title": "A Study of LTX-002 in Adult Participants With Amyotrophic Lateral Sclerosis",
+      "status": "RECRUITING",
+      "study_type": "INTERVENTIONAL",
+      "phases": [
+        "PHASE1",
+        "PHASE2"
+      ],
+      "conditions": [
+        "Amyotrophic Lateral Sclerosis"
+      ],
+      "interventions": [
+        "DRUG: LTX-002",
+        "OTHER: Placebo (aCSF)"
+      ],
+      "min_age": "18 Years",
+      "max_age": "75 Years",
+      "sex": "ALL",
+      "eligibility_criteria": "Inclusion Criteria:\n\n* Diagnosis of ALS per Gold Coast criteria\n* ALS symptom onset less than 36 months prior to Screening\n* Slow vital capacity ≥ 50% of predicted value\n* Body mass index ≥18 and ≤40 kg/m2\n\nExclusion Criteria:\n\n* Current evidence or history of a clinically significant medical condition that, in the Investigator's judgement, would impact the participant's safety, interpretation of study results, or place the participant at high risk of poor treatment compliance or of not completing the study\n* History of brain or spinal abnormalities on magnetic imaging (MRI) or computed tomography (CT) that might interfere with the lumbar puncture (LP), cerebrospinal fluid (CSF) circulation or safety assessments\n* Prior treatment with antisense oligonucleotide (ASO), small interfering RNA, stem cell therapy, or gene therapy for any indication\n* Tracheostomy\n* HIV, Hepatitis B or C infection (acute or chronic)\n* Presence of implanted shunt (CSF) or vascular device\n* Risk for uncontrolled bleeding\n* Pregnant or breastfeeding",
+      "matched_term": "SPTLC1"
+    },
+    {
+      "nct_id": "NCT04394871",
+      "url": "https://clinicaltrials.gov/study/NCT04394871",
+      "title": "Clinical Manifestations and Biomarkers in Amyotrophic Lateral Sclerosis Type 4 and Other Inherited Neurological Disorders of RNA Processing",
+      "status": "RECRUITING",
+      "study_type": "OBSERVATIONAL",
+      "phases": [],
+      "conditions": [
+        "Amyotrophic Lateral Sclerosis Type 4",
+        "Inherited Neurological Disorders of RNA Processing"
+      ],
+      "interventions": [],
+      "min_age": "5 Years",
+      "max_age": "120 Years",
+      "sex": "ALL",
+      "eligibility_criteria": "* INCLUSION CRITERIA:\n\nALS4 RNA metabolism inclusion criteria:\n\n* Age 5 or above\n* Genetic diagnosis of ALS4 (heterozygous mutation in SETX)\n* Able to communicate well with the investigator, to understand and comply with the requirements of the study\n* Capacity to consent (adults) or assent (pediatric subjects) to the study\n\nDisease control inclusion criteria:\n\n* Age 5 or above\n* Genetic diagnosis of RNA processing defect mutation (RNaseH1, RNaseH2, recessive mutations in SETX)\n* Able to communicate well with the investigator, to understand and comply with the requirements of the study\n* Capacity to consent (adults) or assent (pediatric subjects) to the study\n\nRelated, unaffected healthy control inclusion criteria:\n\n* Age 5 or above\n* Family history (first, second, or third degree relative) of RNA processing defect mutation (RNaseH1, RNaseH2, heterozygous or recessive mutations in SETX)\n* Able to communicate well with the investigator, to understand and comply with the requirements of the study\n* Capacity to consent (adults) or assent (pediatric subjects) to the study\n\nUnrelated, healthy control inclusion criteria:\n\n* Age 5 or above\n* Able to communicate well with the investigator,",
+      "matched_term": "juvenile amyotrophic lateral sclerosis"
+    },
+    {
+      "nct_id": "NCT04561518",
+      "url": "https://clinicaltrials.gov/study/NCT04561518",
+      "title": "ConTTRibute: A Global Observational Study of Patients With Transthyretin (TTR)-Mediated Amyloidosis (ATTR Amyloidosis)",
+      "status": "RECRUITING",
+      "study_type": "OBSERVATIONAL",
+      "phases": [],
+      "conditions": [
+        "Transthyretin-Mediated Amyloidosis",
+        "ATTR Amyloidosis"
+      ],
+      "interventions": [],
+      "min_age": "",
+      "max_age": "",
+      "sex": "ALL",
+      "eligibility_criteria": "Inclusion Criteria:\n\n* Diagnosis of ATTR amyloidosis or documented known disease-causing TTR variant for the cohort of pre-symptomatic carriers\n* Germany Only: Patients must be treated per the summary of product characteristics (SmPC) for any approved treatment for ATTR amyloidosis\n\nExclusion Criteria:\n\n* Current enrollment in a clinical trial for any investigational agent",
+      "matched_term": "hereditary sensory and autonomic neuropathy"
+    },
+    {
+      "nct_id": "NCT06391645",
+      "url": "https://clinicaltrials.gov/study/NCT06391645",
+      "title": "Nerve Growth Factor Encapsulated With 2-methacryloyloxyethyl Phosphorylcholine Nanocapsules in the Treatment of Amyotrophic Lateral Sclerosis",
+      "status": "NOT_YET_RECRUITING",
+      "study_type": "INTERVENTIONAL",
+      "phases": [
+        "PHASE2",
+        "PHASE3"
+      ],
+      "conditions": [
+        "Amyotrophic Lateral Sclerosis"
+      ],
+      "interventions": [
+        "DRUG: Nerve Growth Factor"
+      ],
+      "min_age": "18 Years",
+      "max_age": "80 Years",
+      "sex": "ALL",
+      "eligibility_criteria": "Inclusion Criteria:\n\n1. 18-80 years old;\n2. Confirmed or possible familial or sporadic ALS diagnosed according to the revised El Escorial criteria;\n3. 6 months ≤disease duration ≤ 3 years, (onset time is defined as the time of the first occurrence of myasthenia);\n4. Forced vital capacity (FVC) ≥ 85% of predicted value (based on gender, height and age);\n5. Informed consent signed.\n\nExclusion Criteria:\n\n1. Patients undergoing endotracheal intubation, non-invasive or mechanical ventilation;\n2. Patients with diaphragmatic pacemakers;\n3. Allergy to any component of the investigational medication, or any other allergic history that researchers deem necessary to be vigilant about;\n4. Local skin infection or other suspicious signs of infection at the injection site;\n5. Known hemorrhagic tendency (including but not limited to: platelet count \\&lt;100×109/ L; on therapy of heparin, activated partial thromboplastin time (APTT) ≥35s; on therapy of warfarin, international normalized ratio (INR) \\>1.7; on therapy of novel oral anticoagulants; with direct thrombin or factor Xa inhibitor; accompanied with coagulopathy such as hemophilia);\n6. Severe cardiac insufficiency before randomization (compl",
+      "matched_term": "hereditary sensory and autonomic neuropathy"
+    },
+    {
+      "nct_id": "NCT05315167",
+      "url": "https://clinicaltrials.gov/study/NCT05315167",
+      "title": "A Phase I/II Study to Evaluate the Safety, Pharmacokinetics and Efficacy of PRJ1-3024 in Subjects with Advanced Solid Tumors",
+      "status": "RECRUITING",
+      "study_type": "INTERVENTIONAL",
+      "phases": [
+        "PHASE1",
+        "PHASE2"
+      ],
+      "conditions": [
+        "Advanced Solid Tumor",
+        "Advanced Solid Malignancies"
+      ],
+      "interventions": [
+        "DRUG: PRJ1-3024"
+      ],
+      "min_age": "18 Years",
+      "max_age": "",
+      "sex": "ALL",
+      "eligibility_criteria": "\\- Key Inclusion Criteria:\n\n* Histologically or cytologically confirmed locally advanced (unresectable) or metastatic r/r solid tumors for which no standard therapy is available or for whom standard therapy is considered unsuitable or intolerable.\n* Male or non-pregnant, non-lactating female subjects age ≥18 years.\n* ECOG Performance Status 0\\~1.\n* Has at least 1 measurable lesion as defined by RECIST 1.1 criteria .\n* Life expectancy of \\>3 months, in the opinion of the Investigator.\n* Able to take oral medications and willing to record daily adherence to investigational product.\n* Adequate hematologic parameters unless clearly due to the disease under study.\n* Adequate renal and hepatic function\n* Able to understand and willing to sign a written informed consent form.\n\nKey Exclusion Criteria:\n\n* History of another malignancy\n* Known symptomatic brain metastases requiring \\>10 mg/day of prednisolone.\n* Significant cardiovascular disease.\n* Known active HBV, HCV, AIDS-related illness.\n* Has received a live vaccine within 30 days.\n* History of active autoimmune disorders, or ongoing immunosuppressive therapy or ongoing .\n* Continuance of toxicities due to prior radiotherapy or chemot",
+      "matched_term": "hereditary sensory and autonomic neuropathy"
+    },
+    {
+      "nct_id": "NCT07962006",
+      "url": "https://clinicaltrials.gov/study/NCT07962006",
+      "title": "Pulsed Radiofrequency of Peripheral Nerves of the Foot for Neuropathic Pain",
+      "status": "NOT_YET_RECRUITING",
+      "study_type": "INTERVENTIONAL",
+      "phases": [
+        "NA"
+      ],
+      "conditions": [
+        "Peripheral Neuropathic Pain"
+      ],
+      "interventions": [
+        "DEVICE: Pulsed Radiofrequency",
+        "DEVICE: Sham Procedure"
+      ],
+      "min_age": "18 Years",
+      "max_age": "",
+      "sex": "ALL",
+      "eligibility_criteria": "Inclusion Criteria:\n\n* Plantar and/or dorsal neuropathic pain of one or both feet, regardless of etiology, with a DN4 score ≥ 4,\n* Pain inadequately controlled by standard treatments, with a pain score (NRS) \\> 3 despite treatment,\n* Positive response to a diagnostic block of the posterior tibial and/or superficial fibular and/or sural nerve(s) of the treated foot, defined as pain relief more than 50% from baseline,\n* Signed written informed consent form,\n* Affiliation to a social security system.\n\nExclusion Criteria:\n\n* Mixed foot pain (neuropathic and mechanical) due to associated conditions (e.g., plantar fasciitis, osteoarthritis, gout, or other conditions identified during the medical history and/or clinical examination),\n* Ongoing systemic or local infection in the area of the procedure,\n* Mental or linguistic inability to understand the study,\n* Pregnant or breastfeeding women,\n* Patients under legal protection (guardianship, curatorship or safeguard of justice).",
+      "matched_term": "hereditary sensory and autonomic neuropathy"
+    },
+    {
+      "nct_id": "NCT06667141",
+      "url": "https://clinicaltrials.gov/study/NCT06667141",
+      "title": "Study of ACR-2316 in Specific Advanced Solid Tumors",
+      "status": "RECRUITING",
+      "study_type": "INTERVENTIONAL",
+      "phases": [
+        "PHASE1",
+        "PHASE2"
+      ],
+      "conditions": [
+        "Specific Advanced Solid Tumors"
+      ],
+      "interventions": [
+        "DRUG: ACR-2316"
+      ],
+      "min_age": "18 Years",
+      "max_age": "",
+      "sex": "ALL",
+      "eligibility_criteria": "Inclusion Criteria:\n\n1. Signed written informed consent.\n2. Histologically or cytologically proven metastatic, recurrent or locally advanced selected solid tumors.\n3. Must be willing to provide redacted pathology report and next-generation sequencing (NGS) reports.\n4. Subjects should have received no more than 3 lines of systemic therapy for recurrent disease.\n5. Eastern Cooperative Oncology Group (ECOG) performance status of 0 to 1 at trial entry and an estimated life expectancy of at least 3 months.\n6. Disease must be measurable with at least 1 unidimensional measurable lesion by RECIST v1.1.\n7. Adequate organ functions.\n8. Must have progressed after prior line of treatment.\n\nExclusion Criteria (all participants):\n\n1. Participants with known symptomatic brain metastases.\n2. Participant had systemic therapy within 3 weeks prior to the first dose of study drug.\n3. Participant had radiation therapy for curative intent within 4 weeks prior to the first dose of study drug.\n4. Participant had palliative radiation therapy within 2 weeks prior to the first dose of study drug.\n5. Women who are pregnant or lactating.",
+      "matched_term": "hereditary sensory and autonomic neuropathy"
+    },
+    {
+      "nct_id": "NCT06128356",
+      "url": "https://clinicaltrials.gov/study/NCT06128356",
+      "title": "Pilot Study of Dexmedetomidine Sublingual Film for the Ambulatory Treatment of Hyperadrenergic Autonomic Crisis in Patients With Familial Dysautonomia",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "study_type": "INTERVENTIONAL",
+      "phases": [
+        "PHASE2"
+      ],
+      "conditions": [
+        "Familial Dysautonomia"
+      ],
+      "interventions": [
+        "DRUG: Dexmedetomidine Sublingual"
+      ],
+      "min_age": "18 Years",
+      "max_age": "80 Years",
+      "sex": "ALL",
+      "eligibility_criteria": "Inclusion Criteria:\n\n* Genetically confirmed diagnosis of Familial Dysautonomia.\n* Evidence of autonomic crisis, previous treatment with IV dexmedetomidine without significant side effects, and registered medical data within the year preceding the study in our database.\n* One or more autonomic crises during the last year.\n* Age above 18 years.\n* The patient has a responsible caretaker to communicate with the medical providers.\n* Provision of signed and dated informed consent form from the patient and responsible caregiver.\n* Able to state willingness to comply with all study procedures and availability for the duration of the study\n* For males and females of reproductive potential: use condoms for contraception if sexually active.\n\nExclusion Criteria:\n\n* At the consideration of the principal investigator, the caregiver cannot fully understand the protocol or communicate during the crisis with the Center.\n* The patient during the crisis, before taking the medication, has any of the following:\n* a. Oxygen saturation less than 92% on room air or baseline need for oxygen, change from baseline oxygen dependency.\n* b. Respiratory rate \\>20 breaths per minute.\n* c. Supine blood pressure ≤",
+      "matched_term": "hereditary sensory and autonomic neuropathy"
+    },
+    {
+      "nct_id": "NCT06465810",
+      "url": "https://clinicaltrials.gov/study/NCT06465810",
+      "title": "Non-interventional Study of Patients With Transthyretin (ATTR) Amyloidosis",
+      "status": "RECRUITING",
+      "study_type": "OBSERVATIONAL",
+      "phases": [],
+      "conditions": [
+        "Transthyretin Amyloidosis",
+        "ATTR-CM",
+        "ATTRv-PN",
+        "ATTR",
+        "ATTR-Mixed",
+        "hATTR"
+      ],
+      "interventions": [
+        "DRUG: Treatment of transthyretin (ATTR) amyloidosis in observational study setting"
+      ],
+      "min_age": "18 Years",
+      "max_age": "130 Years",
+      "sex": "ALL",
+      "eligibility_criteria": "Inclusion Criteria:\n\n* Patient willing and able to provide written informed consent to participate in the study\n* Confirmed diagnosis of amyloid transthyretin (ATTR) amyloidosis\n* Aged ≥18 years at the time of signing the informed consent\n* Patient willing and able to participate in collection of electronic patient reported outcomes (PROs)\n\nExclusion Criteria:\n\n* Concurrent participation in any interventional trial for ATTR amyloidosis\n* Involvement in the planning and/or conduct of the current study\n* Patients with evidence of primary or light chain amyloidosis (AL) or serum protein A amyloidosis (AA)\n* Asymptomatic patients with ATTR amyloidosis and asymptomatic ATTR mutation carriers",
+      "matched_term": "hereditary sensory and autonomic neuropathy"
+    },
+    {
+      "nct_id": "NCT05010031",
+      "url": "https://clinicaltrials.gov/study/NCT05010031",
+      "title": "A Study of Reduced-dose Radiation in People With Metastatic Tumors With a Genetic Change",
+      "status": "RECRUITING",
+      "study_type": "INTERVENTIONAL",
+      "phases": [
+        "PHASE2"
+      ],
+      "conditions": [
+        "Metastatic Cancer"
+      ],
+      "interventions": [
+        "RADIATION: Palliative radiotherapy"
+      ],
+      "min_age": "18 Years",
+      "max_age": "",
+      "sex": "ALL",
+      "eligibility_criteria": "Inclusion Criteria:\n\n* Histologically confirmed malignancy with at least one metastatic lesion referred for palliative radiotherapy\n* Pathogenic mutation in ATM (somatic and germline allowed)\n* ECOG performance status 0-2\n* Age ≥ 18 years.\n* Able to provide informed consent.\n* Patients at reproductive potential must agree to practice an effective contraceptive method during radiation treatments.\n* Expected life expectancy of at least 6 months\n\nExclusion Criteria:\n\n* Previous radiotherapy to the intended treatment site that precludes developing a treatment plan that respects normal tissue tolerances.\n* Serious medical co-morbidities precluding radiotherapy.\n* Pregnant or breast-feeding women.\n* Lesions excluded from de-escalation include regions in which the risk of local disease progression is unacceptably high, including CNS disease and cord compression, and areas in which re-irradiation would not be feasible, including spinal cord overlap.",
+      "matched_term": "hereditary sensory and autonomic neuropathy"
+    },
+    {
+      "nct_id": "NCT04520269",
+      "url": "https://clinicaltrials.gov/study/NCT04520269",
+      "title": "A Single Arm, Phase Ib/II Trial of Single Agent Pacritinib in Patients With 1q21.3 Amplified Solid Tumors Enriching for Interleukin-1 Receptor-associated Kinase 1 Pathway Activation (PAIR)",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "study_type": "INTERVENTIONAL",
+      "phases": [
+        "PHASE1",
+        "PHASE2"
+      ],
+      "conditions": [
+        "Breast Cancer"
+      ],
+      "interventions": [
+        "DRUG: Pacritinib"
+      ],
+      "min_age": "21 Years",
+      "max_age": "99 Years",
+      "sex": "ALL",
+      "eligibility_criteria": "Inclusion Criteria:\n\nPatients may be included in the study only if they meet all of the following criteria:\n\n* Age \\> or = 21 years.\n* Histological or cytological diagnosis of malignant advanced solid tumors refractory to standard therapy or for which no suitable effective standard therapy exists.\n\n  o Patients who fit above criteria will be pre-screened for presence of 1q21.3 amplification using a plasma assay based on digital PCR. Patients with tumors that exhibit 1q21.3amplification will be enrolled. Positive 1q21.3 amplification is defined as more than 3 standard deviations above the mean comparing the averaged copy number ratio of 3 genes (TUFT1, S100A8 and S100A7) relative to the reference gene RPP30 measure in sample (13).\n* ECOG 0-2\n* Has measureable or evaluable disease based on RECIST 1.1 criteria\n* Estimated life expectancy of at least 12 weeks.\n* Has documented progressive disease from last line of therapy\n* Has recovered from acute toxicities from prior anti-cancer therapies\n* Adequate organ function including the following:\n\n  * Bone marrow:\n\n    * Absolute neutrophil (segmented and bands) count (ANC) \\> or = 1.5 x 109/L\n    * Platelets \\> or = 100 x 109/L\n    * Hemog",
+      "matched_term": "hereditary sensory and autonomic neuropathy"
+    },
+    {
+      "nct_id": "NCT07478172",
+      "url": "https://clinicaltrials.gov/study/NCT07478172",
+      "title": "Effects of Whole-body Electrical Muscle Stimulation Exercise on Adults With Neuromuscular Disease",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "study_type": "INTERVENTIONAL",
+      "phases": [
+        "NA"
+      ],
+      "conditions": [
+        "Neuromuscular Diseases (NMD)",
+        "Amyotrophic Lateral Sclerosis",
+        "Myasthenia Gravis",
+        "Lambert-eaton Myasthenic Syndrome",
+        "Primary Lateral Sclerosis",
+        "Spinal Muscular Atrophy",
+        "Charcot Marie Tooth Disease (CMT)",
+        "Fascioscapulohumeral Muscular Dystrophy",
+        "Inclusion Body Myositis",
+        "Mitochondrial Myopathy",
+        "Nemaline Myopathy",
+        "Centronuclear Myopathy",
+        "Postpolio Syndrome",
+        "Pompe Disease (Late-onset)",
+        "Chronic Inflammatory Demyelinating Polyneuropathy",
+        "Hereditary Spastic Paraplegia",
+        "Postural Orthostatic Tachycardia Syndrome (POTS)",
+        "Progressive Muscular Atrophy"
+      ],
+      "interventions": [
+        "DEVICE: Whole-body Electrical Muscle Stimulation Exercise"
+      ],
+      "min_age": "18 Years",
+      "max_age": "",
+      "sex": "ALL",
+      "eligibility_criteria": "Inclusion Criteria:\n\n* Age 18 or older\n* Diagnosed with one or more of the following neuromuscular conditions: Amyotrophic lateral sclerosis, primary lateral sclerosis, progressive muscle atrophy, spinal muscular atrophy, postpolio syndrome, inclusion body myositis, pompedisease, fascioscapulohumeral muscular dystrophy, charcot marie tooth disease, chronic inflammatory demyelinating polyneuropathy, hereditary spastic paraplegia, myasthenia gravis, lambert-eaton myasthenic syndrome, postural orthostatic tachycardia syndrome, mitochondrial myopathy, nemaline myopathy, centronuclear myopathy, lumbar radiculopathy, non-specific low back pain.\n* Ability to stand for approximately 15 minutes continuously with or without an assistive device (i.e. the length of time to stand to take a shower, complete meal preparation, wait in line at the bank, etc.)\n* At least some anti-gravity strength in major muscle groups as assessed by manual muscle testing (i.e. 2+/5 strength or better)\n* Medical clearance to participate in an exercise program\n* Ability to provide informed consent\n* Ability to conform to the requirements of the study (i.e. attendance at assessment and intervention visits, maintain c",
+      "matched_term": "hereditary sensory and autonomic neuropathy"
+    }
+  ],
+  "verified_urls": [
+    "https://clinicaltrials.gov/study/NCT04394871",
+    "https://clinicaltrials.gov/study/NCT04520269",
+    "https://clinicaltrials.gov/study/NCT04561518",
+    "https://clinicaltrials.gov/study/NCT05010031",
+    "https://clinicaltrials.gov/study/NCT05315167",
+    "https://clinicaltrials.gov/study/NCT06128356",
+    "https://clinicaltrials.gov/study/NCT06391645",
+    "https://clinicaltrials.gov/study/NCT06465810",
+    "https://clinicaltrials.gov/study/NCT06667141",
+    "https://clinicaltrials.gov/study/NCT07478172",
+    "https://clinicaltrials.gov/study/NCT07660614",
+    "https://clinicaltrials.gov/study/NCT07962006",
+    "https://myvariant.info/v1/variant/chr9%3Ag.94843156A%3ET",
+    "https://pubmed.ncbi.nlm.nih.gov/15319794/",
+    "https://pubmed.ncbi.nlm.nih.gov/18348718/",
+    "https://pubmed.ncbi.nlm.nih.gov/31509666/",
+    "https://pubmed.ncbi.nlm.nih.gov/31512789/",
+    "https://pubmed.ncbi.nlm.nih.gov/31554600/",
+    "https://pubmed.ncbi.nlm.nih.gov/33080217/",
+    "https://pubmed.ncbi.nlm.nih.gov/34255403/",
+    "https://pubmed.ncbi.nlm.nih.gov/34459874/",
+    "https://pubmed.ncbi.nlm.nih.gov/35942673/",
+    "https://pubmed.ncbi.nlm.nih.gov/37118545/",
+    "https://pubmed.ncbi.nlm.nih.gov/37348646/",
+    "https://pubmed.ncbi.nlm.nih.gov/38660786/",
+    "https://pubmed.ncbi.nlm.nih.gov/39666121/",
+    "https://www.ncbi.nlm.nih.gov/clinvar/variation/5044054/",
+    "https://www.ncbi.nlm.nih.gov/clinvar/variation/5044055/",
+    "https://www.ncbi.nlm.nih.gov/clinvar/variation/5044056/",
+    "https://www.ncbi.nlm.nih.gov/clinvar/variation/5044057/",
+    "https://www.ncbi.nlm.nih.gov/gene/10558"
+  ]
+}

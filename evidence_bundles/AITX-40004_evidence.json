@@ -1,0 +1,649 @@
+{
+  "id": "AITX-40004",
+  "patient": {
+    "genotype": [
+      {
+        "gene": "SYT1",
+        "transcript": "NM_005639.3",
+        "variant_cdna": "c.1103T>C",
+        "variant_protein": "p.Ile368Thr",
+        "zygosity": "heterozygous"
+      }
+    ],
+    "clinical_context": "18-month-old female with Baker Gordon Syndrome (BAGOS) (OMIM #618218) who presented at 8 months of age with hypotonia, ophthalmic abnormalities, developmental delay, EEG abnormalities (without overt seizures) and a de novo, monoallelic SYT1 variant that likely acts via a dominant negative mechanism."
+  },
+  "retrieved_at_utc": "2026-12-22T12:58:54Z",
+  "ncbi_gene": {
+    "gene_id": "6857",
+    "url": "https://www.ncbi.nlm.nih.gov/gene/6857",
+    "symbol": "SYT1",
+    "description": "synaptotagmin 1",
+    "aliases": "BAGOS, P65, SVP65, SYT",
+    "chromosome": "12",
+    "maplocation": "12q21.2",
+    "summary": "This gene encodes a member of the synaptotagmin protein family. The synaptotagmins are integral membrane proteins of synaptic vesicles that serve as calcium sensors in the process of vesicular trafficking and exocytosis. The encoded protein participates in triggering neurotransmitter release at the synapse in response to calcium binding. Mutations in this gene are associated with Baker-Gordon syndrome. [provided by RefSeq, Jan 2023]"
+  },
+  "clinvar": [
+    {
+      "variation_id": "431484",
+      "accession": "VCV000431484",
+      "url": "https://www.ncbi.nlm.nih.gov/clinvar/variation/431484/",
+      "title": "NM_005639.3(SYT1):c.1103T>C (p.Ile368Thr)",
+      "clinical_significance": "Pathogenic/Likely pathogenic",
+      "review_status": "criteria provided, multiple submitters, no conflicts",
+      "conditions": [
+        "SYT1-associated neurodevelopmental disorder",
+        "Infantile hypotonia, oculomotor anomalies, hyperkinetic movements, developmental delay syndrome",
+        "Inborn genetic diseases",
+        "not provided"
+      ],
+      "match_type": "exact_query"
+    },
+    {
+      "variation_id": "5037555",
+      "accession": "VCV005037555",
+      "url": "https://www.ncbi.nlm.nih.gov/clinvar/variation/5037555/",
+      "title": "NM_005639.3(SYT1):c.1215G>A (p.Trp405Ter)",
+      "clinical_significance": "Uncertain significance",
+      "review_status": "criteria provided, single submitter",
+      "conditions": [
+        "not provided"
+      ],
+      "match_type": "gene_pathogenic"
+    },
+    {
+      "variation_id": "5017612",
+      "accession": "VCV005017612",
+      "url": "https://www.ncbi.nlm.nih.gov/clinvar/variation/5017612/",
+      "title": "NM_005639.3(SYT1):c.367G>T (p.Asp123Tyr)",
+      "clinical_significance": "Uncertain significance",
+      "review_status": "criteria provided, single submitter",
+      "conditions": [
+        "not provided"
+      ],
+      "match_type": "gene_pathogenic"
+    },
+    {
+      "variation_id": "5016664",
+      "accession": "VCV005016664",
+      "url": "https://www.ncbi.nlm.nih.gov/clinvar/variation/5016664/",
+      "title": "NM_005639.3(SYT1):c.1006C>T (p.Leu336Phe)",
+      "clinical_significance": "Likely pathogenic",
+      "review_status": "criteria provided, single submitter",
+      "conditions": [
+        "Multiple congenital anomalies/dysmorphic syndrome-intellectual disability"
+      ],
+      "match_type": "gene_pathogenic"
+    },
+    {
+      "variation_id": "5009329",
+      "accession": "VCV005009329",
+      "url": "https://www.ncbi.nlm.nih.gov/clinvar/variation/5009329/",
+      "title": "NM_005639.3(SYT1):c.331G>A (p.Gly111Arg)",
+      "clinical_significance": "Uncertain significance",
+      "review_status": "criteria provided, single submitter",
+      "conditions": [
+        "not provided"
+      ],
+      "match_type": "gene_pathogenic"
+    }
+  ],
+  "myvariant": [
+    {
+      "_id": "chr12:g.79842738T>C",
+      "url": "https://myvariant.info/v1/variant/chr12%3Ag.79842738T%3EC",
+      "clinvar": {
+        "_license": "http://bit.ly/2SQdcI0",
+        "allele_id": 424991,
+        "alt": "C",
+        "chrom": "12",
+        "cytogenic": "12q21.2",
+        "gene": {
+          "id": "6857",
+          "symbol": "SYT1"
+        },
+        "hg19": {
+          "end": 79842738,
+          "start": 79842738
+        },
+        "hg38": {
+          "end": 79448958,
+          "start": 79448958
+        },
+        "hgvs": {
+          "coding": [
+            "NM_001135805.1:c.1103T>C",
+            "NM_001135805.2:c.1103T>C",
+            "NM_001135806.2:c.1103T>C",
+            "NM_001291901.2:c.1094T>C",
+            "NM_005639.3:c.1103T>C"
+          ],
+          "genomic": [
+            "NC_000012.11:g.79842738T>C",
+            "NC_000012.12:g.79448958T>C"
+          ],
+          "protein": [
+            "NP_001129277.1:p.Ile368Thr",
+            "NP_001129278.1:p.Ile368Thr",
+            "NP_001278830.1:p.Ile365Thr",
+            "NP_005630.1:p.Ile368Thr"
+          ]
+        },
+        "omim": "185605.0001",
+        "rcv": [
+          {
+            "accession": "RCV000497062",
+            "clinical_significance": "Pathogenic/Likely pathogenic",
+            "conditions": {
+              "identifiers": {
+                "medgen": "C3661900"
+              },
+              "name": "not provided",
+              "synonyms": "none provided"
+            },
+            "last_evaluated": "2021-06-01",
+            "number_submitters": 2,
+            "origin": "de novo",
+            "preferred_name": "NM_005639.3(SYT1):c.1103T>C (p.Ile368Thr)",
+            "review_status": "criteria provided, multiple submitters, no conflicts"
+          },
+          {
+            "accession": "RCV000721124",
+            "clinical_significance": "Pathogenic",
+            "conditions": {
+              "name": "SYT1-associated neurodevelopmental disorder"
+            },
+            "last_evaluated": "2018-07-01",
+            "number_submitters": 1,
+            "origin": "de novo",
+            "preferred_name": "NM_005639.3(SYT1):c.1103T>C (p.Ile368Thr)",
+            "review_status": "criteria provided, single submitter"
+          },
+          {
+            "accession": "RCV000735268",
+            "clinical_significance": "Likely pathogenic",
+            "conditions": {
+              "identifiers": {
+                "medgen": "C4748715",
+                "mondo": "MONDO:0033864",
+                "omim": "618218"
+              },
+              "name": "Infantile hypotonia-oculomotor anomalies-hyperkinetic movements-developmental delay syndrome",
+              "synonyms": [
+                "BAKER-GORDON SYNDROME",
+                "NEURODEVELOPMENTAL DISORDER WITH INVOLUNTARY MOVEMENT AND ABNORMAL ELECTROENCEPHALOGRAM"
+              ]
+            },
+            "last_evaluated": "2019-02-18",
+            "number_submitters": 3,
+            "origin": "germline",
+            "preferred_name": "NM_005639.3(SYT1):c.1103T>C (p.Ile368Thr)",
+            "review_status": "criteria provided, single submitter"
+          },
+          {
+            "accession": "RCV002527129",
+            "clinical_significance": "Pathogenic",
+            "conditions": {
+              "identifiers": {
+                "medgen": "C0950123",
+                "mesh": "D030342"
+              },
+              "name": "Inborn genetic diseases"
+            },
+            "last_evaluated": "2022-06-13",
+            "number_submitters": 1,
+            "origin": "germline",
+            "preferred_name": "NM_005639.3(SYT1):c.1103T>C (p.Ile368Thr)",
+            "review_status": "criteria provided, single submitter"
+          }
+        ],
+        "ref": "T",
+        "rsid": "rs1135402761",
+        "type": "single nucleotide variant",
+        "variant_id": 431484
+      },
+      "cadd_phred": 22.6,
+      "gnomad_exome_af": null,
+      "snpeff": {
+        "_license": "http://bit.ly/2suyRKt",
+        "ann": [
+          {
+            "cdna": {
+              "length": "4824",
+              "position": "1774"
+            },
+            "cds": {
+              "length": "1269",
+              "position": "1103"
+            },
+            "effect": "missense_variant",
+            "feature_id": "NM_001135805.1",
+            "feature_type": "transcript",
+            "gene_id": "SYT1",
+            "genename": "SYT1",
+            "hgvs_c": "c.1103T>C",
+            "hgvs_p": "p.Ile368Thr",
+            "protein": {
+              "length": "422",
+              "position": "368"
+            },
+            "putative_impact": "MODERATE",
+            "rank": "12",
+            "total": "12",
+            "transcript_biotype": "protein_coding"
+          },
+          {
+            "cdna": {
+              "length": "4735",
+              "position": "1685"
+            },
+            "cds": {
+              "length": "1260",
+              "position": "1094"
+            },
+            "effect": "missense_variant",
+            "feature_id": "NM_001291901.1",
+            "feature_type": "transcript",
+            "gene_id": "SYT1",
+            "genename": "SYT1",
+            "hgvs_c": "c.1094T>C",
+            "hgvs_p": "p.Ile365Thr",
+            "protein": {
+              "length": "419",
+              "position": "365"
+            },
+            "putative_impact": "MODERATE",
+            "rank": "10",
+            "total": "10",
+            "transcript_biotype": "protein_coding"
+          },
+          {
+            "cdna": {
+              "length": "4810",
+              "position": "1760"
+            },
+            "cds": {
+              "length": "1269",
+              "position": "1103"
+            },
+            "effect": "missense_variant",
+            "feature_id": "NM_005639.2",
+            "feature_type": "transcript",
+            "gene_id": "SYT1",
+            "genename": "SYT1",
+            "hgvs_c": "c.1103T>C",
+            "hgvs_p": "p.Ile368Thr",
+            "protein": {
+              "length": "422",
+              "position": "368"
+            },
+            "putative_impact": "MODERATE",
+            "rank": "11",
+            "total": "11",
+            "transcript_biotype": "protein_coding"
+          },
+          {
+            "cdna": {
+              "length": "4410",
+              "position": "1360"
+            },
+            "cds": {
+              "length": "1269",
+              "position": "1103"
+            },
+            "effect": "missense_variant",
+            "feature_id": "NM_001135806.1",
+            "feature_type": "transcript",
+            "gene_id": "SYT1",
+            "genename": "SYT1",
+            "hgvs_c": "c.1103T>C",
+            "hgvs_p": "p.Ile368Thr",
+            "protein": {
+              "length": "422",
+              "position": "368"
+            },
+            "putative_impact": "MODERATE",
+            "rank": "10",
+            "total": "10",
+            "transcript_biotype": "protein_coding"
+          }
+        ]
+      }
+    }
+  ],
+  "pubmed": [
+    {
+      "pmid": "30107533",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30107533/",
+      "year": "2018",
+      "journal": "Brain : a journal of neurology",
+      "title": "SYT1-associated neurodevelopmental disorder: a case series.",
+      "abstract": "Synaptotagmin 1 (SYT1) is a critical mediator of fast, synchronous, calcium-dependent neurotransmitter release and also modulates synaptic vesicle endocytosis. This paper describes 11 patients with de novo heterozygous missense mutations in SYT1. All mutations alter highly conserved residues, and cluster in two regions of the SYT1 C2B domain at positions Met303 (M303K), Asp304 (D304G), Asp366 (D366E), Ile368 (I368T) and Asn371 (N371K). Phenotypic features include infantile hypotonia, congenital ophthalmic abnormalities, childhood-onset hyperkinetic movement disorders, motor stereotypies, and developmental delay varying in severity from moderate to profound. Behavioural characteristics include sleep disturbance and episodic agitation. Absence of epileptic seizures and normal orbitofrontal head circumference are important negative features. Structural MRI is unremarkable but EEG disturbance is universal, characterized by intermittent low frequency high amplitude oscillations. The functional impact of these five de novo SYT1 mutations has been assessed by expressing rat SYT1 protein containing the equivalent human variants in wild-type mouse primary hippocampal cultures. All mutant forms of SYT1 were expressed at levels approximately equal to endogenous wild-type protein, and correctly localized to nerve terminals at rest, except for SYT1M303K, which was expressed at a lower level and failed to localize at nerve terminals. Following stimulation, SYT1I368T and SYT1N371K relocalized to nerve terminals at least as efficiently as wild-type SYT1. However, SYT1D304G and SYT1D366E failed to relocalize to nerve terminals following stimulation, indicative of impairments in endocytic retrieval and trafficking of SYT1. In addition, the presence of SYT1 variants at nerve terminals ind",
+      "query_tags": [
+        "variant_specific"
+      ]
+    },
+    {
+      "pmid": "37390668",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37390668/",
+      "year": "2023",
+      "journal": "European journal of cell biology",
+      "title": "Biological roles of plant synaptotagmins.",
+      "abstract": "Plant synaptotagmins (SYTs) are resident proteins of the endoplasmic reticulum (ER). They are characterized by an N-terminal transmembrane region and C2 domains at the C-terminus, which tether the ER to the plasma membrane (PM). In addition to their tethering role, SYTs contain a lipid-harboring SMP domain, essential for shuttling lipids between the ER and the PM. There is now abundant literature on Arabidopsis SYT1, the best-characterized family member, which link it to biotic and abiotic responses as well as to ER morphology. Here, we review the current knowledge of SYT members, focusing on their role in stress, and discuss how these roles can be related to their tethering and lipid transport functions. Finally, we contextualize this information about SYTs with their homologs, the yeast tricalbins and the mammalian extended synaptotagmins.",
+      "query_tags": [
+        "variant_specific"
+      ]
+    },
+    {
+      "pmid": "40437229",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40437229/",
+      "year": "2025",
+      "journal": "Nature cell biology",
+      "title": "Sphingosine-1-phosphate signalling activates E-Syt1 to facilitate HDL-derived cholesterol transport.",
+      "abstract": "Cholesterol derived from high-density lipoprotein (HDL) is rapidly redistributed to intracellular compartments in steroidogenic and bile-producing cells, but the molecular mechanisms governing this essential transport process remain poorly understood. Here we uncover a signalling cascade coordinating HDL-derived cholesterol transport through membrane contact sites between the endoplasmic reticulum (ER) and plasma membrane (PM). We find that HDL-resident sphingosine-1-phosphate (S1P) activates S1P receptor 3 and its associated G protein αq, leading to phospholipase-C-β3-mediated hydrolysis of phosphatidylinositol 4,5-bisphosphate and an elevation in cytosolic calcium. This calcium signal triggers the rapid recruitment of Extended-Synaptotagmin 1 to ER-PM membrane contact sites. Genetic or pharmacological disruption of this pathway impairs the non-vesicular transfer of HDL-derived cholesterol to intracellular compartments. Our findings reveal how HDL binding to the cell surface alters ER-PM membrane contact site dynamics through S1P signalling. This ensures efficient offloading and redistribution of HDL cholesterol to support steroid and bile acid synthesis.",
+      "query_tags": [
+        "variant_specific",
+        "clinical_management"
+      ]
+    },
+    {
+      "pmid": "38283597",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38283597/",
+      "year": "2024",
+      "journal": "International medical case reports journal",
+      "title": "c.1103T>C (p.Ile368Th) de novo Variant in Synaptotagmin 1 (SYT1) Gene is Pathogenic, Leading to an Ultra-Rare Neurodevelopmental Disorder: The Baker-Gordon Syndrome.",
+      "abstract": "Baker-Gordon Syndrome (BAGOS) is a genetically determined 4 (NDD), represented by a phenotypic spectrum of moderate to severe intellectual disability, resulting from mutations in the synaptotagmin 1 (SYT1) gene. Its prevalence is estimated at 1:1,000,000 and the known gene variants have indicated complete penetrance with variable expressivity. SYT1 is a membrane trafficking protein in presynaptic vesicles, which exerts a complex influence on synaptic transmission, with fundamental roles in the release of neurotransmitters and facilitators of endocytosis, impacting both neurotransmission and neuron plasticity. The current case report describes the first Brazilian male patient diagnosed at 17-year-old, and the 39th reported case globally using whole-exome sequencing. A de novo heterozygous missense mutation at chr12q:79448958 (NM_005639.2; c.1103T>C; p.Ile368Thr) in the SYT1 was found and classified as a pathogenic variant. The proband's clinical phenotype was compatible with BAGOS, involving behavioral changes such as irritability and severe intellectual disability. Knowledge about the mechanism of action and the extent of the genotypic and phenotypic presentations of the mutations in the SYT1 is still unfolding. Thus, we aimed to describe additional genotype-phenotype correlation for BAGOS, contributing to the expansion of the existing knowledge of such a heterogeneous ultra-rare syndrome, and, therefore, improve its diagnostic yield, case management, and therapeutic journey for future patients.",
+      "query_tags": [
+        "variant_specific"
+      ]
+    },
+    {
+      "pmid": "36048753",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36048753/",
+      "year": "2023",
+      "journal": "Autophagy",
+      "title": "HTT (huntingtin) and RAB7 co-migrate retrogradely on a signaling LAMP1-containing late endosome during axonal injury.",
+      "abstract": "Atg5: Autophagy-related 5; Atg8a: Autophagy-related 8a; AL: autolysosome; AP: autophagosome; BAF1: bafilomycin A1; BDNF: brain derived neurotrophic factor; BMP: bone morphogenetic protein; Cyt-c-p: Cytochrome c proximal; CQ: chloroquine; DCTN1: dynactin 1; Dhc: dynein heavy chain; EE: early endosome; DYNC1I1: dynein cytoplasmic 1 intermediate chain 1; HD: Huntington disease; HIP1/Hip1: huntingtin interacting protein 1; HTT/htt: huntingtin; iNeuron: iPSC-derived human neurons; IP: immunoprecipitation; Khc: kinesin heavy chain; KIF5C: kinesin family member 5C; LAMP1/Lamp1: lysosomal associated membrane protein 1; LE: late endosome; MAP1LC3/LC3: microtubule associated protein 1 light chain 3; MAP3K12/DLK: mitogen-activated protein kinase kinase kinase 12; MAPK8/JNK/bsk: mitogen-activated protein kinase 8/basket; MAPK8IP3/JIP3: mitogen-activated protein kinase 8 interacting protein 3; NGF: nerve growth factor; NMJ: neuromuscular junction; NTRK1/TRKA: neurotrophic receptor tyrosine kinase 1; NRTK2/TRKB: neurotrophic receptor tyrosine kinase 2; nuf: nuclear fallout; PG: phagophore; PtdIns3P: phosphatidylinositol-3-phosphate; puc: puckered; ref(2)P: refractory to sigma P; Rilpl: Rab interacting lysosomal protein like; Rip11: Rab11 interacting protein; RTN1: reticulon 1; syd: sunday driver; SYP: synaptophysin; SYT1/Syt1: synaptotagmin 1; STX17/Syx17: syntaxin 17; tkv: thickveins; VF: vesicle fraction; wit: wishful thinking; wnd: wallenda.",
+      "query_tags": [
+        "variant_specific"
+      ]
+    },
+    {
+      "pmid": "31952804",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31952804/",
+      "year": "2020",
+      "journal": "Biophysical journal",
+      "title": "Synaptotagmin-1 and Doc2b Exhibit Distinct Membrane-Remodeling Mechanisms.",
+      "abstract": "Synaptotagmin-1 (Syt1) is a calcium sensor protein that is critical for neurotransmission and is therefore extensively studied. Here, we use pairs of optically trapped beads coated with SNARE-free synthetic membranes to investigate Syt1-induced membrane remodeling. This activity is compared with that of Doc2b, which contains a conserved C2AB domain and induces membrane tethering and hemifusion in this cell-free model. We find that the soluble C2AB domain of Syt1 strongly affects the probability and strength of membrane-membrane interactions in a strictly Ca2+- and protein-dependent manner. Single-membrane loading of Syt1 yielded the highest probability and force of membrane interactions, whereas in contrast, Doc2b was more effective after loading both membranes. A lipid-mixing assay with confocal imaging reveals that both Syt1 and Doc2b are able to induce hemifusion; however, significantly higher Syt1 concentrations are required. Consistently, both C2AB fragments cause a reduction in the membrane-bending modulus, as measured by a method based on atomic force microscopy. This lowering of the energy required for membrane deformation may contribute to Ca2+-induced fusion.",
+      "query_tags": [
+        "variant_specific"
+      ]
+    },
+    {
+      "pmid": "33111641",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33111641/",
+      "year": "2021",
+      "journal": "Autophagy",
+      "title": "Ischemia-induced upregulation of autophagy preludes dysfunctional lysosomal storage and associated synaptic impairments in neurons.",
+      "abstract": "Macroautophagy/autophagy is vital for neuronal homeostasis and functions. Accumulating evidence suggest that autophagy is impaired during cerebral ischemia, contributing to neuronal dysfunction and neurodegeneration. However, the outcomes after transient modification in autophagy machinery are not fully understood. This study investigated the effects of ischemic stress on autophagy and synaptic structures using a rat model of oxygen-glucose deprivation (OGD) in hippocampal neurons and a mouse model of middle cerebral artery occlusion (MCAO). Upon acute ischemia, an initial autophagy modification occurred in an upregulation manner. Following, the number of lysosomes increased, as well as lysosomal volume, indicating dysfunctional lysosomal storage. These changes were prevented by inhibiting autophagy via 3-methyladenine (3-MA) treatment or ATG7 (autophagy related 7) knockdown, or were mimicked by rapamycin (RAPA), a known activator of autophagy. This suggests that dysfunctional lysosomal storage is associated with the early burst of autophagy. Dysfunctional lysosomal storage contributed to autophagy dysfunction because the basal level of MTOR-dependent lysosomal biogenesis in the reperfusion was not sufficient to clear undegraded cargoes after transient autophagy upregulation. Further investigation revealed that impairment of synaptic ultra-structures, accompanied by dysfunctional lysosomal storage, may result from a failure in dynamic turnover of synaptic proteins. This indicates a vital role of autophagy-lysosomal machinery in the maintenance of synaptic structures. This study supports previous evidence that dysfunctional lysosomal storage may occur following the upregulation of autophagy in neurons. Appropriate autophagosome-lysosomal functioning is vital for maintena",
+      "query_tags": [
+        "variant_specific"
+      ]
+    },
+    {
+      "pmid": "20498364",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20498364/",
+      "year": "2010",
+      "journal": "The Journal of biological chemistry",
+      "title": "Arabidopsis synaptotagmin SYT1, a type I signal-anchor protein, requires tandem C2 domains for delivery to the plasma membrane.",
+      "abstract": "The correct localization of integral membrane proteins to subcellular compartments is important for their functions. Synaptotagmin contains a single transmembrane domain that functions as a type I signal-anchor sequence in its N terminus and two calcium-binding domains (C(2)A and C(2)B) in its C terminus. Here, we demonstrate that the localization of an Arabidopsis synaptotagmin homolog, SYT1, to the plasma membrane (PM) is modulated by tandem C2 domains. An analysis of the roots of a transformant-expressing green fluorescent protein-tagged SYT1 driven by native SYT1 promoter suggested that SYT1 is synthesized in the endoplasmic reticulum, and then delivered to the PM via the exocytotic pathway. We transiently expressed a series of truncated proteins in protoplasts, and determined that tandem C(2)A-C(2)B domains were necessary for the localization of SYT1 to the PM. The PM localization of SYT1 was greatly reduced following mutation of the calcium-binding motifs of the C(2)B domain, based on sequence comparisons with other homologs, such as endomembrane-localized SYT5. The localization of SYT1 to the PM may have been required for the functional divergence that occurred in the molecular evolution of plant synaptotagmins.",
+      "query_tags": [
+        "variant_specific"
+      ]
+    },
+    {
+      "pmid": "35130907",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35130907/",
+      "year": "2022",
+      "journal": "Journal of neuroinflammation",
+      "title": "Exosomes derived from bone-marrow mesenchymal stem cells alleviate cognitive decline in AD-like mice by improving BDNF-related neuropathology.",
+      "abstract": "BACKGROUND: Alzheimer's disease (AD) is a neurodegenerative disease characterized by a progressive decline in cognitive ability. Exosomes derived from bone-marrow mesenchymal stem cells (BMSC-exos) are extracellular vesicles that can execute the function of bone-marrow mesenchymal stem cells (BMSCs). Given the versatile therapeutic potential of BMSC and BMSC-exos, especially their neuroprotective effect, the aim of this study was to investigate the potential effect of BMSC-exos on AD-like behavioral dysfunction in mice and explore the possible molecular mechanism. METHODS: BMSC-exos were extracted from the supernatant of cultured mouse BMSCs, which were isolated from the femur and tibia of adult C57BL/6 mice, purified and sorted via flow cytometry, and cultured in vitro. BMSC-exos were identified via transmission electron microscopy, and typical marker proteins of exosomes were also detected via Western blot. A sporadic AD mouse model was established by intracerebroventricular injection of streptozotocin (STZ). Six weeks later, BMSC-exos were administered via lateral ventricle injection or caudal vein injection lasting five consecutive days, and the control mice were intracerebroventricularly administered an equal volume of solvent. Behavioral performance was observed via the open field test (OFT), elevated plus maze test (EPM), novel object recognition test (NOR), Y maze test (Y-maze), and tail suspension test (TST). The mRNA and protein expression levels of IL-1β, IL-6, and TNF-α in the hippocampus were measured via quantitative polymerase chain reaction (qPCR) and Western blot, respectively. Moreover, the protein expression of Aβ1-42, BACE, IL-1β, IL-6, TNF-α, GFAP, p-Tau (Ser396), Tau5, synaptotagmin-1 (Syt-1), synapsin-1, and brain-derived neurotrophic factor (BDNF",
+      "query_tags": [
+        "therapy_and_aso",
+        "clinical_management"
+      ]
+    },
+    {
+      "pmid": "39089658",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39089658/",
+      "year": "2024",
+      "journal": "Journal of ethnopharmacology",
+      "title": "Buyang huanwu decoction improves synaptic plasticity of ischemic stroke by regulating the cAMP/PKA/CREB pathway.",
+      "abstract": "ETHNOPHARMACOLOGICAL RELEVANCE: Ischemic stroke is an acute central nervous system disease that poses a threat to human health. It induces a series of severe pathological mechanisms, ultimately leading to neuronal cell death in the brain due to local ischemia and hypoxia. Buyang Huanwu decoction (BYHWD), as a representative formula for treating ischemic stroke, has shown good therapeutic effects in stroke patients. AIM OF THE STUDY: This study aimed to explore the mechanism of BYHWD in promoting neural remodeling after ischemic stroke from the perspective of neuronal synaptic plasticity, based on the cAMP/PKA/CREB signaling pathway. MATERIALS AND METHODS: A modified suture technique was employed to establish a rat model of MCAO. The rats were divided into sham, model, and BYHWD (20 g/kg) groups. After the corresponding intervention, rat brains from each group were collected. TMT quantitative proteomics technology was employed for the research. Following proteomics studies, we investigated the mechanism of BYHWD in the intervention of ischemic stroke through animal experiments and cell experiments. The experimental animals were divided into sham, model, and BYHWD (5 g/kg, 10 g/kg, and 20 g/kg) groups. Infarct volume and severity of brain injury were measured by TTC staining. HE staining was utilized to evaluate alterations in tissue morphology. The Golgi staining was used to observe changes in cell body, dendrites, and dendritic spines. Transmission electron microscopy was used to observe the ultrastructure of synapses in the cortex and hippocampus. TUNEL staining was conducted to identify apoptotic neurons. Meanwhile, a stable and reliable (OGD/R) SH-SY5Y cell model was established. The effect of BYHWD-containing serum on SH-SY5Y cell viability was measured by CCK-8 kit",
+      "query_tags": [
+        "therapy_and_aso",
+        "clinical_management"
+      ]
+    },
+    {
+      "pmid": "32776155",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32776155/",
+      "year": "2020",
+      "journal": "Journal of neural transmission (Vienna, Austria : 1996)",
+      "title": "Chorea in children: etiology, diagnostic approach and management.",
+      "abstract": "Chorea is defined by the presence of abnormal, involuntary, continuous, random movements that results from a number of autoimmune, hereditary, vascular, metabolic, drug-induced and functional (psychogenic) causes. Chorea may present at all stages of life, from newborns to elderly individuals. While Huntington disease is the main suspicion in adults presenting with chorea, once a drug-induced or parkinsonian dyskinesia have been ruled out; Huntington disease exceptionally presents with chorea in children. Sydenham chorea is considered the most common cause of acute childhood-onset chorea, but its prevalence has decreased in Western countries. However, in younger children other etiologies such as dyskinetic cerebral palsy, anti-NMDAR receptor encephalitis, other autoimmune conditions, or mutations in NKX2-1, ADCY-5, FOXG1, GNAO1, GPR88, SLC2A1, SQSTM1, ATP8A2, or SYT-1 should be considered. In this manuscript, we review the main causes, diagnosis and management of chorea in children.",
+      "query_tags": [
+        "therapy_and_aso",
+        "clinical_management"
+      ]
+    },
+    {
+      "pmid": "32362337",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32362337/",
+      "year": "2020",
+      "journal": "Neuron",
+      "title": "Molecular Basis for Synaptotagmin-1-Associated Neurodevelopmental Disorder.",
+      "abstract": "At neuronal synapses, synaptotagmin-1 (syt1) acts as a Ca2+ sensor that synchronizes neurotransmitter release with Ca2+ influx during action potential firing. Heterozygous missense mutations in syt1 have recently been associated with a severe but heterogeneous developmental syndrome, termed syt1-associated neurodevelopmental disorder. Well-defined pathogenic mechanisms, and the basis for phenotypic heterogeneity in this disorder, remain unknown. Here, we report the clinical, physiological, and biophysical characterization of three syt1 mutations from human patients. Synaptic transmission was impaired in neurons expressing mutant variants, which demonstrated potent, graded dominant-negative effects. Biophysical interrogation of the mutant variants revealed novel mechanistic features concerning the cooperative action, and functional specialization, of the tandem Ca2+-sensing domains of syt1. These mechanistic studies led to the discovery that a clinically approved K+ channel antagonist is able to rescue the dominant-negative heterozygous phenotype. Our results establish a molecular cause, basis for phenotypic heterogeneity, and potential treatment approach for syt1-associated neurodevelopmental disorder.",
+      "query_tags": [
+        "therapy_and_aso"
+      ]
+    },
+    {
+      "pmid": "41402317",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41402317/",
+      "year": "2025",
+      "journal": "Nature communications",
+      "title": "Calcium-sensitive synaptotagmin 11-lipid interaction modulates exo-endocytosis.",
+      "abstract": "Synaptotagmins (Syts) are the primary Ca2+-sensors for synaptic vesicle exocytosis, while most mammalian Syts are non-Ca2+-affinitive and play critical roles in neurotransmission and synaptic plasticity with unclear mechanisms. Here, we show that high-alkaline non-Ca2+-binding Syt11 exhibits higher affinity for acidic phospholipids and Ca2+-inhibited liposome-binding, thereby competing with the Ca2+-binding Syt1. Physiological levels of Ca2+ eliminate this competition by promoting Ca2+-dependent membrane insertion of Syt1 while suppressing Syt11's binding through electrostatic shielding of the membrane surface. Site-directed mutagenesis reveals a dual-regional lipid-binding mode (a lysine-rich motif for Ca2+-independent binding and Ca2+-binding loops for Ca2+-facilitation) for Syt1, and a redundant multi-point lipid-binding interface for Syt11. Consistent with the Ca2+-dependent competition, Syt11 inhibits both the early stages of exocytosis and endocytosis in neurons, while the maximal rate of exocytosis remains intact. This Ca2+-sensitivity of Syt11 proposes Syt1-Syt11 inter-switching in membrane-occupancy as a critical step precisely controlling exocytosis and endocytosis during synaptic transmission.",
+      "query_tags": [
+        "therapy_and_aso",
+        "clinical_management"
+      ]
+    },
+    {
+      "pmid": "40473401",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40473401/",
+      "year": "2025",
+      "journal": "Gut",
+      "title": "NLRP6 deficiency enhances macrophage-mediated phagocytosis via E-Syt1 to inhibit hepatocellular carcinoma progression.",
+      "abstract": "BACKGROUND: Current treatments with tyrosine kinase inhibitors and immune checkpoint inhibitors have limited efficacy for hepatocellular carcinoma (HCC) due to drug resistance. Emerging therapies such as chimeric antigen receptor T (CAR-T) and macrophage-based cell therapies are promising but need to be improved. OBJECTIVES: This study investigates the role of macrophage NOD-like receptor family pyrin domain containing 6 (NLRP6) in HCC progression and its therapeutic potential. DESIGN: Immunofluorescence staining was performed in patient samples. Liver tumour models (autonomous, orthotopic, subcutaneous) were developed, and RNA sequencing, flow cytometry and immunohistochemistry were performed in wild-type, Nlrp6 -/- mice, and cell-specific Nlrp6 knockout mice. Phagocytosis was assessed using particles or tumour cells. Multiomics, immunoprecipitation mass spectrometry, western blot and co-immunoprecipitation were performed to examine the interaction between NLRP6's PYD domain and E-Syt1's SMP domain. RESULTS: CD68 (a macrophage marker) and NLRP6 expression were detected in patient HCC tissues, and patients with lower macrophage NLRP6 expression had longer survival. Compared with their wild-type mice, Nlrp6 -/- mice and macrophage cell-specific Nlrp6 knockout mice showed delayed tumour growth. Adoptive transfer of Nlrp6 -/- macrophages reduced tumour growth in vivo. Macrophages from Nlrp6 -/- mice were more abundant and exhibited enhanced phagocytosis compared with those from wild-type mice. Co-immunoprecipitation and phagocytosis experiments revealed E-Syt1 promoted phagocytosis, which was negatively regulated by NLRP6 through interaction with its PYD domain. CONCLUSIONS: NLRP6 promotes HCC progression by inhibiting macrophage infiltration and suppressing phagocytosis v",
+      "query_tags": [
+        "therapy_and_aso"
+      ]
+    },
+    {
+      "pmid": "31059723",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31059723/",
+      "year": "2019",
+      "journal": "Progress in neuro-psychopharmacology & biological psychiatry",
+      "title": "The association between SYT1-rs2251214 and cocaine use disorder further supports its role in psychiatry.",
+      "abstract": "Synaptotagmin-1 is an essential regulator of synaptic vesicle exocytosis, and its encoding gene (SYT1) is a genome and transcriptome-wide association hit in cognitive performance, personality and cocaine use disorder (CUD) studies. Additionally, in candidate gene studies the specific variant rs2251214 has been associated with attention-deficit/hyperactivity disorder (ADHD), antisocial personality disorder and other externalizing phenotypes in adults with ADHD, as well as with response to methylphenidate (MPH) treatment. In this context, we sought to evaluate, in an independent sample, the association of this variant with CUD, a phenotype that shares common biological underpinnings with the previously associated traits. We tested the association between SYT1-rs2251214 and CUD susceptibility and severity (addiction severity index) in a sample composed by 315 patients addicted to smoked cocaine and 769 non-addicted volunteers. SYT1-rs2251214 was significantly associated with susceptibility to CUD, where the G allele presented increased risk for the disorder in the genetic models tested (P = 0.0021, OR = 1.44, allelic; P = 0.0012, OR = 1.48, additive; P = 0.0127, OR = 1.41, dominant). This is the same allele that was associated with increased risk for ADHD and other externalizing behaviors, as well as poor response to MPH treatment in previous studies. These findings suggest that the neurotransmitter exocytosis pathway might play a critical role in the liability for psychiatric disorders, especially externalizing behaviors and CUD.",
+      "query_tags": [
+        "therapy_and_aso"
+      ]
+    },
+    {
+      "pmid": "38647453",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38647453/",
+      "year": "2024",
+      "journal": "The Journal of cell biology",
+      "title": "Calcium ions promote migrasome formation via Synaptotagmin-1.",
+      "abstract": "Migrasomes, organelles crucial for cell communication, undergo distinct stages of nucleation, maturation, and expansion. The regulatory mechanisms of migrasome formation, particularly through biological cues, remain largely unexplored. This study reveals that calcium is essential for migrasome formation. Furthermore, we identify that Synaptotagmin-1 (Syt1), a well-known calcium sensor, is not only enriched in migrasomes but also indispensable for their formation. The calcium-binding ability of Syt1 is key to initiating migrasome formation. The recruitment of Syt1 to migrasome formation sites (MFS) triggers the swelling of MFS into unstable precursors, which are subsequently stabilized through the sequential recruitment of tetraspanins. Our findings reveal how calcium regulates migrasome formation and propose a sequential interaction model involving Syt1 and Tetraspanins in the formation and stabilization of migrasomes.",
+      "query_tags": [
+        "therapy_and_aso"
+      ]
+    },
+    {
+      "pmid": "38272356",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38272356/",
+      "year": "2024",
+      "journal": "Journal of lipid research",
+      "title": "The role of N-terminal phosphorylation of DGK-θ.",
+      "abstract": "Diacylglycerol kinases (DGKs) are lipid kinases that mediate the phosphorylation of diacylglycerol (DAG) leading to the production of phosphatidic acid (PtdOH). To examine the role of phosphorylation on DGK-θ, we first identified the phosphorylated sites on endogenous DGK-θ from mouse brain and found four sites: S15, S17, which we refer to phosphomotif-1 sites, and S22 and S26 which we refer to as phosphomotif-2 sites. This study focused on the role of these phosphorylated sites on enzyme activity, membrane binding, thermal stability, and cellular half-life of DGK-θ. After generating a construct devoid of all non-catalytic phosphorylation sites (4A), we also generated other constructs to mimic phosphorylation of these residues by mutating them to glutamate (E). Our data demonstrate that an increase in membrane affinity requires the phosphorylation of all four endogenous sites as the phosphomimetic 4E but not other phosphomimietics. Furthermore, 4E also shows an increase in basal activity as well as an increase in the Syt1-induced activity compared to 4A. It is noteworthy that these phosphorylations had no effect on the thermal stability or cellular half-life of this enzyme. Interestingly, when only one phosphorylation domain (phosphomotif-1 or phosphomotif-2) contained phosphomimetics (S15E/S17E or S22E/S26E), the basal activity was also increased but membrane binding affinity was not increased. Furthermore, when only one residue in each domain mimicked an endogenous phosphorylated serine (S15E/S22E or S17E/S26E), the Syt1-induced activity as well as membrane binding affinity decreased relative to 4A. These results indicate that these endogenous phosphorylation sites contribute differentially to membrane binding and enzymatic activity.",
+      "query_tags": [
+        "therapy_and_aso"
+      ]
+    },
+    {
+      "pmid": "28348516",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28348516/",
+      "year": "2017",
+      "journal": "Frontiers in molecular neuroscience",
+      "title": "Molecular Mechanisms for the Coupling of Endocytosis to Exocytosis in Neurons.",
+      "abstract": "Neuronal communication and brain function mainly depend on the fundamental biological events of neurotransmission, including the exocytosis of presynaptic vesicles (SVs) for neurotransmitter release and the subsequent endocytosis for SV retrieval. Neurotransmitters are released through the Ca2+- and SNARE-dependent fusion of SVs with the presynaptic plasma membrane. Following exocytosis, endocytosis occurs immediately to retrieve SV membrane and fusion machinery for local recycling and thus maintain the homeostasis of synaptic structure and sustained neurotransmission. Apart from the general endocytic machinery, recent studies have also revealed the involvement of SNARE proteins (synaptobrevin, SNAP25 and syntaxin), synaptophysin, Ca2+/calmodulin, and members of the synaptotagmin protein family (Syt1, Syt4, Syt7 and Syt11) in the balance and tight coupling of exo-endocytosis in neurons. Here, we provide an overview of recent progress in understanding how these neuron-specific adaptors coordinate to ensure precise and efficient endocytosis during neurotransmission.",
+      "query_tags": [
+        "therapy_and_aso"
+      ]
+    }
+  ],
+  "clinical_trials": [
+    {
+      "nct_id": "NCT06399952",
+      "url": "https://clinicaltrials.gov/study/NCT06399952",
+      "title": "Baker Gordon Syndrome Natural History Study",
+      "status": "RECRUITING",
+      "study_type": "OBSERVATIONAL",
+      "phases": [],
+      "conditions": [
+        "Rare Diseases",
+        "Autism or Autistic Traits",
+        "Development Delay",
+        "SYT-SSX Fusion Protein Expression",
+        "Sleep Disorder",
+        "Epilepsy, Generalized",
+        "Motor Delay"
+      ],
+      "interventions": [
+        "DIAGNOSTIC_TEST: Brain Magnetic Resonance Imaging (MRI)",
+        "GENETIC: Whole Genome Sequencing",
+        "OTHER: Induced Pluripotential Stem Cells"
+      ],
+      "min_age": "0 Years",
+      "max_age": "99 Years",
+      "sex": "ALL",
+      "eligibility_criteria": "Inclusion Criteria:\n\n* Genetically confirmed diagnosis of Baker Gordon syndrome.\n* 0-99 years\n* Ability to send medical records and diagnostic test results.\n* Ability to complete tests and questionnaires.\n\nExclusion Criteria:\n\n• The presence of another condition or co-morbidity unrelated to Baker Gordon syndrome, that affects neurodevelopment.\n\nIn this study, the primary caregivers/LAR for each participant diagnosed Baker Gordon Syndrome will be also considered participants.\n\nCaregivers/LAR will have to meet the following inclusion criteria:\n\n* \\>18 years.\n* Legal caregiver of the patient diagnosed with a Baker Gordon Syndrome.\n* Willingness to follow study procedures, as assessed by the research team.\n* Willingness to sign the consent form.\n* Ability to understand all the information regarding the study, as assessed by the research team.\n\nCaregivers/LAR Exclusion Criteria:\n\n• Less than 18 years old.",
+      "matched_term": "SYT1"
+    },
+    {
+      "nct_id": "NCT05163626",
+      "url": "https://clinicaltrials.gov/study/NCT05163626",
+      "title": "Combined Aerobic Exercise and Cognitive Training in Seniors at Increased Risk for Alzheimer's Disease",
+      "status": "NOT_YET_RECRUITING",
+      "study_type": "INTERVENTIONAL",
+      "phases": [
+        "NA"
+      ],
+      "conditions": [
+        "Alzheimer Disease"
+      ],
+      "interventions": [
+        "BEHAVIORAL: Combined aerobic exercise and cognitive training program"
+      ],
+      "min_age": "50 Years",
+      "max_age": "80 Years",
+      "sex": "ALL",
+      "eligibility_criteria": "Inclusion Criteria:\n\n* Mandarin-speaking subjects.\n* Not clinically demented.\n* Meeting the cutoff values of MMSE and CDR.\n* With low levels of blood neuro-exosomal synaptic proteins (GAP43\\<1983pg/ml, synaptotagmin 1\\<431pg/ml, neurogranin\\<1433pg/ml, SNAP25\\<448pg/ml)\n\nExclusion criteria:\n\n* Had major neurologic diagnosis (e.g., Alzheimer's disease, Parkinson's disease, stroke, encephalitis, and epilepsy) or other condition that might impair cognition or confound assessments.\n* Had a history of psychotic episodes or had major depression (Hamilton Depression Rating Scale score \\> 24 points).\n* Had severe systemic diseases, such as tumors, cardiovascular or orthopedic disorders that can affect the ability to perform the proposed intervention tasks.",
+      "matched_term": "SYT1"
+    },
+    {
+      "nct_id": "NCT07329257",
+      "url": "https://clinicaltrials.gov/study/NCT07329257",
+      "title": "Investigating Phenotypic, Epigenetic, and NeuroGenetic Traits in Rare and Ultra-rare Neurodevelopmental Disorders (Project PENGUIN)",
+      "status": "RECRUITING",
+      "study_type": "OBSERVATIONAL",
+      "phases": [],
+      "conditions": [
+        "Baker Gordon Syndrome",
+        "Rare Neurodevelopmental Conditions",
+        "Rare Neurogenetic Conditions",
+        "Syt-1 Disorder",
+        "Epilepsy",
+        "Seizure",
+        "Genetic Mutations",
+        "Autism in Children",
+        "Developmental Delay (Disorder)"
+      ],
+      "interventions": [
+        "OTHER: No Intervention: Observational Cohort"
+      ],
+      "min_age": "",
+      "max_age": "99 Years",
+      "sex": "ALL",
+      "eligibility_criteria": "For those with a rare condition:\n\nInclusion Criteria:\n\n* Diagnosed or suspected neurogenetic disorder\n* Individuals 0-99\n\nExclusion Criteria:\n\n* Individuals unwilling or unable to complete visits with the study team.\n\nFor control parents/caregivers of those with a rare condition:\n\nInclusion Criteria:\n\n* No history of a neurological disorder.\n* \\>18 years.\n* Legal caregiver of the patient diagnosed with a rare neurodevelopmental disorder.\n\nExclusion Criteria:\n\n* Individuals unwilling or unable to complete the visit with the study team.\n* Individuals who have a history of neurological disorders.\n* \\< 18 years old\n\nFor all individuals who participate in the skin biopsy:\n\n* Individuals with disease that is known to be associated with poor wound healing.\n* Individuals with a history of allergic reaction to lidocaine.\n* Medical History of cellulitis, diabetes mellitus, poor extremity circulation, deep vein thrombosis, or a history of non-traumatic amputation.\n* Currently taking anticoagulation or have taken with last 6 months",
+      "matched_term": "SYT1"
+    },
+    {
+      "nct_id": "NCT07752095",
+      "url": "https://clinicaltrials.gov/study/NCT07752095",
+      "title": "Cerebellar DBS in SCA1 and SCA3 Study",
+      "status": "NOT_YET_RECRUITING",
+      "study_type": "INTERVENTIONAL",
+      "phases": [
+        "NA"
+      ],
+      "conditions": [
+        "Spinocerebellar Ataxia Genotype Type 1",
+        "Spinocerebellar Ataxia Genotype Type 3"
+      ],
+      "interventions": [
+        "DEVICE: UG3NS140720 Deep Brain Stimulation System"
+      ],
+      "min_age": "18 Years",
+      "max_age": "60 Years",
+      "sex": "ALL",
+      "eligibility_criteria": "Inclusion Criteria:\n\n* Subject is aged \\>= 18 years and =\\< 60 years.\n* Subject has moderate ataxia severity, as demonstrated by a Scale for Ataxia Rating and Assessment (SARA) score \\>= 11.\n* Subject has genetic confirmation of pathological repeat expansions in ATXN1 (for SCA1, repeat size \\>= 40) and ATXN3 (for SCA3, repeat size \\>= 56).\n* Subject has been on a stable and optimized standard of care (SoC) regimen for at least 3 months prior to Screening (including physical therapy) and continues to exhibit signs of cerebellar ataxia.\n* Subject has a minimum 6th grade reading level, as determined by the Rapid Estimate of Adult Literacy in Medicine (REALM) scale.\n* Subject is able and willing to give informed consent and attend all study visits.\n* Subject is available for all follow-up visits during the length of the study.\n\nExclusion Criteria:\n\n* Subject is unable to provide informed consent.\n* Subject has presence of overt tremor, dystonia, and/or parkinsonism, which are atypical features and could be suggestive of prominent extra-cerebellar circuit involvement that may not respond well to cerebellar DBS.\n* Subject is wheelchair dependent and may be too progressed to complete gait",
+      "matched_term": "Baker-Gordon syndrome"
+    }
+  ],
+  "verified_urls": [
+    "https://clinicaltrials.gov/study/NCT05163626",
+    "https://clinicaltrials.gov/study/NCT06399952",
+    "https://clinicaltrials.gov/study/NCT07329257",
+    "https://clinicaltrials.gov/study/NCT07752095",
+    "https://myvariant.info/v1/variant/chr12%3Ag.79842738T%3EC",
+    "https://pubmed.ncbi.nlm.nih.gov/20498364/",
+    "https://pubmed.ncbi.nlm.nih.gov/28348516/",
+    "https://pubmed.ncbi.nlm.nih.gov/30107533/",
+    "https://pubmed.ncbi.nlm.nih.gov/31059723/",
+    "https://pubmed.ncbi.nlm.nih.gov/31952804/",
+    "https://pubmed.ncbi.nlm.nih.gov/32362337/",
+    "https://pubmed.ncbi.nlm.nih.gov/32776155/",
+    "https://pubmed.ncbi.nlm.nih.gov/33111641/",
+    "https://pubmed.ncbi.nlm.nih.gov/35130907/",
+    "https://pubmed.ncbi.nlm.nih.gov/36048753/",
+    "https://pubmed.ncbi.nlm.nih.gov/37390668/",
+    "https://pubmed.ncbi.nlm.nih.gov/38272356/",
+    "https://pubmed.ncbi.nlm.nih.gov/38283597/",
+    "https://pubmed.ncbi.nlm.nih.gov/38647453/",
+    "https://pubmed.ncbi.nlm.nih.gov/39089658/",
+    "https://pubmed.ncbi.nlm.nih.gov/40437229/",
+    "https://pubmed.ncbi.nlm.nih.gov/40473401/",
+    "https://pubmed.ncbi.nlm.nih.gov/41402317/",
+    "https://www.ncbi.nlm.nih.gov/clinvar/variation/431484/",
+    "https://www.ncbi.nlm.nih.gov/clinvar/variation/5009329/",
+    "https://www.ncbi.nlm.nih.gov/clinvar/variation/5016664/",
+    "https://www.ncbi.nlm.nih.gov/clinvar/variation/5017612/",
+    "https://www.ncbi.nlm.nih.gov/clinvar/variation/5037555/",
+    "https://www.ncbi.nlm.nih.gov/gene/6857"
+  ]
+}

@@ -1,0 +1,464 @@
+{
+  "id": "AITX-40001",
+  "patient": {
+    "genotype": [
+      {
+        "gene": "ACTL6B",
+        "transcript": "NM_016188.5",
+        "variant_cdna": "c.1099dup",
+        "variant_protein": "p.(Gln367ProfsTer48)",
+        "zygosity": "homozygous"
+      }
+    ],
+    "clinical_context": "A 3-year-old male presented with seizure onset in the first months of life, developmental delay, and impaired intellectual development."
+  },
+  "retrieved_at_utc": "2026-12-22T12:58:01Z",
+  "ncbi_gene": {
+    "gene_id": "51412",
+    "url": "https://www.ncbi.nlm.nih.gov/gene/51412",
+    "symbol": "ACTL6B",
+    "description": "actin like 6B",
+    "aliases": "ACTL6, BAF53B, DEE76, EIEE76, IDDSSAD, SMARCN2, arpNalpha",
+    "chromosome": "7",
+    "maplocation": "7q22.1",
+    "summary": "The protein encoded by this gene is a member of a family of actin-related proteins (ARPs) which share significant amino acid sequence identity to conventional actins. Both actins and ARPs have an actin fold, which is an ATP-binding cleft, as a common feature. The ARPs are involved in diverse cellular processes, including vesicular transport, spindle orientation, nuclear migration and chromatin remodeling. This gene encodes a subunit of the BAF (BRG1/brm-associated factor) complex in mammals, which is functionally related to SWI/SNF complex in S. cerevisiae and Drosophila; the latter is thought to facilitate transcriptional activation of specific genes by antagonizing chromatin-mediated transcriptional repression. This subunit may be involved in the regulation of genes by structural modulation of their chromatin, specifically in the brain. Alternative splicing results in multiple transcript variants. [provided by RefSeq, Dec 2015]"
+  },
+  "clinvar": [
+    {
+      "variation_id": "5017058",
+      "accession": "VCV005017058",
+      "url": "https://www.ncbi.nlm.nih.gov/clinvar/variation/5017058/",
+      "title": "NM_016188.5(ACTL6B):c.735G>C (p.Lys245Asn)",
+      "clinical_significance": "Uncertain significance",
+      "review_status": "criteria provided, single submitter",
+      "conditions": [
+        "not provided"
+      ],
+      "match_type": "gene_pathogenic"
+    },
+    {
+      "variation_id": "4974529",
+      "accession": "VCV004974529",
+      "url": "https://www.ncbi.nlm.nih.gov/clinvar/variation/4974529/",
+      "title": "NC_000007.14:g.100641025_100645465delinsACCTGGC",
+      "clinical_significance": "Likely pathogenic",
+      "review_status": "criteria provided, single submitter",
+      "conditions": [
+        "Developmental and epileptic encephalopathy, 1"
+      ],
+      "match_type": "gene_pathogenic"
+    },
+    {
+      "variation_id": "4897116",
+      "accession": "VCV004897116",
+      "url": "https://www.ncbi.nlm.nih.gov/clinvar/variation/4897116/",
+      "title": "NM_016188.5(ACTL6B):c.103-1G>C",
+      "clinical_significance": "Likely pathogenic",
+      "review_status": "criteria provided, single submitter",
+      "conditions": [
+        "ACTL6B-related disorder"
+      ],
+      "match_type": "gene_pathogenic"
+    },
+    {
+      "variation_id": "4897107",
+      "accession": "VCV004897107",
+      "url": "https://www.ncbi.nlm.nih.gov/clinvar/variation/4897107/",
+      "title": "NM_016188.5(ACTL6B):c.347_369+24del",
+      "clinical_significance": "Likely pathogenic",
+      "review_status": "criteria provided, single submitter",
+      "conditions": [
+        "ACTL6B-related disorder"
+      ],
+      "match_type": "gene_pathogenic"
+    }
+  ],
+  "myvariant": [],
+  "pubmed": [
+    {
+      "pmid": "33141462",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33141462/",
+      "year": "2021",
+      "journal": "Journal of neuroscience research",
+      "title": "An epilepsy-associated ACTL6B variant captures neuronal hyperexcitability in a human induced pluripotent stem cell model.",
+      "abstract": "ACTL6B is a component of the neuronal BRG1/brm-associated factor (nBAF) complex, which is required for chromatin remodeling in postmitotic neurons. We recently reported biallelic pathogenic variants in ACTL6B in patients diagnosed with early infantile epileptic encephalopathy, subtype 76 (EIEE-76), presenting with severe, global developmental delay, epileptic encephalopathy, cerebral atrophy, and abnormal central nervous system myelination. However, the pathophysiological mechanisms underlying their phenotype is unknown. Here, we investigate the molecular pathogenesis of ACTL6B p.(Val421_Cys425del) using in silico 3D protein modeling predictions and patient-specific induced pluripotent stem cell-derived neurons. We found neurons derived from EIEE-76 patients showed impaired accumulation of ACTL6B compared to unaffected relatives, caused by reduced protein stability. Furthermore, EIEE-76 patient-derived neurons had dysregulated nBAF target gene expression, including genes important for neuronal development and disease. Multielectrode array system analysis unveiled elevated electrophysiological activity of EIEE-76 patients-derived neurons, consistent with the patient phenotype. Taken together, our findings validate a new model for EIEE-76 and reveal how reduced ACTL6B expression affects neuronal function.",
+      "query_tags": [
+        "therapy_and_aso",
+        "clinical_management"
+      ]
+    },
+    {
+      "pmid": "32312822",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32312822/",
+      "year": "2020",
+      "journal": "Proceedings of the National Academy of Sciences of the United States of America",
+      "title": "Loss of the neural-specific BAF subunit ACTL6B relieves repression of early response genes and causes recessive autism.",
+      "abstract": "Synaptic activity in neurons leads to the rapid activation of genes involved in mammalian behavior. ATP-dependent chromatin remodelers such as the BAF complex contribute to these responses and are generally thought to activate transcription. However, the mechanisms keeping such \"early activation\" genes silent have been a mystery. In the course of investigating Mendelian recessive autism, we identified six families with segregating loss-of-function mutations in the neuronal BAF (nBAF) subunit ACTL6B (originally named BAF53b). Accordingly, ACTL6B was the most significantly mutated gene in the Simons Recessive Autism Cohort. At least 14 subunits of the nBAF complex are mutated in autism, collectively making it a major contributor to autism spectrum disorder (ASD). Patient mutations destabilized ACTL6B protein in neurons and rerouted dendrites to the wrong glomerulus in the fly olfactory system. Humans and mice lacking ACTL6B showed corpus callosum hypoplasia, indicating a conserved role for ACTL6B in facilitating neural connectivity. Actl6b knockout mice on two genetic backgrounds exhibited ASD-related behaviors, including social and memory impairments, repetitive behaviors, and hyperactivity. Surprisingly, mutation of Actl6b relieved repression of early response genes including AP1 transcription factors (Fos, Fosl2, Fosb, and Junb), increased chromatin accessibility at AP1 binding sites, and transcriptional changes in late response genes associated with early response transcription factor activity. ACTL6B loss is thus an important cause of recessive ASD, with impaired neuron-specific chromatin repression indicated as a potential mechanism.",
+      "query_tags": [
+        "therapy_and_aso",
+        "clinical_management"
+      ]
+    },
+    {
+      "pmid": "26896032",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26896032/",
+      "year": "2016",
+      "journal": "Journal of thoracic oncology : official publication of the International Association for the Study of Lung Cancer",
+      "title": "Comparative Study of Autoantibody Responses between Lung Adenocarcinoma and Benign Pulmonary Nodules.",
+      "abstract": "INTRODUCTION: The reduction in lung cancer mortality associated with computed tomography (CT) screening has led to its increased use and a concomitant increase in the detection of benign pulmonary nodules. Many individuals found to have benign nodules undergo unnecessary, costly, and invasive procedures. Therefore, there is a need for companion diagnostics that stratify individuals with pulmonary nodules into high-risk or low-risk groups. Lung cancers can trigger host immune responses and elicit antibodies against tumor antigens. The identification of these autoantibodies (AAbs) and their corresponding antigens may expand our knowledge of cancer immunity, leading to early diagnosis or even benefiting immunotherapy. Previous studies were performed mostly in the context of comparing cancers and healthy (smoker) controls. We have performed one of the first studies to understand humoral immune response in patients with cancer, patients with benign nodules, and healthy smokers. METHODS: We first profiled seroreactivity to 10,000 full-length human proteins in 40 patients with early-stage lung cancer and 40 smoker controls by using nucleic acid programmable protein arrays to identify candidate cancer-specific AAbs. Enzyme-linked immunosorbent assays of promising candidates were performed on 137 patients with lung cancer and 127 smoker controls, as well as on 170 subjects with benign pulmonary nodules. RESULTS: From protein microarray screening experiments using a discovery set of 40 patients and 40 smoker controls, 17 antigens showing higher reactivity in lung cancer cases relative to the controls were subsequently selected for evaluation in a large sample set (n = 264) by using enzyme-linked immunosorbent assay. A five-AAb classifier (tetratricopeptide repeat domain 14 [TTC14",
+      "query_tags": [
+        "therapy_and_aso"
+      ]
+    },
+    {
+      "pmid": "36553410",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36553410/",
+      "year": "2022",
+      "journal": "Children (Basel, Switzerland)",
+      "title": "Developmental and Epileptic Encephalopathy 76: Case Report and Review of Literature.",
+      "abstract": "Previous studies have suggested that the ACTL6B monoallelic variant is responsible for an autosomal dominant inherited intellectual developmental disorder with severe speech and ambulation deficits. The clinical phenotype of developmental and epileptic encephalopathy type 76 (DEE76) due to ACTL6B biallelic variants was first reported in 2019, with an autosomal recessive mode of inheritance. In this paper, we report on a child in China with DEE76 caused by a compound heterozygous variant of the ACTL6B gene, and we review the literature on ACTL6B gene variants causing DEE76 with complete clinical information. Including our case 1, the genotype and phenotypic characteristics of 18 children from 14 families are summarized. All 18 cases are autosomal recessive, including 12 with homozygous variants and six with compound heterozygous variants. A total of 17 variants have been reported so far, including 14 variants of the loss function. We summarize the clinical features using Human Phenotype Ontology (HPO) terms. We find that DEE76, caused by the ACTL6B biallelic variant, is an early-onset drug-refractory epilepsy with global developmental delayHP:0001263, hypertoniaHP:0001276, and microcephalyHP:0000252, and imaging is characterized by brain delayed myelinationHP:0012448. Our case of DEE76 had not been reported when the patient underwent genetic testing in 2018, and the diagnosis was clarified by the reanalysis of the data 2 years later, being the first reported Chinese patient and the only one in which the application of a ketogenic diet for antiepileptic treatment may have been effective.",
+      "query_tags": [
+        "therapy_and_aso",
+        "clinical_management"
+      ]
+    },
+    {
+      "pmid": "24521710",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24521710/",
+      "year": "2014",
+      "journal": "Epigenetics",
+      "title": "A global profile of gene promoter methylation in treatment-naïve urothelial cancer.",
+      "abstract": "The epigenetic alteration of aberrant hypermethylation in the promoter CpG island of a gene is associated with repression of transcription. In neoplastic cells, aberrant hypermethylation is well described as a mechanism of allele inactivation of particular genes with a tumor suppressor function. To investigate the role of aberrant hypermethylation in the biology and progression of urothelial cancer, we examined 101 urothelial (transitional cell) carcinomas (UC), broadly representative of the disease at presentation, with no prior immunotherapy, chemotherapy or radiotherapy, by Infinium HM27 containing 14,495 genes. The genome-wide signature of aberrant promoter hypermethylation in UC consisted of 729 genes significant by a Wilcoxon test, hypermethylated in a CpG island within 1 kb of the transcriptional start site and unmethylated in normal urothelium from aged individuals. We examined differences in gene methylation between the two main groups of UC: the 75% that are superficial, which often recur but rarely progress, and the 25% with muscle invasion and poor prognosis. We further examined pairwise comparisons of the pathologic subgroups of high or low grade, invasive or non-invasive (pTa), and high grade superficial or low grade superficial UC. Pathways analysis indicated over-representation of genes involved in cell adhesion or metabolism in muscle-invasive UC. Notably, the TET2 epigenetic regulator was one of only two genes more frequently methylated in superficial tumors and the sole gene in low grade UC. Other chromatin remodeling genes, MLL3 and ACTL6B, also showed aberrant hypermethylation. The Infinium methylation value for representative genes was verified by pyrosequencing. An available mRNA expression data set indicated many of the hypermethylated genes of i",
+      "query_tags": [
+        "therapy_and_aso"
+      ]
+    },
+    {
+      "pmid": "42629553",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42629553/",
+      "year": "2026",
+      "journal": "Epigenetics & chromatin",
+      "title": "Delineating SWI/SNF gene and subtype expression in cancer.",
+      "abstract": "BACKGROUND: Approximately 20% of all cancers contain mutations in genes coding for components of the SWI/SNF chromatin remodeling complex, which exists in three main subtypes: cBAF, PBAF, and GBAF. Mutations in SWI/SNF genes may disrupt chromatin remodeling and deregulate epigenetic processes, leading to aberrant gene expression profiles. However, the gene expression profiles of SWI/SNF genes and subtypes across different tumor types in relation to SWI/SNF mutations remain poorly understood. RESULTS: In this study, we profile the expression levels of all 29 SWI/SNF genes in 33 tumor types using DNA and mRNA data from The Cancer Genome Atlas, comprising approximately 11,000 samples. We find that ACTL6B, DPF1, DPF3 and SMARCD3 vary the most among tumor types and that 10 out of 33 tumor types show distinct SWI/SNF gene expression signatures. The SWI/SNF gene expression in tumors are partly influenced by their tissue of origin. Furthermore, the mean expression levels of SWI/SNF subtype-specific genes are overall similar between tumor types, with higher variations in cBAF compared to PBAF and GBAF. Mutations in SWI/SNF genes result in only minor changes in SWI/SNF gene expression levels but are associated with downstream regulation of transcriptional programs linked to epigenetic regulation, especially in colon adenocarcinoma, kidney renal clear cell carcinoma, stomach adenocarcinoma and uterine corpus endometrial carcinoma. CONCLUSIONS: Our study provides insights into SWI/SNF gene and subtype expression in cancer, which may contribute to the development of biomarkers and targeted therapies.",
+      "query_tags": [
+        "therapy_and_aso"
+      ]
+    },
+    {
+      "pmid": "30656450",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30656450/",
+      "year": "2019",
+      "journal": "Human genetics",
+      "title": "Mutations in ACTL6B, coding for a subunit of the neuron-specific chromatin remodeling complex nBAF, cause early onset severe developmental and epileptic encephalopathy with brain hypomyelination and cerebellar atrophy.",
+      "abstract": "Developmental and epileptic encephalopathies (DEEs) are genetically heterogenous conditions, often characterized by early onset, EEG interictal epileptiform abnormalities, polymorphous and drug-resistant seizures, and neurodevelopmental impairments. In this study, we investigated the genetic defects in two siblings who presented with severe DEE, microcephaly, spastic tetraplegia, diffuse brain hypomyelination, cerebellar atrophy, short stature, and kyphoscoliosis. Whole exome next-generation sequencing (WES) identified in both siblings a homozygous non-sense variant in the ACTL6B gene (NM_016188:c.820C>T;p.Gln274*) coding for a subunit of the neuron-specific chromatin remodeling complex nBAF. To further support these findings, a targeted ACTL6B sequencing assay was performed on a cohort of 85 unrelated DEE individuals, leading to the identification of a homozygous missense variant (NM_016188:c.1045G>A;p.Gly349Ser) in a patient. This variant did not segregate in the unaffected siblings in this family and was classified as deleterious by several prediction softwares. Interestingly, in both families, homozygous patients shared a rather homogeneous phenotype. Very few patients with ACTL6B gene variants have been sporadically reported in WES cohort studies of patients with neurodevelopmental disorders and/or congenital brain malformations. However, the limited number of patients with incomplete clinical information yet reported in the literature did not allow to establish a strong gene-disease association. Here, we provide additional genetic and clinical data on three new cases that support the pathogenic role of ACTL6B gene mutation in a syndromic form of DEE.",
+      "query_tags": [
+        "therapy_and_aso",
+        "clinical_management"
+      ]
+    },
+    {
+      "pmid": "42109474",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42109474/",
+      "year": "2026",
+      "journal": "Frontiers in pediatrics",
+      "title": "Potential role of pyridostigmine in the management of pediatric chronic intestinal pseudo-obstruction in a girl with ACTL6B mutation: a case report and a review of literature.",
+      "abstract": "BACKGROUND: Mutations in the ACTL6B gene are implicated in a wide range of neurodevelopmental disorders, such as global developmental delay, drug-resistant epilepsy, aphasia, autistic traits, dystonia, and cerebral malformations. Recessive variants are typically associated with severe phenotypes, while dominant mutations lead to moderate-to-severe clinical presentations. Although neurological involvement is well characterized, gastrointestinal manifestations, particularly motility disorders, have not been previously associated with ACTL6B-related disease. Pediatric chronic intestinal pseudo-obstruction (PIPO) is a rare, severe gastrointestinal dysmotility disorder. Pyridostigmine, an acetylcholinesterase inhibitor with prokinetic effects, has recently been used off-label in selected PIPO cases. METHODS: We present the clinical course of a 9-year-old female patient with a confirmed pathogenic ACTL6B mutation and a severe neurodevelopmental phenotype. Following persistent feeding intolerance and failure to thrive, the patient underwent surgical intervention, which did not result in significant clinical improvement. Given the suspected neuropathic component of the gastrointestinal dysmotility, pyridostigmine therapy was initiated. RESULTS: The introduction of pyridostigmine led to improved enteral feeding tolerance, a marked reduction in vomiting episodes, and stabilization of nutritional status, suggesting a potential benefit in managing gastrointestinal symptoms in this patient population. CONCLUSIONS: This case suggests a possible link between ACTL6B-related neurodevelopmental disorders and gastrointestinal dysmotility; if confirmed, it could expand the known clinical spectrum of the disease. Pyridostigmine could be considered as adjunctive therapy in PIPO, especially w",
+      "query_tags": [
+        "therapy_and_aso"
+      ]
+    },
+    {
+      "pmid": "43166789",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43166789/",
+      "year": "2026",
+      "journal": "Experimental neurology",
+      "title": "Transcranial near-infrared irradiation rescues hippocampal synaptic plasticity and restores prefrontal PRPF31/ACTL6B expression in age-related cognitive decline.",
+      "abstract": "BACKGROUND: Age-related cognitive decline is associated with deterioration of prefrontal and hippocampal circuits, yet the molecular underpinnings of this decline and their responsiveness to non-invasive neuromodulation remain unclear. Transcranial near-infrared irradiation (tNIR) has shown promise for modulating neural activity and cognition, but the mechanisms linking its effects to synaptic and molecular outcomes are unclear, and stimulation parameters vary widely across studies. METHODS: We used a human-to-animal translational strategy. In a randomized crossover trial, 30 healthy middle-aged and older adults received 808 nm and 1064 nm tNIR (25 mW/cm2, 20 min, 30 J/cm2 per session) targeting the left dorsolateral prefrontal cortex, with a washout of at least 24 h. Resting-state and task-based functional near-infrared spectroscopy (fNIRS), electroencephalography (EEG), and the Corsi block-tapping task were assessed before and immediately after each session. The 808 nm protocol was then selected for a 14-day intervention in naturally aged (24-month-old) male C57BL/6 J mice. Cognitive behavior, ex vivo hippocampal CA1 long-term potentiation (LTP), serum oxidative/inflammatory/metabolic markers,brain histology, and prefrontal transcriptomic and proteomic profiles were evaluated. RESULTS: In the human trial, both wavelengths were associated with baseline-relative improvements across multiple Corsi outcomes that survived FDR correction (all FDR-adjusted P < 0.05), but no direct 808 nm versus 1064 nm behavioral difference survived correction (all FDR-adjusted P ≥ 0.148). Resting-state connectivity and task-evoked HbO contrasts did not survive FDR correction and are reported as exploratory; descriptively, 808 nm showed a more concentrated pattern involving right DLPFC-relat",
+      "query_tags": [
+        "therapy_and_aso"
+      ]
+    },
+    {
+      "pmid": "42982939",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42982939/",
+      "year": "2026",
+      "journal": "Molecular psychiatry",
+      "title": "Bioinformatic investigation of convergent proteins and cellular functions downstream of autism-associated genes.",
+      "abstract": "Autism spectrum disorder affects 1 in 31 people yet exhibits remarkable genetic heterogeneity with over 1000 genes identified in autistic populations producing convergent neurobiological phenotypes through not yet understood mechanisms. Here, we employed systems-level network analysis to test if diverse autism risk genes converge onto common cellular vulnerabilities across brain cell types. Using 1238 autism-associated genes from the Simons Foundation Autism Research Initiative (SFARI) database, we stratified genes by cell-type-specific expression patterns and constructed protein-protein interaction networks to map functional clusters and identify critical connector proteins. Through permutation-based statistical analysis, we identified convergent downstream proteins targets, representing molecular vulnerabilities where multiple autism-associated protein pathways converge for miscoordination of cellular function. Network analysis revealed cell-type-specific vulnerability signatures: SYN1 in inhibitory neurons, GRIN/DLG/CAMK2 proteins in excitatory neurons, GRIA2A/DLG4/GRIN2 in oligodendrocyte precursor cells, ACTL6B in oligodendrocytes, and ARHGAP/DOCK proteins in astrocytes. Remarkably, these computationally predicted targets have been independently validated in human genetics and autism research, demonstrating that network-based convergent vulnerability analysis successfully identifies critical nodes where diverse genetic insults disrupt coordinated cellular responses. This framework provides a molecular basis for understanding autism pathophysiology and identifies promising targets for intervention in the treatment of neurodevelopmental disorders.",
+      "query_tags": [
+        "therapy_and_aso"
+      ]
+    },
+    {
+      "pmid": "39275948",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39275948/",
+      "year": "2025",
+      "journal": "Genetics in medicine : official journal of the American College of Medical Genetics",
+      "title": "Clinical and genetic delineation of autosomal recessive and dominant ACTL6B-related developmental brain disorders.",
+      "abstract": "PURPOSE: This study aims to comprehensively delineate the phenotypic spectrum of ACTL6B-related disorders, previously associated with both autosomal recessive and autosomal dominant neurodevelopmental disorders. Molecularly, the role of the nucleolar protein ACTL6B in contributing to the disease has remained unclear. METHODS: We identified 105 affected individuals, including 39 previously reported cases, and systematically analyzed detailed clinical and genetic data for all individuals. Additionally, we conducted knockdown experiments in neuronal cells to investigate the role of ACTL6B in ribosome biogenesis. RESULTS: Biallelic variants in ACTL6B are associated with severe-to-profound global developmental delay/intellectual disability, infantile intractable seizures, absent speech, autistic features, dystonia, and increased lethality. De novo monoallelic variants result in moderate-to-severe global developmental delay/intellectual disability, absent speech, and autistic features, whereas seizures and dystonia were less frequently observed. Dysmorphic facial features and brain abnormalities, including hypoplastic corpus callosum, and parenchymal volume loss/atrophy, are common findings in both groups. We reveal that in the nucleolus, ACTL6B plays a crucial role in ribosome biogenesis, particularly in pre-rRNA processing. CONCLUSION: This study provides a comprehensive characterization of the clinical spectrum of both autosomal recessive and dominant forms of ACTL6B-associated disorders. It offers a comparative analysis of their respective phenotypes provides a plausible molecular explanation and suggests their inclusion within the expanding category of \"ribosomopathies.\"",
+      "query_tags": [
+        "clinical_management"
+      ]
+    },
+    {
+      "pmid": "31031012",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31031012/",
+      "year": "2019",
+      "journal": "American journal of human genetics",
+      "title": "Mutations in ACTL6B Cause Neurodevelopmental Deficits and Epilepsy and Lead to Loss of Dendrites in Human Neurons.",
+      "abstract": "We identified individuals with variations in ACTL6B, a component of the chromatin remodeling machinery including the BAF complex. Ten individuals harbored bi-allelic mutations and presented with global developmental delay, epileptic encephalopathy, and spasticity, and ten individuals with de novo heterozygous mutations displayed intellectual disability, ambulation deficits, severe language impairment, hypotonia, Rett-like stereotypies, and minor facial dysmorphisms (wide mouth, diastema, bulbous nose). Nine of these ten unrelated individuals had the identical de novo c.1027G>A (p.Gly343Arg) mutation. Human-derived neurons were generated that recaptured ACTL6B expression patterns in development from progenitor cell to post-mitotic neuron, validating the use of this model. Engineered knock-out of ACTL6B in wild-type human neurons resulted in profound deficits in dendrite development, a result recapitulated in two individuals with different bi-allelic mutations, and reversed on clonal genetic repair or exogenous expression of ACTL6B. Whole-transcriptome analyses and whole-genomic profiling of the BAF complex in wild-type and bi-allelic mutant ACTL6B neural progenitor cells and neurons revealed increased genomic binding of the BAF complex in ACTL6B mutants, with corresponding transcriptional changes in several genes including TPPP and FSCN1, suggesting that altered regulation of some cytoskeletal genes contribute to altered dendrite development. Assessment of bi-alleic and heterozygous ACTL6B mutations on an ACTL6B knock-out human background demonstrated that bi-allelic mutations mimic engineered deletion deficits while heterozygous mutations do not, suggesting that the former are loss of function and the latter are gain of function. These results reveal a role for ACTL6B i",
+      "query_tags": [
+        "clinical_management"
+      ]
+    },
+    {
+      "pmid": "31036916",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31036916/",
+      "year": "2019",
+      "journal": "Genetics in medicine : official journal of the American College of Medical Genetics",
+      "title": "Variant recurrence in neurodevelopmental disorders: the use of publicly available genomic data identifies clinically relevant pathogenic missense variants.",
+      "abstract": "PURPOSE: Next-generation sequencing has revealed the major impact of de novo variants (DNVs) in developmental disorders (DD) such as intellectual disability, autism, and epilepsy. However, a substantial fraction of these predicted pathogenic DNVs remains challenging to distinguish from background DNVs, notably the missense variants acting via nonhaploinsufficient mechanisms on specific amino acid residues. We hypothesized that the detection of the same missense variation in at least two unrelated individuals presenting with a similar phenotype could be a powerful approach to reveal novel pathogenic variants. METHODS: We looked for variations independently present in both our database of >1200 solo exomes and in denovo-db, a large, publicly available collection of de novo variants identified in patients with DD. RESULTS: This approach identified 30 variants with strong evidence of pathogenicity, including variants already classified as pathogenic or probably pathogenic by our team, and also several new variants of interest in known OMIM genes or in novel genes. We identified FEM1B and GNAI2 as good candidate genes for syndromic intellectual disability and confirmed the implication of ACTL6B in a neurodevelopmental disorder. CONCLUSION: Annotation of local variants with denovo-db can highlight missense variants with high potential for pathogenicity, both facilitating the time-consuming reanalysis process and allowing novel DD gene discoveries.",
+      "query_tags": [
+        "clinical_management"
+      ]
+    },
+    {
+      "pmid": "19561591",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19561591/",
+      "year": "2009",
+      "journal": "Nature",
+      "title": "MicroRNA-mediated switching of chromatin-remodelling complexes in neural development.",
+      "abstract": "One of the most distinctive steps in the development of the vertebrate nervous system occurs at mitotic exit when cells lose multipotency and begin to develop stable connections that will persist for a lifetime. This transition is accompanied by a switch in ATP-dependent chromatin-remodelling mechanisms that appears to coincide with the final mitotic division of neurons. This switch involves the exchange of the BAF53a (also known as ACTL6a) and BAF45a (PHF10) subunits within Swi/Snf-like neural-progenitor-specific BAF (npBAF) complexes for the homologous BAF53b (ACTL6b) and BAF45b (DPF1) subunits within neuron-specific BAF (nBAF) complexes in post-mitotic neurons. The subunits of the npBAF complex are essential for neural-progenitor proliferation, and mice with reduced dosage for the genes encoding its subunits have defects in neural-tube closure similar to those in human spina bifida, one of the most serious congenital birth defects. In contrast, BAF53b and the nBAF complex are essential for an evolutionarily conserved program of post-mitotic neural development and dendritic morphogenesis. Here we show that this essential transition is mediated by repression of BAF53a by miR-9* and miR-124. We find that BAF53a repression is mediated by sequences in the 3' untranslated region corresponding to the recognition sites for miR-9* and miR-124, which are selectively expressed in post-mitotic neurons. Mutation of these sites led to persistent expression of BAF53a and defective activity-dependent dendritic outgrowth in neurons. In addition, overexpression of miR-9* and miR-124 in neural progenitors caused reduced proliferation. Previous studies have indicated that miR-9* and miR-124 are repressed by the repressor-element-1-silencing transcription factor (REST, also known as NRSF",
+      "query_tags": [
+        "clinical_management"
+      ]
+    }
+  ],
+  "clinical_trials": [
+    {
+      "nct_id": "NCT01238250",
+      "url": "https://clinicaltrials.gov/study/NCT01238250",
+      "title": "Online Study of People Who Have Genetic Changes and Features of Autism: Simons Searchlight",
+      "status": "RECRUITING",
+      "study_type": "OBSERVATIONAL",
+      "phases": [],
+      "conditions": [
+        "16P11.2 Deletion Syndrome",
+        "16p11.2 Duplications",
+        "1Q21.1 Deletion",
+        "1Q21.1 Microduplication Syndrome (Disorder)",
+        "ACTL6B",
+        "ADNP",
+        "AHDC1",
+        "ANK2",
+        "ANKRD11",
+        "ARID1B",
+        "ASH1L",
+        "BCL11A",
+        "CHAMP1",
+        "CHD2",
+        "CHD8",
+        "CSNK2A1",
+        "CTBP1",
+        "CTNNB1 Gene Mutation",
+        "CUL3",
+        "DDX3X",
+        "DNMT3A",
+        "DSCAM",
+        "DYRK1A",
+        "FOXP1",
+        "GRIN2A",
+        "GRIN2B",
+        "HIVEP2-Related Intellectual Disability",
+        "HNRNPH2",
+        "KATNAL2",
+        "KDM5B",
+        "KDM6B",
+        "KMT2C Gene Mutation",
+        "KMT2E",
+        "KMT5B",
+        "MBD5",
+        "MED13L",
+        "PACS1",
+        "PPP2R5D-Related Intellectual Disability",
+        "PTCHD1",
+        "REST",
+        "SCN2A Encephalopathy",
+        "SETBP1 Gene Mutation",
+        "SETD5",
+        "SMARCA4 Gene Mutation",
+        "SMARCC2",
+        "STXBP1 Encephalopathy With Epilepsy",
+        "SYNGAP1-Related Intellectual Disability",
+        "TBR1",
+        "ARHGEF9",
+        "HNRNPU",
+        "PPP3CA",
+        "PPP2R1A",
+        "SLC6A1",
+        "2p16.3 Deletions",
+        "5q35 Deletions",
+        "5q35 Duplications",
+        "7q11.23 Duplications",
+        "15Q13.3 Deletion Syndrome",
+        "16p11.2 Triplications",
+        "16P12.2 Microdeletion",
+        "16P13.11 Microdeletion Syndrome (Disorder)",
+        "17Q12 Microdeletion Syndrome (Disorder)",
+        "17Q12 Duplication Syndrome",
+        "17Q21.31 Deletion Syndrome",
+        "17q21.3 Duplications",
+        "ACTB",
+        "ADSL",
+        "AFF2",
+        "ALDH5A1",
+        "ANK3",
+        "ARX",
+        "ATRX Gene Mutation",
+        "AUTS2 Syndrome",
+        "BCKDK",
+        "BRSK2",
+        "CACNA1C",
+        "CAPRIN1",
+        "CASK",
+        "CASZ1",
+        "CHD3",
+        "CIC",
+        "CNOT3",
+        "CREBBP Gene Mutation",
+        "CSDE1",
+        "CTCF",
+        "DEAF1",
+        "DHCR7",
+        "DLG4",
+        "EBF3",
+        "EHMT1",
+        "EP300 Gene Mutation",
+        "GIGYF1",
+        "GRIN1",
+        "GRIN2D",
+        "IQSEC2-Related Syndromic Intellectual Disability",
+        "IRF2BPL",
+        "KANSL1",
+        "KCNB1",
+        "KDM3B",
+        "NEXMIF",
+        "KMT2A",
+        "MBOAT7",
+        "MEIS2",
+        "MYT1L",
+        "NAA15",
+        "NBEA",
+        "NCKAP1",
+        "NIPBL",
+        "NLGN2",
+        "NLGN3",
+        "NLGN4X",
+        "NR4A2",
+        "NRXN1",
+        "NRXN2",
+        "NSD1 Gene Mutation",
+        "PHF21A",
+        "PHF3",
+        "PHIP",
+        "PSMD12",
+        "RELN",
+        "RERE",
+        "RFX3",
+        "RIMS1",
+        "RORB",
+        "SCN1A",
+        "SETD2 Gene Mutation",
+        "SHANK2",
+        "SIN3A",
+        "SLC9A6",
+        "SON",
+        "SOX5",
+        "SPAST",
+        "SRCAP",
+        "TAOK1",
+        "TANC2",
+        "TCF20",
+        "TLK2",
+        "TRIO",
+        "TRIP12",
+        "UPF3B",
+        "USP9X",
+        "VPS13B",
+        "WAC",
+        "WDFY3",
+        "ZBTB20",
+        "ZNF292",
+        "ZNF462",
+        "2Q37 Deletion Syndrome",
+        "9q34 Duplications",
+        "15q15 Deletions",
+        "15Q24 Deletion",
+        "NR3C2",
+        "SYNCRIP",
+        "2q37.3 Deletion",
+        "6q16 Deletion",
+        "15q11.2 BP1-BP2 Deletion",
+        "16p13.3 Deletion",
+        "17Q11.2 Microduplication Syndrome (Disorder)",
+        "17p13.3",
+        "Xq28 Duplication",
+        "CLCN4",
+        "CSNK2B",
+        "DYNC1H1",
+        "EIF3F",
+        "GNB1",
+        "MED13",
+        "MEF2C",
+        "RALGAPB",
+        "SCN1B",
+        "YY1",
+        "Xp11.22 Duplication",
+        "PACS2",
+        "MAOA",
+        "MAOB",
+        "HNRNPC",
+        "HNRNPD",
+        "HNRNPK",
+        "HNRNPR",
+        "HNRNPUL2",
+        "5P Deletion Syndrome",
+        "TCF7L2 Gene Mutation",
+        "HECW2",
+        "PPM1D",
+        "RNU4-2",
+        "SNAP25",
+        "FOXP2",
+        "ITSN1"
+      ],
+      "interventions": [],
+      "min_age": "",
+      "max_age": "",
+      "sex": "ALL",
+      "eligibility_criteria": "Inclusion Criteria:\n\n* Subjects of any age with a genetic condition on our eligible list along with their biological family members. Current list can be found at: https://www.simonssearchlight.org/research/what-we-study/\n* Must be fluent in English or a supported language. Current supported languages are Spanish, French, and Dutch, with more to come.\n* Able to register and participate through our online platform, which can be accessed through any device able to connect to the internet.\n* Able and willing to provide consent.\n\nExclusion Criteria:\n\n-Some genetic changes that we study have regions or variants that are not eligible for our research. This is determined during our laboratory review that is completed by trained and certified genetic counselors. These specific ineligible regions or variants can change frequently.",
+      "matched_term": "ACTL6B"
+    }
+  ],
+  "verified_urls": [
+    "https://clinicaltrials.gov/study/NCT01238250",
+    "https://pubmed.ncbi.nlm.nih.gov/19561591/",
+    "https://pubmed.ncbi.nlm.nih.gov/24521710/",
+    "https://pubmed.ncbi.nlm.nih.gov/26896032/",
+    "https://pubmed.ncbi.nlm.nih.gov/30656450/",
+    "https://pubmed.ncbi.nlm.nih.gov/31031012/",
+    "https://pubmed.ncbi.nlm.nih.gov/31036916/",
+    "https://pubmed.ncbi.nlm.nih.gov/32312822/",
+    "https://pubmed.ncbi.nlm.nih.gov/33141462/",
+    "https://pubmed.ncbi.nlm.nih.gov/36553410/",
+    "https://pubmed.ncbi.nlm.nih.gov/39275948/",
+    "https://pubmed.ncbi.nlm.nih.gov/42109474/",
+    "https://pubmed.ncbi.nlm.nih.gov/42629553/",
+    "https://pubmed.ncbi.nlm.nih.gov/42982939/",
+    "https://pubmed.ncbi.nlm.nih.gov/43166789/",
+    "https://www.ncbi.nlm.nih.gov/clinvar/variation/4897107/",
+    "https://www.ncbi.nlm.nih.gov/clinvar/variation/4897116/",
+    "https://www.ncbi.nlm.nih.gov/clinvar/variation/4974529/",
+    "https://www.ncbi.nlm.nih.gov/clinvar/variation/5017058/",
+    "https://www.ncbi.nlm.nih.gov/gene/51412"
+  ]
+}
