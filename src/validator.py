@@ -82,7 +82,7 @@ def validate_submission(sub_path: Path, bundles_dir: Path) -> bool:
             cited_urls = re.findall(r"https?://[^\s\)\]>\"']+", md)
             # Normalize trailing punctuation
             cited_urls = [u.rstrip(".,;:") for u in cited_urls]
-            pubmed_nct = [u for u in cited_urls if any(d in u for d in ["pubmed.ncbi.nlm.nih.gov", "clinicaltrials.gov/study", "ncbi.nlm.nih.gov/clinvar"])]
+            pubmed_nct = [u for u in cited_urls if any(d in u for d in ["pubmed.ncbi.nlm.nih.gov", "clinicaltrials.gov/study", "ncbi.nlm.nih.gov/clinvar", "uniprot.org/uniprotkb", "ncbi.nlm.nih.gov/gene"])]
             unverified = [u for u in pubmed_nct if u not in verified and (u + "/") not in verified and u.rstrip("/") not in verified]
             print(f"[INFO] {pid}: length={len(md)} chars, total_urls={len(cited_urls)}, checked_biomed_urls={len(pubmed_nct)}, unverified={len(unverified)}")
             if unverified:
@@ -99,5 +99,6 @@ if __name__ == "__main__":
         print("Usage: python3 validator.py <submission.json>")
         sys.exit(1)
     root = Path(__file__).resolve().parent.parent
-    success = validate_submission(Path(sys.argv[1]), root / "evidence_bundles")
+    bdir = root / "evidence_bundles_v3" if (root / "evidence_bundles_v3").exists() else (root / "evidence_bundles")
+    success = validate_submission(Path(sys.argv[1]), bdir)
     sys.exit(0 if success else 1)
